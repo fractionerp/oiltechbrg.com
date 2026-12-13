@@ -1,0 +1,13 @@
+<section class="brand-hero brand-dark">
+  <div class="brand-shell brand-split brand-hero-inner">
+    <div>
+      <h1>{{ include.heading | escape }}</h1>
+      <p class="brand-intro">{{ include.intro | escape }}</p>
+      <div class="brand-actions">
+        <a class="brand-button brand-button-primary" href="{{ include.primary_url }}">{{ include.primary | escape }}</a>
+        <a class="brand-button" href="{{ include.secondary_url }}">{{ include.secondary | escape }}</a>
+      </div>
+    </div>
+    <img class="brand-photo" src="{{ include.image | relative_url }}" alt="{{ include.image_alt | escape }}" width="{{ include.image_width }}" height="{{ include.image_height }}" fetchpriority="high">
+  </div>
+</section>

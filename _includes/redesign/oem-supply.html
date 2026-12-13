@@ -1,0 +1,76 @@
+<div class="brand-service">
+  {% include redesign/service-hero.html
+    heading="OEM bearing supply"
+    intro="Make-to-print manufacture and repeat supply of hydrodynamic journal and thrust bearings from Newcastle upon Tyne."
+    image="/assets/img/gallery/ccz-tilt-pads.webp"
+    image_alt="Two finished tilting-pad bearing assemblies on a workshop bench"
+    image_width=640
+    image_height=427
+    primary="Discuss a production requirement"
+    primary_url="#oem-enquiry"
+    secondary="View bearing ranges"
+    secondary_url="#bearing-ranges"
+  %}
+
+  <section class="brand-section">
+    <div class="brand-shell brand-split">
+      <div>
+        <h2>Manufacture to drawing</h2>
+        <p>Oiltech manufactures whitemetal-lined bearings to your drawing and specification for new equipment, spares and repeat production. We agree the inspection and documentation requirements with you for the order.</p>
+        <p>Typical applications include steam turbines, compressors, pumps and generators.</p>
+        <a class="brand-text-link" href="{{ '/bearing-manufacturing/' | relative_url }}">Bearing manufacturing capabilities</a>
+      </div>
+      <div>
+        <h3 class="brand-spec-heading">Inspection and documentation</h3>
+        <dl class="brand-specifications">
+          <div><dt>Dimensions</dt><dd>CMM and manual checks against the drawing.</dd></div>
+          <div><dt>Traceability</dt><dd>Material certification and inspection records for the agreed supply scope.</dd></div>
+          <div><dt>Lining inspection</dt><dd>Ultrasonic bond testing to <span class="brand-spec-value">ISO 4386-1</span> and dye penetrant testing to <span class="brand-spec-value">ISO 4386-3</span>.</dd></div>
+        </dl>
+        <a class="brand-text-link" href="{{ '/quality-assurance/' | relative_url }}">Quality assurance and traceability</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="bearing-ranges" class="brand-section brand-section-adjacent">
+    <div class="brand-shell brand-split brand-split-narrow">
+      <div>
+        <h2>Bearing ranges</h2>
+        <a class="brand-text-link" href="{{ '/technical-library/fixed-profile-vs-tilting-pad-journal-bearings/' | relative_url }}">Compare journal bearing designs</a>
+      </div>
+      <ul class="brand-product-list">
+        <li><a href="{{ '/journal-bearings/' | relative_url }}"><strong>Journal bearings</strong><span>Fixed-profile and other journal bearing designs for radial loads.</span></a></li>
+        <li><a href="{{ '/t-series-tilt-pad-journal-bearings/' | relative_url }}"><strong>Tilting-pad journal bearings</strong><span>T Series bearings for high-speed rotating equipment.</span></a></li>
+        <li><a href="{{ '/j-series-equalising-thrust-bearings/' | relative_url }}"><strong>Equalising thrust bearings</strong><span>J Series assemblies with self-levelling pads for axial loads.</span></a></li>
+        <li><a href="{{ '/babbitt-bearing-product-ranges/' | relative_url }}"><strong>Full product range</strong><span>Plain and location journal bearings, modular thrust bearings and other options.</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="brand-section brand-mist">
+    <div class="brand-shell brand-split brand-split-middle">
+      <img class="brand-photo" src="{{ '/assets/img/finished-leg-journal-bearings.webp' | relative_url }}" alt="Finished leading-edge groove journal bearing assemblies" width="640" height="480" loading="lazy" decoding="async">
+      <div>
+        <h2>Design and analysis</h2>
+        <p>For new or revised bearings, Oiltech can develop the geometry, model oil-film performance and use finite element analysis (FEA). This includes design work for steam turbine manufacturers.</p>
+        <a class="brand-text-link" href="{{ '/bearing-design-analysis/' | relative_url }}">Bearing design and analysis</a>
+        <div class="brand-service-proof">
+          <h3>Leading-edge groove journal bearings</h3>
+          <p>Oiltech used incomplete housings to design new pads and manufacture four complete assemblies.</p>
+          <a class="brand-text-link" href="{{ '/case-studies/leg-journal-bearing/' | relative_url }}">Read the journal bearing case study</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="oem-enquiry" class="brand-section brand-dark">
+    <div class="brand-shell">
+      <h2>Start an OEM enquiry</h2>
+      <p class="brand-intro">Include the part number, drawing revision, quantities and delivery schedule. For a design enquiry, share the application and operating conditions.</p>
+      <div class="brand-actions">
+        <a class="brand-button brand-button-primary" href="{{ '/contact/#contact' | relative_url }}">Send an enquiry</a>
+        <a class="brand-button" href="mailto:{{ site.company.email }}">Email drawings</a>
+      </div>
+    </div>
+  </section>
+</div>

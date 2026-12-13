@@ -1,0 +1,66 @@
+{% assign repair_phone = site.company.phone | remove: ' ' | remove: '(0)' %}
+<div class="brand-service">
+  {% include redesign/service-hero.html
+    heading="Whitemetal bearing repair"
+    intro="Inspection, re-lining and remachining of white metal (Babbitt) journal and thrust bearings for service centres and plant operators."
+    image="/assets/img/slide/repair.webp"
+    image_alt="Machined whitemetal-lined bearing shells on a workshop bench"
+    image_width=1024
+    image_height=616
+    primary="Plan an overhaul"
+    primary_url="#planned-overhaul"
+    secondary="Urgent breakdown"
+    secondary_url="#urgent-repair"
+  %}
+
+  <div class="brand-shell brand-split brand-section brand-repair-routes">
+    <section id="planned-overhaul">
+      <h2>Planned overhaul</h2>
+      <p>Share the bearing details and outage dates so we can review the repair scope and agree a schedule with your service centre or maintenance team.</p>
+      <a class="brand-text-link" href="{{ '/contact/#contact' | relative_url }}">Enquire about a planned repair</a>
+    </section>
+    <section id="urgent-repair">
+      <h2>Urgent breakdown</h2>
+      <p>Call to discuss availability. Have the machine type, bearing reference or dimensions, and required return date ready. Photographs of the damage can help with the initial assessment.</p>
+      <a class="brand-text-link" href="tel:{{ repair_phone }}">Call {{ site.company.phone }}</a>
+    </section>
+  </div>
+
+  <section class="brand-section brand-section-adjacent">
+    <div class="brand-shell brand-split">
+      <div>
+        <h2>Assessment, re-lining and inspection</h2>
+        <p>We assess the condition of the shell or pads before recommending re-lining, re-engineering or replacement. We repair fixed-profile and tilting-pad journal bearings and thrust bearings from turbines, compressors, generators, pumps and gearboxes.</p>
+        <a class="brand-text-link" href="{{ '/bearing-failure-modes/' | relative_url }}">Identify bearing damage patterns</a>
+      </div>
+      <dl class="brand-specifications">
+        <div><dt>Assess</dt><dd>Inspect the bearing, record its condition and establish the scope of repair.</dd></div>
+        <div><dt>Restore</dt><dd>Where re-lining is suitable, remove the damaged lining, prepare the backing and apply new whitemetal. Machine the bearing to the agreed dimensions.</dd></div>
+        <div><dt>Verify</dt><dd>Check critical dimensions. Lining inspection includes ultrasonic bond testing to <span class="brand-spec-value">ISO 4386-1</span> and dye penetrant testing to <span class="brand-spec-value">ISO 4386-3</span>.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="brand-section brand-mist">
+    <div class="brand-shell brand-split brand-split-middle">
+      <img class="brand-photo" src="{{ '/assets/img/completed-bearing-with-seals.webp' | relative_url }}" alt="Completed steam turbine bearing assembly with seals" width="800" height="600" loading="lazy" decoding="async">
+      <div>
+        <p class="brand-label">Case study</p>
+        <h2>Steam turbine bearing rebuild</h2>
+        <p>Working with the service company, Oiltech recovered dimensions from damaged parts and partial drawings, repaired reusable components and remanufactured the parts that could no longer be used.</p>
+        <a class="brand-text-link" href="{{ '/case-studies/turbine-wreckage-to-certified-rebuild/' | relative_url }}">Read the steam turbine rebuild case study</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="brand-section">
+    <div class="brand-shell brand-split brand-split-narrow">
+      <h2>Repair references</h2>
+      <ul class="brand-product-list">
+        <li><a href="{{ '/quality-assurance/' | relative_url }}"><strong>Inspection and testing</strong><span>Dimensional checks, non-destructive testing and inspection records.</span></a></li>
+        <li><a href="{{ '/technical-library/whitemetal-bearing-thickness-guide/' | relative_url }}"><strong>Whitemetal lining thickness</strong><span>How lining depth affects performance and re-lining decisions.</span></a></li>
+        <li><a href="{{ '/re-engineering/' | relative_url }}"><strong>Re-engineering</strong><span>Replacement or redesign when the original bearing is obsolete or beyond repair.</span></a></li>
+      </ul>
+    </div>
+  </section>
+</div>

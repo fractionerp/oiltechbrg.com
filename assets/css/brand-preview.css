@@ -120,10 +120,26 @@
 }
 .brand-hero h1 { max-width: 15ch; }
 .brand-hero .brand-intro { max-width: 49ch; }
-.brand-home { --section-space: clamp(3.75rem, 6.25vw, 5.75rem); }
-.brand-home h2 { font-size: clamp(1.75rem, 3.2vw, 2.75rem); }
-.brand-home .brand-hero h1 { font-size: clamp(2.125rem, 4.4vw, 3.75rem); max-width: 17ch; }
-.brand-home .brand-hero-inner { padding-block: clamp(2.75rem, 5vw, 4.5rem) clamp(3.5rem, 6vw, 5.5rem); }
+.brand-home, .brand-service { --section-space: clamp(3.75rem, 6.25vw, 5.75rem); }
+.brand-home h2, .brand-service h2 { font-size: clamp(1.75rem, 3.2vw, 2.75rem); }
+.brand-home .brand-hero h1, .brand-service .brand-hero h1 {
+  font-size: clamp(2.125rem, 4.4vw, 3.75rem);
+  max-width: 17ch;
+}
+.brand-home .brand-hero-inner, .brand-service .brand-hero-inner {
+  padding-block: clamp(2.75rem, 5vw, 4.5rem) clamp(3.5rem, 6vw, 5.5rem);
+}
+.brand-service .brand-hero .brand-photo { aspect-ratio: 3 / 2; object-fit: cover; }
+.brand-service-proof {
+  margin-top: 1.65rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #bfc7ce;
+}
+.brand-repair-routes > section {
+  padding-top: 1rem;
+  border-top: 1px solid var(--mist);
+}
+.brand-service [id] { scroll-margin-block-start: 1.25rem; }
 .brand-actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.75rem; }
 .brand .brand-button {
   display: inline-flex;

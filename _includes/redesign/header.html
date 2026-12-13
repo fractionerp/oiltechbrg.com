@@ -19,9 +19,16 @@
               {% unless item_destination %}
               <li><a href="{{ item.url | relative_url }}">Overview</a></li>
               {% endunless %}
+              {% if item.title == 'Products' %}
+              <li><a href="{{ '/oem-bearing-supply/' | relative_url }}"{% if page.url == '/oem-bearing-supply/' %} aria-current="page"{% endif %}>OEM bearing supply</a></li>
+              {% endif %}
               {% for subitem in item.dropdown %}
               {% if item.title != 'Engineering' or engineering_pages contains subitem.url %}
+              {% if subitem.title == 'Emergency Repair' and item.title == 'Services' %}
+              <li><a href="{{ '/whitemetal-bearing-repair/#urgent-repair' | relative_url }}">Urgent repair</a></li>
+              {% else %}
               <li><a href="{{ subitem.url | relative_url }}"{% if page.url == subitem.url %} aria-current="page"{% endif %}>{{ subitem.title | escape }}</a></li>
+              {% endif %}
               {% endif %}
               {% endfor %}
             </ul>

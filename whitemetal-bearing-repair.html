@@ -1,5 +1,6 @@
 ---
 layout: page
+brand_preview: true
 title: "Whitemetal & White Metal Bearing Repair"
 description: "Emergency repair, re-lining and re-engineering of whitemetal, white metal and Babbitt bearings for turbines, compressors and rotating equipment."
 keywords: "whitemetal bearing repair, white metal bearing repair, babbitt bearing repair, white metal re-lining, ISO 4386-1 ultrasonic testing, ISO 4386-3 dye penetrant testing, bearing refurbishment, emergency bearing repair"
@@ -36,6 +37,9 @@ redirect_from:
 }
 </script>
 
+{% if site.brand_preview %}
+  {% include redesign/bearing-repair.html %}
+{% else %}
 <!-- ======= Page Hero ======= -->
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/slide/repair.jpeg' | relative_url }}" class="hero-bg" alt="Whitemetal and white metal bearing repair">
@@ -304,3 +308,4 @@ redirect_from:
     </div>
   </div>
 </section><!-- End Final CTA -->
+{% endif %}
