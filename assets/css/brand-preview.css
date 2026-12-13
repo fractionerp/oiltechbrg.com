@@ -648,10 +648,9 @@
 @media (width > 52em) {
   .brand-home .brand-photo-hero-media {
     inset-inline: max(32%, calc(50% - 13rem)) max(2.5rem, calc(50% - 39rem));
-    border-inline-end: 1px solid var(--steel);
   }
   .brand-home .brand-photo-hero-media::after {
-    background: linear-gradient(90deg, var(--ink), rgb(14 26 43 / 92%) 28%, transparent 65%);
+    background: linear-gradient(90deg, var(--ink), rgb(14 26 43 / 92%) 28%, transparent 65% 84%, var(--ink));
   }
 }
 
