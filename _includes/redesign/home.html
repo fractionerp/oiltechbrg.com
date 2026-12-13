@@ -1,22 +1,7 @@
 <main id="main" class="brand-home" tabindex="-1">
   {% assign oem_url = '/oem-bearing-supply/' | relative_url %}
   {% assign repair_url = '/whitemetal-bearing-repair/' | relative_url %}
-  {% assign samples = 'plex:IBM Plex Sans|inter:Inter|instrument:Instrument Sans' | split: '|' %}
-  {% for sample in samples %}
-  {% assign type_option = sample | split: ':' %}
-  {% assign type_sample = type_option | first %}
-  {% if forloop.first %}
-  <div class="brand-type-caption">
-    <p class="brand-shell">{{ type_option[1] }} · Current brand type</p>
-  </div>
-  {% else %}
-  <section class="brand-type-option brand-type-{{ type_option[0] }}" aria-labelledby="type-{{ type_option[0] }}">
-    <div class="brand-type-caption">
-      <h2 class="brand-shell" id="type-{{ type_option[0] }}">{{ type_option[1] }}</h2>
-    </div>
-  {% endif %}
   {% include redesign/photo-hero.html
-    type_sample=type_sample
     label="Newcastle upon Tyne · Worldwide supply"
     heading="Whitemetal bearings"
     intro="Design, manufacture and repair of hydrodynamic journal and thrust bearings for turbomachinery OEMs, service centres and plant operators."
@@ -29,8 +14,6 @@
     secondary="Bearing repair"
     secondary_url=repair_url
   %}
-  {% unless forloop.first %}</section>{% endunless %}
-  {% endfor %}
 
   <section id="capabilities" class="brand-section">
     <div class="brand-shell">

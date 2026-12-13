@@ -130,25 +130,6 @@
   font-size: clamp(2.125rem, 4.4vw, 3.75rem);
   max-width: 17ch;
 }
-.brand-type-inter { font-family: "Inter", "IBM Plex Sans", system-ui, sans-serif; }
-.brand-type-instrument { font-family: "Instrument Sans", "IBM Plex Sans", system-ui, sans-serif; }
-.brand-type-caption { background: var(--mist); }
-.brand .brand-type-caption :is(p, h2) {
-  margin: 0 auto;
-  padding-block: .6rem;
-  max-width: none;
-  color: var(--graphite);
-  font: 500 .875rem/1.5 "IBM Plex Sans", system-ui, sans-serif;
-}
-.brand-home .brand-type-sample-heading {
-  max-width: 17ch;
-  color: inherit;
-  font-size: clamp(2.125rem, 4.4vw, 3.75rem);
-  font-weight: 300;
-  line-height: 1.09;
-  letter-spacing: -.035em;
-}
-.brand-type-instrument .brand-type-sample-heading { font-weight: 400; }
 .brand-service-proof {
   margin-top: 1.65rem;
   padding-top: 1.25rem;
