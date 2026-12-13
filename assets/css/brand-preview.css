@@ -136,6 +136,48 @@
   padding-top: 1rem;
   border-top: 1px solid var(--mist);
 }
+.brand-repair-process {
+  --step-size: 2.5rem;
+  --step-gap: 1.15rem;
+  display: grid;
+  align-self: start;
+  gap: var(--step-gap);
+  margin: 0;
+  padding: clamp(1.15rem, 3vw, 2rem);
+  border-radius: .75rem;
+  background: var(--mist);
+  list-style: none;
+}
+.brand-repair-process li {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--step-size) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(.75rem, 1.5vw, 1.15rem);
+}
+.brand-repair-process li:not(:last-child)::after {
+  position: absolute;
+  inset-block: var(--step-size) calc(-1 * var(--step-gap));
+  inset-inline-start: calc((var(--step-size) - 1px) / 2);
+  width: 1px;
+  background: var(--amber);
+  content: "";
+}
+.brand-repair-step {
+  display: grid;
+  place-items: center;
+  width: var(--step-size);
+  height: var(--step-size);
+  border: 1px solid var(--amber);
+  border-radius: 50%;
+  background: var(--whitemetal);
+  color: var(--amber-deep);
+  font: 500 .875rem/1 var(--mono);
+}
+.brand-repair-process h3 { margin-top: .2rem; }
+.brand-repair-process p { margin-top: .3rem; font-size: 1rem; }
+.brand-repair-process .brand-repair-standards { margin-top: .5rem; font-size: .9rem; }
+.brand-repair-standards span { font-family: var(--mono); white-space: nowrap; }
 .brand-service [id] { scroll-margin-block-start: 1.25rem; }
 .brand-photo-hero { position: relative; isolation: isolate; }
 .brand-photo-hero-content {
@@ -189,6 +231,15 @@
 .brand .brand-button-primary { border-color: var(--amber); background: var(--amber); color: var(--ink); }
 .brand .brand-button-primary:hover { border-color: var(--whitemetal); background: var(--whitemetal); }
 .brand-dark .brand-button-primary:focus-visible { outline-color: var(--whitemetal); }
+.brand .brand-button-outline {
+  gap: .65rem;
+  border-color: var(--amber-deep);
+  color: var(--ink);
+}
+.brand .brand-button-outline:hover {
+  border-color: var(--amber-deep);
+  box-shadow: inset 0 0 0 1px var(--amber-deep);
+}
 
 .brand-product-list, .brand-columns, .brand-result-list { margin: 0; padding: 0; list-style: none; }
 .brand-product-list { border-top: 1px solid var(--mist); }

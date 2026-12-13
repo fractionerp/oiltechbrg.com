@@ -26,18 +26,40 @@
     </section>
   </div>
 
-  <section class="brand-section brand-section-adjacent">
+  <section id="repair-process" class="brand-section brand-section-adjacent">
     <div class="brand-shell brand-split">
       <div>
         <h2>Assessment, re-lining and inspection</h2>
         <p>We assess the condition of the shell or pads before recommending re-lining, re-engineering or replacement. We repair fixed-profile and tilting-pad journal bearings and thrust bearings from turbines, compressors, generators, pumps and gearboxes.</p>
         <a class="brand-text-link" href="{{ '/bearing-failure-modes/' | relative_url }}">Identify bearing damage patterns</a>
       </div>
-      <dl class="brand-specifications">
-        <div><dt>Assess</dt><dd>Inspect the bearing, record its condition and establish the scope of repair.</dd></div>
-        <div><dt>Restore</dt><dd>Where re-lining is suitable, remove the damaged lining, prepare the backing and apply new whitemetal. Machine the bearing to the agreed dimensions.</dd></div>
-        <div><dt>Verify</dt><dd>Check critical dimensions. Lining inspection includes ultrasonic bond testing to <span class="brand-spec-value">ISO 4386-1</span> and dye penetrant testing to <span class="brand-spec-value">ISO 4386-3</span>.</dd></div>
-      </dl>
+      <ol class="brand-repair-process" role="list" aria-label="Repair stages">
+        <li>
+          <span class="brand-repair-step" aria-hidden="true">01</span>
+          <div>
+            <h3>Assess</h3>
+            <p>Inspect the bearing, record its condition and define the repair scope.</p>
+          </div>
+        </li>
+        <li>
+          <span class="brand-repair-step" aria-hidden="true">02</span>
+          <div>
+            <h3>Restore</h3>
+            <p>Where suitable, strip the damaged lining, prepare the backing and re-line. Machine to the agreed dimensions.</p>
+          </div>
+        </li>
+        <li>
+          <span class="brand-repair-step" aria-hidden="true">03</span>
+          <div>
+            <h3>Verify</h3>
+            <p>Check critical dimensions and inspect the lining.</p>
+            <p class="brand-repair-standards">
+              Ultrasonic bond testing to <span>ISO 4386-1</span><br>
+              Dye penetrant testing to <span>ISO 4386-3</span>
+            </p>
+          </div>
+        </li>
+      </ol>
     </div>
   </section>
 
@@ -48,7 +70,11 @@
         <p class="brand-label">Case study</p>
         <h2>Steam turbine bearing rebuild</h2>
         <p>Working with the service company, Oiltech recovered dimensions from damaged parts and partial drawings, repaired reusable components and remanufactured the parts that could no longer be used.</p>
-        <a class="brand-text-link" href="{{ '/case-studies/turbine-wreckage-to-certified-rebuild/' | relative_url }}">Read the steam turbine rebuild case study</a>
+        <div class="brand-actions">
+          <a class="brand-button brand-button-outline" href="{{ '/case-studies/turbine-wreckage-to-certified-rebuild/' | relative_url }}">
+            Read the turbine rebuild case study <span aria-hidden="true">→</span>
+          </a>
+        </div>
       </div>
     </div>
   </section>
