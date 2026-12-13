@@ -70,10 +70,12 @@ Last reviewed: 2026-09-01
 
 ## OEM Supply
 
-- [OEM Bearing Supply](https://oiltechbrg.com/oem-bearing-supply/): Direct-replacement bearing supply for OEM equipment
+- [OEM Bearing Supply](https://oiltechbrg.com/oem-bearing-supply/): {% if site.brand_preview %}Make-to-print manufacture and worldwide supply of hydrodynamic bearings{% else %}Direct-replacement bearing supply for OEM equipment{% endif %}
+{% unless site.brand_preview %}
 - [OEM Supply - Germany and Europe](https://oiltechbrg.com/oem-bearing-supply-germany-europe/): Replacement bearings for German and European OEMs
 - [OEM Supply - Japan](https://oiltechbrg.com/oem-bearing-supply-japan/): Replacement bearings for Japanese OEMs
 - [OEM Supply - USA](https://oiltechbrg.com/oem-bearing-supply-usa/): Replacement bearings for US OEMs
+{% endunless %}
 
 ## Industries
 
@@ -85,10 +87,12 @@ Last reviewed: 2026-09-01
 - [Mining and Heavy Industry](https://oiltechbrg.com/industries/mining-heavy-industry/): Bearings for mills, crushers, and heavy rotating plant
 - [General Industry](https://oiltechbrg.com/industries/general-industry/): Bearings for pumps, compressors, gearboxes, and general rotating equipment
 
+{% unless site.brand_preview %}
 ## Regions
 
 - [Asia](https://oiltechbrg.com/regions/asia/): Service coverage across Asia
 - [Middle East and Africa](https://oiltechbrg.com/regions/middle-east-africa/): Service coverage across MEA
+{% endunless %}
 
 ## Case Studies
 

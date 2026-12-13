@@ -13,6 +13,7 @@
     <nav id="navbar" class="navbar ms-auto">
       <ul>
         {% for item in site.data.navigation.main %}
+        {% if site.brand_preview and item.title == 'Regions' %}{% continue %}{% endif %}
         {% if item.dropdown %}
         <li class="dropdown">
           <a href="{{ item.url | relative_url }}"><span>{{ item.title }}</span> <i class="bx bx-chevron-down"></i></a>

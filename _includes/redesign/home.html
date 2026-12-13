@@ -1,21 +1,19 @@
 <main id="main" class="brand-home">
-  <section class="brand-hero brand-dark">
-    <div class="brand-shell brand-split brand-hero-inner">
-      <div>
-        <p class="brand-label">UK manufacturer / Newcastle upon Tyne</p>
-        <h1>Hydrodynamic bearings</h1>
-        <p class="brand-intro">Bearing design, manufacture and repair for turbomachinery OEMs, service centres and plant operators.</p>
-        <div class="brand-actions">
-          <a class="brand-button brand-button-primary" href="{{ '/oem-bearing-supply/' | relative_url }}">OEM bearing supply</a>
-          <a class="brand-button" href="{{ '/whitemetal-bearing-repair/' | relative_url }}">Bearing repair</a>
-        </div>
-      </div>
-      <div class="brand-oil-film" aria-hidden="true">
-        <span></span><span></span><span></span><span></span><span></span>
-        <small>Oil film</small>
-      </div>
-    </div>
-  </section>
+  {% assign oem_url = '/oem-bearing-supply/' | relative_url %}
+  {% assign repair_url = '/whitemetal-bearing-repair/' | relative_url %}
+  {% include redesign/photo-hero.html
+    label="Newcastle upon Tyne · Worldwide supply"
+    heading="Hydrodynamic bearings"
+    intro="Bearing design, manufacture and repair for turbomachinery OEMs, service centres and plant operators."
+    image="/assets/img/leg-lift-check.webp"
+    image_alt="Dial indicator used to check the running clearance of a journal bearing"
+    image_width=640
+    image_height=427
+    primary="OEM bearing supply"
+    primary_url=oem_url
+    secondary="Bearing repair"
+    secondary_url=repair_url
+  %}
 
   <section id="capabilities" class="brand-section">
     <div class="brand-shell">

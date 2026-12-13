@@ -1,0 +1,18 @@
+<section class="brand-hero brand-dark brand-photo-hero">
+  <div class="brand-shell brand-photo-hero-content">
+    <div class="brand-photo-hero-copy">
+      {% if include.label %}
+      <p class="brand-label">{{ include.label | escape }}</p>
+      {% endif %}
+      <h1>{{ include.heading | escape }}</h1>
+      <p class="brand-intro">{{ include.intro | escape }}</p>
+      <div class="brand-actions">
+        <a class="brand-button brand-button-primary" href="{{ include.primary_url }}">{{ include.primary | escape }}</a>
+        <a class="brand-button" href="{{ include.secondary_url }}">{{ include.secondary | escape }}</a>
+      </div>
+    </div>
+  </div>
+  <div class="brand-photo-hero-media">
+    <img src="{{ include.image | relative_url }}" alt="{{ include.image_alt | escape }}" width="{{ include.image_width }}" height="{{ include.image_height }}" fetchpriority="high">
+  </div>
+</section>

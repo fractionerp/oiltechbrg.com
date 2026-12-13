@@ -5,3 +5,14 @@ destination: "_site/newsite"
 keep_files: []
 brand_preview: true
 include: [_preview]
+defaults:
+  - scope:
+      path: "oem-bearing-supply-*.html"
+      type: pages
+    values:
+      redirect_to: /oem-bearing-supply/
+  - scope:
+      path: "regions"
+      type: pages
+    values:
+      redirect_to: /oem-bearing-supply/
