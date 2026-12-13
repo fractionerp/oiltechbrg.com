@@ -213,8 +213,18 @@
 .brand .brand-text-link { display: inline-block; margin-top: 1.4rem; color: var(--ink); font-weight: 500; text-underline-offset: .25em; }
 .brand .brand-text-link:hover { text-decoration-thickness: 2px; }
 .brand-photo { width: 100%; height: auto; }
+.brand-repair-case-photo { border-radius: clamp(.65rem, 1.3vw, 1.125rem); }
 .brand-result-list { margin-top: 1.25rem; }
 .brand-result-list li { padding-block: .55rem; border-bottom: 1px solid #bfc7ce; }
+.brand-service-proof .brand-result-list { margin-top: .5rem; }
+.brand-service-proof li { padding-block: .75rem; }
+.brand-service-proof li p { margin-top: .25rem; font-size: 1rem; }
+.brand-service-proof li a {
+  color: var(--ink);
+  font-weight: 500;
+  text-decoration-color: var(--amber-deep);
+  text-underline-offset: .25em;
+}
 .brand-home .brand-product-list,
 .brand-home .brand-product-list li,
 .brand-home .brand-columns-ruled,

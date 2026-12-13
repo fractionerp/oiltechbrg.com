@@ -264,7 +264,11 @@ keywords: "steam turbine rebuild, bearing re-engineering, reverse engineering be
       <p>Oiltech Bearings works with OEMs, service centres and end users to solve complex bearing problems — from emergency repair to full re-engineering programmes.</p>
       <div class="cta-buttons">
         <a href="{{ '/contact/' | relative_url }}" class="cta-btn">Contact Us</a>
+        {% if site.brand_preview %}
+        <a href="{{ '/industries/power-generation/' | relative_url }}" class="cta-btn cta-btn-outline">Turbine and generator bearings</a>
+        {% else %}
         <a href="{{ '/case-studies/howden-fan-bearing-upgrade/' | relative_url }}" class="cta-btn cta-btn-outline">More Case Studies</a>
+        {% endif %}
       </div>
     </div>
   </div>

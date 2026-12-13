@@ -255,7 +255,11 @@ keywords: "LEG journal bearing, leading edge groove bearing, bearing re-engineer
       <p>Oiltech Bearings works with OEMs, service centres and end users to solve complex bearing problems — from emergency repair to full re-engineering programmes.</p>
       <div class="cta-buttons">
         <a href="{{ '/contact/' | relative_url }}" class="cta-btn">Contact Us</a>
+        {% if site.brand_preview %}
+        <a href="{{ '/oem-bearing-supply/' | relative_url }}" class="cta-btn cta-btn-outline">OEM bearing supply</a>
+        {% else %}
         <a href="{{ '/case-studies/howden-fan-bearing-upgrade/' | relative_url }}" class="cta-btn cta-btn-outline">More Case Studies</a>
+        {% endif %}
       </div>
     </div>
   </div>

@@ -121,6 +121,19 @@ keywords: "power generation bearings, steam turbine bearings, gas turbine bearin
 <!-- ======= Re-Engineering ======= -->
 <section class="services">
   <div class="container">
+    {% if site.brand_preview %}
+    <div class="row align-items-center">
+      <div class="col-lg-5">
+        <img src="{{ '/assets/img/completed-bearing-with-seals.webp' | relative_url }}" class="img-fluid" alt="Completed steam turbine bearing assembly with seals" width="800" height="600" loading="lazy" decoding="async">
+      </div>
+      <div class="col-lg-7 pt-4 pt-lg-0">
+        <h2>Steam turbine bearing rebuild</h2>
+        <p>Working with the service company, Oiltech used damaged parts and partial drawings to produce manufacturing drawings for the journal and equalising thrust bearing assemblies, housings and seals. Reusable components were repaired and the remaining parts were remanufactured.</p>
+        <a href="{{ '/case-studies/turbine-wreckage-to-certified-rebuild/' | relative_url }}" class="cta-btn">Read the steam turbine rebuild case study</a>
+        <p class="mt-3"><a class="text-reset text-decoration-underline" href="{{ '/re-engineering/' | relative_url }}">Bearing re-engineering and replacement</a></p>
+      </div>
+    </div>
+    {% else %}
     <div class="row">
       <div class="col-lg-5">
         <img src="{{ '/assets/img/reengheader.jpg' | relative_url }}" class="img-fluid" style="width: 100%;" alt="Re-engineering bearings for power generation" loading="lazy">
@@ -137,6 +150,7 @@ keywords: "power generation bearings, steam turbine bearings, gas turbine bearin
         <a href="{{ '/re-engineering/' | relative_url }}" class="cta-btn" style="margin-top: 10px; display: inline-block;">View Re-Engineering</a>
       </div>
     </div>
+    {% endif %}
   </div>
 </section><!-- End Re-Engineering -->
 
