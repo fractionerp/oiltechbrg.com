@@ -645,15 +645,6 @@
   .brand-nav .brand-nav-contact { border: 0; padding-inline: 0; }
 }
 
-@media (width > 52em) {
-  .brand-home .brand-photo-hero-media {
-    inset-inline: max(32%, calc(50% - 13rem)) max(2.5rem, calc(50% - 39rem));
-  }
-  .brand-home .brand-photo-hero-media::after {
-    background: linear-gradient(90deg, var(--ink), rgb(14 26 43 / 92%) 28%, transparent 65% 84%, var(--ink));
-  }
-}
-
 @media (max-width: 52em) {
   .brand-footer-inner { grid-template-columns: 1fr; }
   .brand-photo-hero-content {
