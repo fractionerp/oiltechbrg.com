@@ -621,8 +621,8 @@
 .brand-footer address { font-style: normal; }
 .brand-footer ul { margin: 0; padding: 0; list-style: none; }
 .brand-footer-contact { display: grid; justify-items: start; margin-top: .75rem; }
-.brand-footer a { display: inline-block; min-height: 28px; text-underline-offset: .2em; }
-.brand-footer a:hover { color: var(--whitemetal); }
+.brand-footer a { display: inline-block; min-height: 28px; text-decoration: none; }
+.brand-footer a:is(:hover, :focus-visible) { color: var(--whitemetal); }
 .brand-footer-legal { border-top: 1px solid var(--dark-rule); padding-block: 1rem; }
 
 @media (prefers-reduced-motion: reduce) {
@@ -643,6 +643,15 @@
   .brand-nav a, .brand-nav summary { min-height: 44px; padding-block: .65rem; }
   .brand-nav details ul { position: static; width: auto; max-width: none; padding: 0 0 .3rem .8rem; border: 0; }
   .brand-nav .brand-nav-contact { border: 0; padding-inline: 0; }
+}
+
+@media (width > 52em) {
+  .brand-home .brand-photo-hero-media {
+    inset-inline: max(32%, calc(50% - 13rem)) max(2.5rem, calc(50% - 39rem));
+  }
+  .brand-home .brand-photo-hero-media::after {
+    background: linear-gradient(90deg, var(--ink), rgb(14 26 43 / 92%) 28%, transparent 65% 84%, var(--ink));
+  }
 }
 
 @media (max-width: 52em) {
