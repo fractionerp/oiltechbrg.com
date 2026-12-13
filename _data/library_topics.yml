@@ -1,0 +1,53 @@
+- id: design-and-lubrication
+  title: Design and lubrication
+  description: Oil-film formation, bearing geometry, preload and rotordynamic coefficients.
+  introduction: Start with how the oil film carries load, then compare journal bearing designs and the geometry and coefficients used to specify them.
+  guides:
+    - /technical-library/hydrodynamic-lubrication/
+    - /technical-library/fixed-profile-vs-tilting-pad-journal-bearings/
+    - /technical-library/journal-bearing-preload-explained/
+    - /technical-library/bearing-stiffness-damping-coefficients/
+  supporting_link:
+    label: Bearing design and analysis
+    url: /bearing-design-analysis/
+
+- id: materials-and-specifications
+  title: Materials and specifications
+  description: Whitemetal alloys, backings, lining thickness and bond quality.
+  introduction: Compare lining and backing materials, then review the composition, geometry and manufacturing requirements that belong on a bearing specification.
+  guides:
+    - /technical-library/whitemetal-alloys/
+    - /technical-library/fluid-film-bearing-material-selection/
+    - /technical-library/whitemetal-bearing-backing-materials/
+    - /technical-library/whitemetal-bearing-thickness-guide/
+    - /technical-library/copper-free-whitemetal-bearings/
+    - /technical-library/dehydrogenation-of-steel-bearing-backings/
+  supporting_link:
+    label: Bearing manufacturing and inspection
+    url: /bearing-manufacturing/
+
+- id: temperature-and-instrumentation
+  title: Temperature and instrumentation
+  description: Bearing temperature limits, sensor selection, positioning and testing.
+  introduction: Use these guides together to specify where to measure bearing temperature, choose and verify the sensor, and interpret the reading against the appropriate limit.
+  guides:
+    - /technical-library/bearing-temperature-sensors/
+    - /technical-library/bearing-temperature-limits/
+  supporting_link:
+    label: J Series bearing specifications
+    url: /j-series-equalising-thrust-bearings/
+
+- id: failure-analysis
+  title: Failure analysis
+  description: Damage patterns, likely causes and inspection checks for whitemetal bearings.
+  introduction: Use the damage pattern to guide an investigation. Each guide describes visible signs, possible causes and checks that can help establish what happened.
+  guides:
+    - /technical-library/bearing-failure/oil-starvation-wiping/
+    - /technical-library/bearing-failure/electrical-discharge/
+    - /technical-library/bearing-failure/fatigue/
+    - /technical-library/bearing-failure/contamination-scoring/
+    - /technical-library/bearing-failure/misalignment/
+    - /technical-library/bearing-failure/black-scab-wire-wool/
+  supporting_link:
+    label: Compare bearing failure modes
+    url: /bearing-failure-modes/

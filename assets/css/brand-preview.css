@@ -119,6 +119,7 @@
 }
 .brand-hero h1 { max-width: 15ch; }
 .brand-hero .brand-intro { max-width: 49ch; }
+.brand-home { --section-space: clamp(3.75rem, 6.25vw, 5.75rem); }
 .brand-home h2 { font-size: clamp(1.75rem, 3.2vw, 2.75rem); }
 .brand-home .brand-hero h1 { font-size: clamp(2.125rem, 4.4vw, 3.75rem); max-width: 17ch; }
 .brand-home .brand-hero-inner { padding-block: clamp(2.75rem, 5vw, 4.5rem) clamp(3.5rem, 6vw, 5.5rem); }
@@ -188,14 +189,6 @@
 .brand-columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem; margin-top: 2.25rem; }
 .brand-columns p { margin-top: .4rem; }
 .brand-columns h3 a { text-decoration: none; }
-.brand-columns-marked li::before {
-  content: "";
-  display: block;
-  width: 2rem;
-  height: 1px;
-  margin-bottom: .75rem;
-  background: var(--amber);
-}
 .brand-columns-ruled { border-top: 1px solid var(--mist); padding-top: 1.25rem; }
 .brand .brand-text-link { display: inline-block; margin-top: 1.4rem; color: var(--ink); font-weight: 500; text-underline-offset: .25em; }
 .brand .brand-text-link:hover { text-decoration-thickness: 2px; }
@@ -218,6 +211,113 @@
 .brand-drawing { display: grid; place-items: center; min-width: 0; padding: 1.75rem; background: var(--whitemetal); }
 .brand-drawing img { width: auto; height: clamp(12rem, 30vw, 23rem); object-fit: contain; }
 .brand .brand-note { font-size: .9375rem; }
+
+.brand-library {
+  padding-bottom: var(--section-space);
+}
+.brand-library-intro {
+  padding-block: clamp(2.5rem, 5vw, 4.5rem) clamp(1.75rem, 4vw, 3rem);
+}
+.brand .brand-library-intro h1 {
+  font-size: clamp(2.125rem, 4.4vw, 3.75rem);
+  max-width: 24ch;
+}
+.brand-library-back {
+  display: inline-block;
+  margin-bottom: 1.25rem;
+  font-size: .9375rem;
+  text-underline-offset: .25em;
+}
+.brand-library-section {
+  padding-block: 1.75rem;
+}
+.brand .brand-library-section h2,
+.brand .brand-article-content h2 {
+  margin-bottom: 1rem;
+  font-size: clamp(1.65rem, 2.75vw, 2.5rem);
+}
+.brand-library-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.brand-library-grid a {
+  display: block;
+  height: 100%;
+  padding: clamp(1rem, 3vw, 1.75rem);
+  border: 1px solid var(--mist);
+  text-decoration: none;
+}
+.brand-library-grid a:hover {
+  border-color: var(--steel);
+}
+.brand-library-grid a:hover h3 {
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+.brand-library-grid p {
+  margin-top: .5rem;
+}
+.brand-library-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1.5rem;
+  margin: 1.25rem 0 0;
+  padding: 1.25rem 0 0;
+  border-top: 1px solid var(--mist);
+  list-style: none;
+  font-size: .9375rem;
+}
+.brand-library-nav a, .brand-article-content a {
+  text-underline-offset: .25em;
+}
+.brand-library-nav a[aria-current="page"] {
+  color: var(--ink);
+  font-weight: 600;
+}
+.brand-article-content {
+  width: min(100% - 3rem, 56rem);
+  margin-inline: auto;
+}
+.brand-article-content > section {
+  padding-block: 1.75rem;
+  border-top: 1px solid var(--mist);
+}
+.brand-article-content .row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+.brand-article-content .row > :only-child {
+  grid-column: 1 / -1;
+}
+.brand-article-content .row .row, .brand-article-content h3 + p {
+  margin-top: .5rem;
+}
+.brand-article-content .table-responsive {
+  overflow-x: auto;
+}
+.brand-article-content table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .9375rem;
+  text-align: left;
+}
+.brand-article-content th, .brand-article-content td {
+  padding: .7rem;
+  border-bottom: 1px solid var(--mist);
+}
+.brand-article-content thead {
+  background: var(--mist);
+  color: var(--ink);
+}
+.brand-article-content td {
+  font-family: var(--mono);
+}
 
 .brand-footer { border-top: 1px solid var(--dark-rule); background: var(--ink); color: #b5c0cc; font-size: .9375rem; }
 .brand-footer-inner { display: grid; grid-template-columns: 1.4fr 1fr 1.4fr; gap: 1.5rem; padding-block: 2rem; }
@@ -253,4 +353,6 @@
   .brand-product-list span { grid-column: 1 / -1; }
   .brand-specifications div { grid-template-columns: 1fr; gap: .2rem; }
   .brand .brand-button { padding-inline: .8rem; }
+  .brand-library-grid, .brand-article-content .row { grid-template-columns: 1fr; }
+  .brand-article-content { width: calc(100% - 2.5rem); }
 }

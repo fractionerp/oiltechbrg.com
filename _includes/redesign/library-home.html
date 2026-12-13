@@ -1,0 +1,25 @@
+<div class="brand-library">
+  <header class="brand-shell brand-library-intro">
+    <h1>Technical library</h1>
+    <p class="brand-intro">Engineering references for specifying, inspecting and maintaining hydrodynamic whitemetal bearings.</p>
+  </header>
+
+  <section class="brand-shell brand-library-section" aria-labelledby="library-topics">
+    <h2 id="library-topics">Browse by topic</h2>
+    <ul class="brand-library-grid">
+      {% for topic in site.data.library_topics %}
+      {% assign topic_page = site.pages | where: "topic", topic.id | first %}
+      <li><a href="{{ topic_page.url | relative_url }}">
+        <h3>{{ topic.title | escape }}</h3>
+        <p>{{ topic.description | escape }}</p>
+      </a></li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="brand-shell brand-library-section" aria-labelledby="library-quick-reference">
+    <h2 id="library-quick-reference">Quick reference</h2>
+    {% assign guides = "/technical-library/bearing-rules-of-thumb/|/technical-library/bearing-terminology/" | split: "|" %}
+    {% include redesign/library-guides.html urls=guides %}
+  </section>
+</div>

@@ -1,0 +1,21 @@
+---
+layout: page
+---
+{% assign topic = site.data.library_topics | where: "id", page.topic | first %}
+<div class="brand-library">
+  <header class="brand-shell brand-library-intro">
+    <a class="brand-library-back" href="{{ '/technical-library/' | relative_url }}">← Technical library</a>
+    <h1>{{ topic.title | escape }}</h1>
+    <p class="brand-intro">{{ topic.introduction | escape }}</p>
+  </header>
+
+  <section class="brand-shell brand-library-section" aria-labelledby="topic-guides">
+    <h2 id="topic-guides">Guides</h2>
+    {% include redesign/library-guides.html urls=topic.guides %}
+    <a class="brand-text-link" href="{{ topic.supporting_link.url | relative_url }}">{{ topic.supporting_link.label | escape }}</a>
+  </section>
+
+  <div class="brand-shell">
+    {% include redesign/library-topics.html active=page.topic %}
+  </div>
+</div>

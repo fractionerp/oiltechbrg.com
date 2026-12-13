@@ -1,0 +1,11 @@
+<ul class="brand-product-list">
+  {% for url in include.urls %}
+  {% assign guide = site.pages | where: "url", url | first %}
+  <li>
+    <a href="{{ guide.url | relative_url }}">
+      <strong>{{ guide.heading | default: guide.title | split: " | " | first | escape }}</strong>
+      <span>{{ guide.description | escape }}</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>

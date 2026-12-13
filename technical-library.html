@@ -1,5 +1,6 @@
 ---
 layout: page
+brand_preview: true
 title: "Bearing Technical Library"
 description: "Technical guidance on whitemetal and Babbitt bearing failure analysis, design, lubrication, inspection, repair, materials and installation."
 keywords: "bearing technical library, whitemetal bearing guide, white metal bearing technical support, babbitt bearing failure analysis, hydrodynamic bearing guide"
@@ -92,6 +93,9 @@ last_modified_at: 2026-08-29
 }
 </script>
 
+{% if site.brand_preview %}
+  {% include redesign/library-home.html %}
+{% else %}
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/bearing-trouble-shooting.webp' | relative_url }}" class="hero-bg" alt="Engineers assessing a whitemetal bearing for failure analysis">
   <div class="hero-overlay"></div>
@@ -292,3 +296,4 @@ last_modified_at: 2026-08-29
     <div class="cta-buttons"><a href="{{ '/contact/' | relative_url }}" class="cta-btn">Ask an Engineer</a><a href="{{ '/technical-services/' | relative_url }}" class="cta-btn cta-btn-outline">Technical Services</a></div>
   </div></div>
 </section>
+{% endif %}

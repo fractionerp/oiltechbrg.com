@@ -1,5 +1,6 @@
 ---
 layout: page
+brand_preview: true
 title: "White Metal Bearing Alloys | Whitemetal & Babbitt"
 description: "Technical guide to white metal bearing alloys, also called whitemetal or Babbitt: composition, standards, properties and selection for hydrodynamic bearings."
 keywords: "white metal bearings, whitemetal bearings, babbitt bearings, white metal bearing alloy, whitemetal alloy, babbitt alloy, BS3332, ASTM B23, bearing alloy composition, tin based alloy, lead based alloy"
@@ -39,6 +40,20 @@ last_modified_at: 2026-08-29
 }
 </script>
 
+{% assign section_heading = 'h3' %}
+{% assign item_heading = 'h4' %}
+{% if site.brand_preview %}
+  {% assign section_heading = 'h2' %}
+  {% assign item_heading = 'h3' %}
+  <article class="brand-library">
+    <header class="brand-article-content brand-library-intro">
+      <a class="brand-library-back" href="{{ '/technical-library/materials-and-specifications/' | relative_url }}">← Materials and specifications</a>
+      <h1>White Metal Bearing Alloys</h1>
+      <p class="brand-intro">Whitemetal and Babbitt composition, properties, standards and selection for hydrodynamic bearings.</p>
+      <a class="brand-text-link" href="#alloy-compositions">View typical alloy compositions</a>
+    </header>
+    <div class="brand-article-content">
+{% else %}
 <!-- ======= Page Hero ======= -->
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/slide/j-series.JPG' | relative_url }}" class="hero-bg" alt="White metal and whitemetal bearing alloys">
@@ -48,6 +63,7 @@ last_modified_at: 2026-08-29
     <p>Whitemetal and Babbitt composition, properties, standards and selection for hydrodynamic bearings.</p>
   </div>
 </section><!-- End Page Hero -->
+{% endif %}
 
 <!-- ======= Overview ======= -->
 <section class="positioning">
@@ -64,13 +80,13 @@ last_modified_at: 2026-08-29
 <section class="who-we-support">
   <div class="container">
     <div class="section-title">
-      <h3><span>What Is a White Metal or Babbitt Bearing?</span></h3>
+      <{{ section_heading }}><span>What Is a White Metal or Babbitt Bearing?</span></{{ section_heading }}>
     </div>
     <div class="row justify-content-center g-4">
       <div class="col-lg-5 col-md-6">
         <div class="support-box">
           <div class="icon"><i class="ri-flask-line"></i></div>
-          <h4>Alloy Composition</h4>
+          <{{ item_heading }}>Alloy Composition</{{ item_heading }}>
           <p>White metal bearing alloy is typically composed of:</p>
           <ul>
             <li>Tin (Sn) or lead (Pb) as the base metal</li>
@@ -83,7 +99,7 @@ last_modified_at: 2026-08-29
       <div class="col-lg-5 col-md-6">
         <div class="support-box">
           <div class="icon"><i class="ri-microscope-line"></i></div>
-          <h4>Material Structure</h4>
+          <{{ item_heading }}>Material Structure</{{ item_heading }}>
           <p>The material structure consists of:</p>
           <ul>
             <li>A soft matrix — providing conformability and embeddability</li>
@@ -100,34 +116,34 @@ last_modified_at: 2026-08-29
 <section class="why-oiltech">
   <div class="container">
     <div class="section-title">
-      <h3><span>Why Whitemetal Is Used in Bearings</span></h3>
+      <{{ section_heading }}><span>Why Whitemetal Is Used in Bearings</span></{{ section_heading }}>
     </div>
     <div class="row justify-content-center g-4">
       <div class="col-lg-3 col-md-6">
         <div class="why-box">
           <div class="icon"><i class="ri-speed-line"></i></div>
-          <h4>Low Friction</h4>
+          <{{ item_heading }}>Low Friction</{{ item_heading }}>
           <p>Enables smooth operation and reduced wear.</p>
         </div>
       </div>
       <div class="col-lg-3 col-md-6">
         <div class="why-box">
           <div class="icon"><i class="ri-shape-line"></i></div>
-          <h4>Conformability</h4>
+          <{{ item_heading }}>Conformability</{{ item_heading }}>
           <p>Adapts to minor shaft misalignment and surface imperfections.</p>
         </div>
       </div>
       <div class="col-lg-3 col-md-6">
         <div class="why-box">
           <div class="icon"><i class="ri-shield-check-line"></i></div>
-          <h4>Embeddability</h4>
+          <{{ item_heading }}>Embeddability</{{ item_heading }}>
           <p>Absorbs contaminants, preventing damage to shafts.</p>
         </div>
       </div>
       <div class="col-lg-3 col-md-6">
         <div class="why-box">
           <div class="icon"><i class="ri-alarm-warning-line"></i></div>
-          <h4>Emergency Running</h4>
+          <{{ item_heading }}>Emergency Running</{{ item_heading }}>
           <p>Provides protection during transient conditions and lubrication issues.</p>
         </div>
       </div>
@@ -139,7 +155,7 @@ last_modified_at: 2026-08-29
 <section class="cta">
   <div class="container">
     <div class="text-center">
-      <h3>Limitations of Whitemetal</h3>
+      <{{ section_heading }}>Limitations of Whitemetal</{{ section_heading }}>
       <p>Understanding limitations is just as important as strengths:</p>
       <p>Relatively low fatigue strength | <a href="{{ '/technical-library/bearing-temperature-limits/' | relative_url }}">Limited temperature capability</a> | Performance dependent on lubrication quality</p>
       <p>This is why correct alloy selection and bearing design are critical.</p>
@@ -148,16 +164,16 @@ last_modified_at: 2026-08-29
 </section><!-- End Limitations -->
 
 <!-- ======= Types of Alloys ======= -->
-<section class="who-we-support" style="background: #f5f7fa;">
+<section class="who-we-support"{% unless site.brand_preview %} style="background: #f5f7fa;"{% endunless %}>
   <div class="container">
     <div class="section-title">
-      <h3><span>Types of Whitemetal Alloys</span></h3>
+      <{{ section_heading }}><span>Types of Whitemetal Alloys</span></{{ section_heading }}>
     </div>
     <div class="row justify-content-center g-4">
       <div class="col-lg-5 col-md-6">
         <div class="support-box">
           <div class="icon"><i class="ri-medal-line"></i></div>
-          <h4>Tin-Based Alloys (High Performance)</h4>
+          <{{ item_heading }}>Tin-Based Alloys (High Performance)</{{ item_heading }}>
           <p>Used in turbines, compressors and high-speed, high-load applications.</p>
           <ul>
             <li>Higher fatigue resistance</li>
@@ -169,7 +185,7 @@ last_modified_at: 2026-08-29
       <div class="col-lg-5 col-md-6">
         <div class="support-box">
           <div class="icon"><i class="ri-money-pound-circle-line"></i></div>
-          <h4>Lead-Based Alloys (Cost &amp; Corrosion Focused)</h4>
+          <{{ item_heading }}>Lead-Based Alloys (Cost &amp; Corrosion Focused)</{{ item_heading }}>
           <p>Used in lower load applications and cost-sensitive environments.</p>
           <ul>
             <li>Lower cost</li>
@@ -186,7 +202,7 @@ last_modified_at: 2026-08-29
 <section class="services">
   <div class="container-fluid">
     <div class="section-title">
-      <h3><span>Common Industry Standards</span></h3>
+      <{{ section_heading }}><span>Common Industry Standards</span></{{ section_heading }}>
       <p>Whitemetal alloys are typically manufactured to international standards, ensuring composition consistency across applications.</p>
     </div>
     <div class="row justify-content-center">
@@ -195,25 +211,25 @@ last_modified_at: 2026-08-29
           <div class="col-lg-3 col-md-6">
             <div class="icon-box">
               <div class="icon"><i class="ri-file-list-3-line"></i></div>
-              <h4 class="title">BS 3332</h4>
+              <{{ item_heading }} class="title">BS 3332</{{ item_heading }}>
             </div>
           </div>
           <div class="col-lg-3 col-md-6">
             <div class="icon-box">
               <div class="icon"><i class="ri-file-list-3-line"></i></div>
-              <h4 class="title">ASTM B23</h4>
+              <{{ item_heading }} class="title">ASTM B23</{{ item_heading }}>
             </div>
           </div>
           <div class="col-lg-3 col-md-6">
             <div class="icon-box">
               <div class="icon"><i class="ri-file-list-3-line"></i></div>
-              <h4 class="title">ISO 4381</h4>
+              <{{ item_heading }} class="title">ISO 4381</{{ item_heading }}>
             </div>
           </div>
           <div class="col-lg-3 col-md-6">
             <div class="icon-box">
               <div class="icon"><i class="ri-file-list-3-line"></i></div>
-              <h4 class="title">JIS H5401</h4>
+              <{{ item_heading }} class="title">JIS H5401</{{ item_heading }}>
             </div>
           </div>
         </div>
@@ -223,12 +239,12 @@ last_modified_at: 2026-08-29
 </section><!-- End Industry Standards -->
 
 <!-- ======= Alloy Compositions Table ======= -->
-<section class="info-rows">
+<section class="info-rows"{% if site.brand_preview %} id="alloy-compositions"{% endif %}>
   <div class="container">
     <div class="section-title">
-      <h3><span>Typical Alloy Compositions</span></h3>
+      <{{ section_heading }}{% if site.brand_preview %} id="alloy-compositions-title"{% endif %}><span>Typical Alloy Compositions</span></{{ section_heading }}>
     </div>
-    <div class="table-responsive">
+    <div class="table-responsive"{% if site.brand_preview %} tabindex="0" role="region" aria-labelledby="alloy-compositions-title"{% endif %}>
       <table class="table table-striped">
         <thead>
           <tr>
@@ -292,7 +308,7 @@ last_modified_at: 2026-08-29
         </tbody>
       </table>
     </div>
-    <p class="text-center" style="color: #888; font-size: 13px; margin-top: 10px;">All values indicative — exact composition depends on specification.</p>
+    <p class="text-center brand-note"{% unless site.brand_preview %} style="color: #888; font-size: 13px; margin-top: 10px;"{% endunless %}>All values indicative — exact composition depends on specification.</p>
   </div>
 </section><!-- End Alloy Compositions -->
 
@@ -300,7 +316,7 @@ last_modified_at: 2026-08-29
 <section class="cta2">
   <div class="container">
     <div class="text-center">
-      <h3>How To Select The Right Alloy</h3>
+      <{{ section_heading }}>How To Select The Right Alloy</{{ section_heading }}>
       <p>Selection depends on operating conditions:</p>
       <p>High speed / high load (turbines, compressors) → Tin-based alloys with higher fatigue resistance</p>
       <p>Moderate load / cost-sensitive applications → Lead-based alloys</p>
@@ -314,7 +330,7 @@ last_modified_at: 2026-08-29
 <section class="services">
   <div class="container-fluid">
     <div class="section-title">
-      <h3><span>Engineering Considerations</span></h3>
+      <{{ section_heading }}><span>Engineering Considerations</span></{{ section_heading }}>
       <p>Whitemetal performance is influenced by multiple factors — material selection should not be considered in isolation.</p>
     </div>
     <div class="row justify-content-center">
@@ -323,28 +339,28 @@ last_modified_at: 2026-08-29
           <div class="col-lg-3 col-md-6">
             <div class="icon-box">
               <div class="icon"><i class="ri-drop-line"></i></div>
-              <h4 class="title">Oil Film Thickness</h4>
+              <{{ item_heading }} class="title">Oil Film Thickness</{{ item_heading }}>
               <p class="description">Typically 25–75 microns in operation.</p>
             </div>
           </div>
           <div class="col-lg-3 col-md-6">
             <div class="icon-box">
               <div class="icon"><i class="ri-scales-3-line"></i></div>
-              <h4 class="title">Load Distribution</h4>
+              <{{ item_heading }} class="title">Load Distribution</{{ item_heading }}>
               <p class="description">Load distribution and alignment.</p>
             </div>
           </div>
           <div class="col-lg-3 col-md-6">
             <div class="icon-box">
               <div class="icon"><i class="ri-temp-hot-line"></i></div>
-              <h4 class="title">Lubrication Quality</h4>
+              <{{ item_heading }} class="title">Lubrication Quality</{{ item_heading }}>
               <p class="description">Lubrication quality and temperature.</p>
             </div>
           </div>
           <div class="col-lg-3 col-md-6">
             <div class="icon-box">
               <div class="icon"><i class="ri-pulse-line"></i></div>
-              <h4 class="title">Rotor Dynamics</h4>
+              <{{ item_heading }} class="title">Rotor Dynamics</{{ item_heading }}>
               <p class="description">Rotor dynamics and vibration.</p>
             </div>
           </div>
@@ -368,14 +384,14 @@ last_modified_at: 2026-08-29
 <section class="industries-home">
   <div class="container">
     <div class="section-title">
-      <h3><span>Related Services</span></h3>
+      <{{ section_heading }}><span>Related Services</span></{{ section_heading }}>
     </div>
     <div class="row justify-content-center g-4">
       <div class="col-lg-4 col-md-6">
         <a href="{{ '/bearing-manufacturing/' | relative_url }}" style="text-decoration: none;">
           <div class="industry-card">
             <div class="icon"><i class="ri-settings-5-line"></i></div>
-            <h4>Bearing Manufacturing &amp; Supply</h4>
+            <{{ item_heading }}>Bearing Manufacturing &amp; Supply</{{ item_heading }}>
           </div>
         </a>
       </div>
@@ -383,7 +399,7 @@ last_modified_at: 2026-08-29
         <a href="{{ '/whitemetal-bearing-repair/' | relative_url }}" style="text-decoration: none;">
           <div class="industry-card">
             <div class="icon"><i class="ri-tools-fill"></i></div>
-            <h4>Bearing Repair &amp; Re-Babbitting</h4>
+            <{{ item_heading }}>Bearing Repair &amp; Re-Babbitting</{{ item_heading }}>
           </div>
         </a>
       </div>
@@ -391,7 +407,7 @@ last_modified_at: 2026-08-29
         <a href="{{ '/technical-services/' | relative_url }}" style="text-decoration: none;">
           <div class="industry-card">
             <div class="icon"><i class="ri-search-eye-line"></i></div>
-            <h4>Failure Analysis &amp; Engineering Support</h4>
+            <{{ item_heading }}>Failure Analysis &amp; Engineering Support</{{ item_heading }}>
           </div>
         </a>
       </div>
@@ -400,6 +416,11 @@ last_modified_at: 2026-08-29
 </section><!-- End Related Services -->
 
 <!-- ======= Final CTA ======= -->
+{% if site.brand_preview %}
+      {% include redesign/library-topics.html %}
+    </div>
+  </article>
+{% else %}
 <section class="final-cta">
   <div class="container">
     <div class="text-center">
@@ -412,3 +433,4 @@ last_modified_at: 2026-08-29
     </div>
   </div>
 </section><!-- End Final CTA -->
+{% endif %}

@@ -4,3 +4,4 @@ baseurl: "/oiltechbrg.com/newsite"
 destination: "_site/newsite"
 keep_files: []
 brand_preview: true
+include: [_preview]
