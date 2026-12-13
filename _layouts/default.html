@@ -4,10 +4,11 @@
 {% assign redesign = false %}
 {% if site.brand_preview and page.brand_preview %}
   {% assign redesign = true %}
+  {% assign brand_asset_version = site.time | date: '%s' %}
 {% endif %}
 
 <head>
-{% include head.html redesign=redesign %}
+{% include head.html redesign=redesign brand_asset_version=brand_asset_version %}
 </head>
 
 {% if redesign %}
@@ -16,7 +17,7 @@
 {% include redesign/header.html %}
 {{ content }}
 {% include redesign/footer.html %}
-<script src="{{ '/assets/js/brand-preview.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/brand-preview.js' | relative_url }}?v={{ brand_asset_version }}" defer></script>
 {% else %}
 <body>
 
