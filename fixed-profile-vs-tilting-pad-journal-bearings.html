@@ -252,6 +252,9 @@ last_modified_at: 2026-08-29
   <div class="container"><div class="text-center">
     <h3>Need to Select or Upgrade a Journal Bearing?</h3>
     <p>Send the bearing and housing drawings with shaft, load, speed, oil and vibration data for a fixed-profile or tilting-pad design review.</p>
+    {% if site.brand_preview %}
+    <p>For manufacture to your drawing or repeat supply, see <a class="text-reset text-decoration-underline" href="{{ '/oem-bearing-supply/' | relative_url }}">OEM journal bearing supply</a>.</p>
+    {% endif %}
     <div class="cta-buttons"><a href="{{ '/contact/' | relative_url }}" class="cta-btn">Ask an Engineer</a><a href="{{ '/bearing-design-analysis/' | relative_url }}" class="cta-btn cta-btn-outline">Design and Analysis</a></div>
   </div></div>
 </section>
