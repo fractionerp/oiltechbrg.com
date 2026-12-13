@@ -103,7 +103,7 @@ keywords: "contact oiltech, bearing enquiry, bearing quote, urgent bearing repai
 
       <!-- Contact Form -->
       <div class="col-lg-6 col-md-7">
-        <div class="contact-form-box p-4">
+        <div class="contact-form-box p-4"{% if site.brand_preview %} id="enquiry-form" style="scroll-margin-top: 6rem;"{% endif %}>
           <form action="https://formspree.io/f/mknkdwgo" method="POST">
             <div class="form-group mb-4">
               <label for="name">Name *</label>
