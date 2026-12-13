@@ -7,6 +7,7 @@
   --mist: #dde1e5;
   --dark-rule: #344256;
   --mono: "IBM Plex Mono", monospace;
+  --nav-font-size: .875rem;
   --section-space: clamp(3.75rem, 8.35vw, 7.5rem);
   margin: 0;
   background: var(--whitemetal);
@@ -73,7 +74,7 @@
 .brand-header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 5.5rem; }
 .brand-logo { flex: 0 0 auto; }
 .brand-logo img { width: 7.25rem; height: auto; }
-.brand-nav { font-size: .9375rem; }
+.brand-nav { font-size: var(--nav-font-size); }
 .brand-nav ul { margin: 0; padding: 0; list-style: none; }
 .brand-nav > ul { display: flex; align-items: center; gap: clamp(.65rem, 1.4vw, 1.65rem); }
 .brand-nav a, .brand-nav summary { display: block; padding-block: .6rem; text-decoration: none; }
@@ -109,7 +110,7 @@
   background: transparent;
   color: inherit;
   padding-inline: .85rem;
-  font: 400 .9375rem/1.2 "IBM Plex Sans", system-ui, sans-serif;
+  font: 400 var(--nav-font-size)/1.2 "IBM Plex Sans", system-ui, sans-serif;
   cursor: pointer;
 }
 
@@ -235,7 +236,7 @@
 }
 .brand-library-search label, .brand-library-topics summary {
   color: var(--ink);
-  font-size: .9375rem;
+  font-size: var(--nav-font-size);
   font-weight: 500;
 }
 .brand-library-search-controls {
@@ -316,7 +317,7 @@
   margin: .35rem 0 0;
   padding: 0;
   list-style: none;
-  font-size: .9375rem;
+  font-size: var(--nav-font-size);
 }
 .brand-library-nav a {
   display: block;
@@ -334,7 +335,6 @@
   border-color: var(--amber);
   background: var(--mist);
   color: var(--ink);
-  font-weight: 600;
 }
 .brand p.brand-library-search-status {
   margin: 0;
@@ -436,7 +436,7 @@
     border-bottom: 1px solid var(--mist);
   }
   .brand-library-search { margin-bottom: .65rem; }
-  .brand-library-topics summary { min-height: 44px; }
+  .brand-library-topics summary, .brand-library-nav a { min-height: 44px; }
 }
 
 @media (max-width: 43em) {
