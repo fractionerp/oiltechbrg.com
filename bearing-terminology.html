@@ -76,9 +76,14 @@ last_modified_at: 2026-08-29
       <h2>Technical Glossary</h2>
       <h3><span>Find a Bearing Term</span></h3>
     </div>
+    {% if site.brand_preview %}
+    <label class="terminology-search-label" for="term-search">Search bearing terminology</label>
+    {% endif %}
     <div class="terminology-search">
-      <i class="ri-search-line"></i>
+      <i class="ri-search-line" aria-hidden="true"></i>
+      {% unless site.brand_preview %}
       <label for="term-search">Search bearing terminology</label>
+      {% endunless %}
       <input type="search" id="term-search" placeholder="Search terms such as sleeve, clearance or oil film" autocomplete="off">
       <span id="term-count" aria-live="polite">36 terms</span>
     </div>

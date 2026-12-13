@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<main id="main">
+<main id="main"{% if site.brand_preview %} tabindex="-1"{% endif %}>
   {% assign library_page = false %}
   {% if page.url contains '/technical-library/' or page.url == '/bearing-failure-modes/' %}
     {% assign library_page = true %}

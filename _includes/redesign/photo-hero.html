@@ -1,10 +1,18 @@
-<section id="hero" class="brand-hero brand-dark brand-photo-hero">
+{% assign type_alternative = false %}
+{% if include.type_sample and include.type_sample != 'plex' %}
+  {% assign type_alternative = true %}
+{% endif %}
+<section{% unless type_alternative %} id="hero"{% endunless %} class="brand-hero brand-dark brand-photo-hero">
   <div class="brand-shell brand-photo-hero-content">
     <div class="brand-photo-hero-copy">
       {% if include.label %}
       <p class="brand-label">{{ include.label | escape }}</p>
       {% endif %}
+      {% if type_alternative %}
+      <h3 class="brand-type-sample-heading">{{ include.heading | escape }}</h3>
+      {% else %}
       <h1>{{ include.heading | escape }}</h1>
+      {% endif %}
       <p class="brand-intro">{{ include.intro | escape }}</p>
       <div class="brand-actions">
         <a class="brand-button brand-button-primary" href="{{ include.primary_url }}">{{ include.primary | escape }}</a>
@@ -13,6 +21,6 @@
     </div>
   </div>
   <div class="brand-photo-hero-media">
-    <img src="{{ include.image | relative_url }}" alt="{{ include.image_alt | escape }}" width="{{ include.image_width }}" height="{{ include.image_height }}" fetchpriority="high">
+    <img src="{{ include.image | relative_url }}" alt="{% unless type_alternative %}{{ include.image_alt | escape }}{% endunless %}" width="{{ include.image_width }}" height="{{ include.image_height }}"{% if type_alternative %} loading="lazy" decoding="async"{% else %} fetchpriority="high"{% endif %}>
   </div>
 </section>

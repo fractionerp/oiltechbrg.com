@@ -79,6 +79,9 @@
 <link href="{{ '/assets/css/style.css' | relative_url }}" rel="stylesheet">
 {% endif %}
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+{% if page.url == '/' %}
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet">
+{% endif %}
 <link href="{{ '/assets/css/brand-preview.css' | relative_url }}?v={{ include.brand_asset_version }}" rel="stylesheet">
 {% if include.legacy_content %}
 <link href="{{ '/assets/css/brand-legacy.css' | relative_url }}?v={{ include.brand_asset_version }}" rel="stylesheet">

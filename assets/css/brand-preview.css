@@ -17,18 +17,21 @@
 }
 
 .brand *, .brand *::before, .brand *::after { box-sizing: border-box; }
-.brand a { color: inherit; }
+.brand a { color: inherit; overflow-wrap: anywhere; }
+.brand :is(button, input, select, textarea) { font-family: inherit; }
 .brand img { display: block; max-width: 100%; }
 .brand :focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.brand :is(#main, #library-search-heading):focus { outline: none; }
 
 .brand h1, .brand h2, .brand h3 {
   margin: 0;
   color: var(--ink);
   line-height: 1.09;
+  overflow-wrap: anywhere;
 }
 
 .brand h1, .brand h2 { font-weight: 300; letter-spacing: -.035em; }
-.brand h1 { font-size: clamp(2.375rem, 5.65vw, 5.25rem); overflow-wrap: break-word; }
+.brand h1 { font-size: clamp(2.375rem, 5.65vw, 5.25rem); }
 .brand h2 { font-size: clamp(2rem, 3.75vw, 3.75rem); }
 .brand h3 { font-size: 1.25rem; line-height: 1.3; font-weight: 500; }
 .brand p { margin: 0.95rem 0 0; max-width: 65ch; }
@@ -103,11 +106,11 @@
   background: var(--ink);
 }
 .brand-nav details li + li { border-top: 1px solid var(--dark-rule); }
-.brand-nav .brand-nav-contact { border: 1px solid var(--dark-rule); padding-inline: .9rem; }
+.brand-nav .brand-nav-contact { border: 1px solid var(--steel); padding-inline: .9rem; }
 .brand-menu-toggle {
   display: none;
   min-height: 44px;
-  border: 1px solid var(--dark-rule);
+  border: 1px solid var(--steel);
   background: transparent;
   color: inherit;
   padding-inline: .85rem;
@@ -127,6 +130,25 @@
   font-size: clamp(2.125rem, 4.4vw, 3.75rem);
   max-width: 17ch;
 }
+.brand-type-inter { font-family: "Inter", "IBM Plex Sans", system-ui, sans-serif; }
+.brand-type-instrument { font-family: "Instrument Sans", "IBM Plex Sans", system-ui, sans-serif; }
+.brand-type-caption { background: var(--mist); }
+.brand .brand-type-caption :is(p, h2) {
+  margin: 0 auto;
+  padding-block: .6rem;
+  max-width: none;
+  color: var(--graphite);
+  font: 500 .875rem/1.5 "IBM Plex Sans", system-ui, sans-serif;
+}
+.brand-home .brand-type-sample-heading {
+  max-width: 17ch;
+  color: inherit;
+  font-size: clamp(2.125rem, 4.4vw, 3.75rem);
+  font-weight: 300;
+  line-height: 1.09;
+  letter-spacing: -.035em;
+}
+.brand-type-instrument .brand-type-sample-heading { font-weight: 400; }
 .brand-service-proof {
   margin-top: 1.65rem;
   padding-top: 1.25rem;
@@ -211,7 +233,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, var(--ink), rgb(14 26 43 / 94%) 12%, rgb(14 26 43 / 28%) 37%, transparent 65%);
+  background: linear-gradient(90deg, var(--ink), rgb(14 26 43 / 92%) 28%, transparent 70%);
   pointer-events: none;
 }
 .brand-actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.75rem; }
@@ -231,6 +253,8 @@
 .brand .brand-button-primary { border-color: var(--amber); background: var(--amber); color: var(--ink); }
 .brand .brand-button-primary:hover { border-color: var(--whitemetal); background: var(--whitemetal); }
 .brand-dark .brand-button-primary:focus-visible { outline-color: var(--whitemetal); }
+.brand-dark .brand-button:not(.brand-button-primary) { border-color: var(--steel); }
+.brand-dark .brand-button:not(.brand-button-primary):hover { border-color: var(--whitemetal); }
 .brand .brand-button-outline {
   gap: .65rem;
   border-color: var(--amber-deep);
@@ -474,7 +498,7 @@
   text-underline-offset: .25em;
 }
 .brand-library-nav a[aria-current] {
-  border-color: var(--amber);
+  border-color: var(--amber-deep);
   background: var(--mist);
   color: var(--ink);
 }
@@ -552,6 +576,15 @@
 .brand-footer-contact { display: grid; align-content: start; }
 .brand-footer-links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
 .brand-footer a { width: fit-content; text-underline-offset: .2em; }
+.brand-footer-links a { min-height: 24px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .brand *, .brand *::before, .brand *::after {
+    animation-duration: .01ms !important;
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
 
 @media (max-width: 62em) {
   .brand-header-inner { min-height: 4.75rem; flex-wrap: wrap; }

@@ -74,7 +74,7 @@ last_modified_at: 2026-07-31
       <h3><span>From Shaft Motion to Bearing Reaction Force</span></h3>
       <p>For small perturbations, a common convention writes the bearing reaction as the negative sum of stiffness, damping and added-mass contributions.</p>
     </div>
-    <div class="coeff-equation" aria-label="Bearing force equals negative stiffness matrix times displacement minus damping matrix times velocity minus mass matrix times acceleration">
+    <div class="coeff-equation" role="img" aria-label="Bearing force equals negative stiffness matrix times displacement minus damping matrix times velocity minus mass matrix times acceleration">
       <strong>F<sub>b</sub></strong><span>=</span><strong>&minus; ( K q + C q&#775; + M q&#776; )</strong>
     </div>
     <div class="row g-4 align-items-stretch">
@@ -143,9 +143,9 @@ last_modified_at: 2026-07-31
 <section class="coeff-units section-bg">
   <div class="container">
     <div class="section-title"><h2>Units and Terminology</h2><h3><span>Keep Dimensional and Normalised Data Separate</span></h3></div>
-    <div class="table-responsive">
+    <div class="table-responsive" tabindex="0" role="region" aria-label="Bearing coefficient units">
       <table class="table coeff-table">
-        <thead><tr><th>Quantity</th><th>Common SI unit</th><th>Common scaled form</th><th>Meaning</th></tr></thead>
+        <thead><tr><th scope="col">Quantity</th><th scope="col">Common SI unit</th><th scope="col">Common scaled form</th><th scope="col">Meaning</th></tr></thead>
         <tbody>
           <tr><td>Stiffness K</td><td><strong>N/m</strong></td><td>MN/m</td><td>Incremental reaction force per unit displacement.</td></tr>
           <tr><td>Damping C</td><td><strong>N&middot;s/m</strong></td><td>kN&middot;s/m</td><td>Incremental reaction force per unit relative velocity.</td></tr>
