@@ -1,8 +1,9 @@
 <nav class="brand-library-nav" aria-label="Library topics">
   <ul>
+    <li><a href="{{ '/technical-library/' | relative_url }}"{% if page.url == '/technical-library/' %} aria-current="page"{% endif %}>Library overview</a></li>
     {% for topic in site.data.library_topics %}
     {% assign topic_page = site.pages | where: "topic", topic.id | first %}
-    <li><a href="{{ topic_page.url | relative_url }}"{% if include.active == topic.id %} aria-current="page"{% endif %}>{{ topic.title | escape }}</a></li>
+    <li><a href="{{ topic_page.url | relative_url }}"{% if page.topic == topic.id %} aria-current="page"{% elsif page.library_topic == topic.id %} aria-current="location"{% endif %}>{{ topic.title | escape }}</a></li>
     {% endfor %}
   </ul>
 </nav>

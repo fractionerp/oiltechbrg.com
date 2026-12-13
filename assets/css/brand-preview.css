@@ -213,10 +213,61 @@
 .brand .brand-note { font-size: .9375rem; }
 
 .brand-library {
+  --library-top-space: clamp(2.5rem, 5vw, 4.5rem);
+  display: grid;
+  grid-template-columns: minmax(13rem, 16rem) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1.75rem, 4vw, 4rem);
   padding-bottom: var(--section-space);
 }
 .brand-library-intro {
-  padding-block: clamp(2.5rem, 5vw, 4.5rem) clamp(1.75rem, 4vw, 3rem);
+  padding-block: var(--library-top-space) clamp(1.75rem, 4vw, 3rem);
+}
+.brand-library-sidebar {
+  position: sticky;
+  top: 1.5rem;
+  margin-top: var(--library-top-space);
+  padding-inline-end: 1.25rem;
+  border-inline-end: 1px solid var(--mist);
+}
+.brand-library-search {
+  margin-bottom: 1.5rem;
+}
+.brand-library-search label, .brand-library-topics summary {
+  color: var(--ink);
+  font-size: .9375rem;
+  font-weight: 500;
+}
+.brand-library-search-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  margin-top: .5rem;
+}
+.brand-library-search-controls input, .brand-library-search-controls button {
+  min-width: 0;
+  min-height: 44px;
+  padding: .5rem;
+  border: 1px solid var(--steel);
+  border-radius: 0;
+  font: inherit;
+}
+.brand-library-search-controls input {
+  background: var(--whitemetal);
+  color: var(--ink);
+}
+.brand-library-search-controls button {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--whitemetal);
+  font-size: .875rem;
+  cursor: pointer;
+}
+.brand-library-search-controls button:focus-visible {
+  outline-color: var(--ink);
+}
+.brand-library-topics summary {
+  padding-block: .4rem;
+  cursor: pointer;
 }
 .brand .brand-library-intro h1 {
   font-size: clamp(2.125rem, 4.4vw, 3.75rem);
@@ -262,24 +313,57 @@
   margin-top: .5rem;
 }
 .brand-library-nav ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .75rem 1.5rem;
-  margin: 1.25rem 0 0;
-  padding: 1.25rem 0 0;
-  border-top: 1px solid var(--mist);
+  margin: .35rem 0 0;
+  padding: 0;
   list-style: none;
   font-size: .9375rem;
+}
+.brand-library-nav a {
+  display: block;
+  padding: .6rem .65rem;
+  border-inline-start: 2px solid transparent;
+  text-decoration: none;
+}
+.brand-library-nav a:hover {
+  text-decoration: underline;
 }
 .brand-library-nav a, .brand-article-content a {
   text-underline-offset: .25em;
 }
-.brand-library-nav a[aria-current="page"] {
+.brand-library-nav a[aria-current] {
+  border-color: var(--amber);
+  background: var(--mist);
   color: var(--ink);
   font-weight: 600;
 }
+.brand p.brand-library-search-status {
+  margin: 0;
+}
+.brand p.brand-library-search-status:not(:empty) {
+  padding-top: var(--library-top-space);
+  font-size: .9375rem;
+}
+.brand-library-search-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .5rem 1rem;
+}
+.brand-library-clear {
+  min-height: 44px;
+  padding: .35rem .5rem;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: .9375rem;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+  cursor: pointer;
+}
 .brand-article-content {
-  width: min(100% - 3rem, 56rem);
+  width: min(100%, 56rem);
   margin-inline: auto;
 }
 .brand-article-content > section {
@@ -342,6 +426,19 @@
   .brand-nav .brand-nav-contact { border: 0; padding-inline: 0; }
 }
 
+@media (max-width: 52em) {
+  .brand-library { display: block; }
+  .brand-library-sidebar {
+    position: static;
+    margin-top: 0;
+    padding: 1.25rem 0 .75rem;
+    border: 0;
+    border-bottom: 1px solid var(--mist);
+  }
+  .brand-library-search { margin-bottom: .65rem; }
+  .brand-library-topics summary { min-height: 44px; }
+}
+
 @media (max-width: 43em) {
   .brand-shell { width: calc(100% - 2.5rem); }
   .brand-split, .brand-hero-inner, .brand-footer-inner { grid-template-columns: 1fr; }
@@ -354,5 +451,4 @@
   .brand-specifications div { grid-template-columns: 1fr; gap: .2rem; }
   .brand .brand-button { padding-inline: .8rem; }
   .brand-library-grid, .brand-article-content .row { grid-template-columns: 1fr; }
-  .brand-article-content { width: calc(100% - 2.5rem); }
 }

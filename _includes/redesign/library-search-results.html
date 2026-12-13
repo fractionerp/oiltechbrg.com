@@ -1,0 +1,18 @@
+<p class="brand-library-search-status" role="status"></p>
+<section id="library-search-results" class="brand-library-section" aria-labelledby="library-search-heading" hidden>
+  <div class="brand-library-search-heading">
+    <h2 id="library-search-heading" tabindex="-1">Search results</h2>
+    <button type="button" class="brand-library-clear">Clear search</button>
+  </div>
+  {% assign entries = site.pages | where_exp: "entry", "entry.url contains '/technical-library/'" | where_exp: "entry", "entry.url != '/technical-library/'" | where_exp: "entry", "entry.redirect_to == nil" | sort_natural: "title" %}
+  <ul class="brand-product-list">
+    {% for entry in entries %}
+    <li data-library-keywords="{{ entry.keywords | escape }}" hidden>
+      <a href="{{ entry.url | relative_url }}">
+        <strong>{{ entry.heading | default: entry.title | split: " | " | first | escape }}</strong>
+        <span>{{ entry.description | escape }}</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

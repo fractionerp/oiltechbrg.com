@@ -1,0 +1,14 @@
+<aside class="brand-library-sidebar" aria-label="Technical library navigation">
+  <form class="brand-library-search" role="search" aria-label="Technical library" hidden>
+    <label for="library-query">Search the library</label>
+    <div class="brand-library-search-controls">
+      <input id="library-query" type="search" name="q" placeholder="e.g. preload or RTD" maxlength="120" spellcheck="false" aria-controls="library-search-results">
+      <button type="submit">Search</button>
+    </div>
+  </form>
+
+  <details class="brand-library-topics" open>
+    <summary>Browse topics</summary>
+    {% include redesign/library-topics.html %}
+  </details>
+</aside>
