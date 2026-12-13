@@ -1,0 +1,48 @@
+---
+layout: page
+brand_preview: true
+title: Emergency Whitemetal Bearing Repair
+description: Call Oiltech about urgent whitemetal or Babbitt bearing repair. Find out what to send, confirm dispatch arrangements and discuss your required return date.
+permalink: /urgent-bearing-repair/
+---
+
+{% assign urgent_phone = site.company.phone | remove: ' ' | remove: '(0)' | prepend: 'tel:' %}
+<div class="brand-service">
+  <section class="brand-section brand-dark brand-hero">
+    <div class="brand-shell">
+      <h1>Urgent bearing repair</h1>
+      <p class="brand-intro">Call when a whitemetal or Babbitt bearing failure has stopped your equipment. We’ll discuss the damage, repair availability and your required return date.</p>
+      <div class="brand-actions">
+        <a class="brand-button brand-button-primary" href="{{ urgent_phone }}">Call {{ site.company.phone }}</a>
+        <a class="brand-button" href="mailto:{{ site.company.email }}?subject=Urgent%20bearing%20repair">Email bearing photographs</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="brand-section" aria-labelledby="urgent-details">
+    <div class="brand-shell brand-split brand-split-narrow">
+      <div>
+        <h2 id="urgent-details">What to have ready</h2>
+        <p>Call with what you have. If photographs or drawings are available, send them by email so we can review them during the discussion.</p>
+      </div>
+      <dl class="brand-specifications">
+        <div><dt>Equipment</dt><dd>Machine type, bearing reference or dimensions, and any available drawings.</dd></div>
+        <div><dt>Damage</dt><dd>Photographs of the bearing and shaft, with a brief description of what happened.</dd></div>
+        <div><dt>Return date</dt><dd>When you need the bearing back, its current location, and the best number to call you on.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="brand-section brand-mist" aria-labelledby="urgent-dispatch">
+    <div class="brand-shell brand-split brand-split-narrow">
+      <h2 id="urgent-dispatch">Before you dispatch</h2>
+      <div>
+        <p>Call to confirm how and where to send the bearing. Inspection helps determine whether we can re-line and machine it, or whether the damage calls for replacement or re-engineering.</p>
+        <div class="brand-actions">
+          <a class="brand-button brand-button-outline" href="{{ '/case-studies/turbine-wreckage-to-certified-rebuild/' | relative_url }}">Read the turbine rebuild case study</a>
+          <a class="brand-button brand-button-outline" href="{{ '/whitemetal-bearing-repair/#planned-overhaul' | relative_url }}">Planned overhaul enquiries</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>

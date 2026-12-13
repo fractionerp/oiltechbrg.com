@@ -1,0 +1,52 @@
+<header id="hero" class="brand-library-intro brand-library-index-intro">
+  <a class="brand-library-back" href="{{ '/technical-library/' | relative_url }}">← Technical library</a>
+  <h1>Whitemetal bearing failure modes</h1>
+  <p class="brand-intro">Compare visible damage on whitemetal (Babbitt) journal and thrust bearings. Use the closest pattern to decide what to inspect next.</p>
+</header>
+
+<section id="failure-guides" class="brand-library-section" aria-labelledby="failure-guides-heading">
+  <h2 id="failure-guides-heading">Compare damage patterns</h2>
+  <ul class="brand-failure-grid" role="list">
+    {% for mode in site.data.failure_modes %}
+    <li class="brand-failure-card">
+      <img src="{{ mode.image | relative_url }}" alt="{{ mode.alt | escape }}" width="640" height="{{ mode.image_height }}" loading="lazy" decoding="async">
+      <div>
+        <h3><a href="{{ mode.url | relative_url }}">{{ mode.title | downcase | capitalize | escape }} <span aria-hidden="true">→</span></a></h3>
+        <p>{{ mode.pattern | escape }}</p>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="brand-library-section brand-failure-investigation" aria-labelledby="investigation-heading">
+  <div class="brand-split brand-split-narrow">
+    <div>
+      <h2 id="investigation-heading">How to investigate</h2>
+      <p>Different causes can leave similar marks. Check the damage pattern against the operating history, oil supply and condition of the shaft.</p>
+    </div>
+    <ol class="brand-workflow" role="list">
+      <li>
+        <span class="brand-workflow-step" aria-hidden="true">01</span>
+        <div><h3>Record the evidence</h3><p>Photograph the bearing and mating surfaces before cleaning. Record the bearing position and orientation, and retain relevant oil, filter or debris samples.</p></div>
+      </li>
+      <li>
+        <span class="brand-workflow-step" aria-hidden="true">02</span>
+        <div><h3>Review operating data</h3><p>Check load, speed, temperature, oil pressure and flow, vibration, alarms and any recent maintenance.</p></div>
+      </li>
+      <li>
+        <span class="brand-workflow-step" aria-hidden="true">03</span>
+        <div><h3>Test possible causes</h3><p>Inspect clearances, alignment, shaft geometry, oil paths and the lining bond to see which causes fit the evidence.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="brand-library-section" aria-labelledby="failure-enquiry-heading">
+  <h2 id="failure-enquiry-heading">Discuss a bearing failure</h2>
+  <p>Share photographs, operating data and the failure history so we can review the damage and discuss next steps.</p>
+  <div class="brand-actions">
+    <a class="brand-button brand-button-outline" href="{{ '/contact/#enquiry-form' | relative_url }}">Request a failure assessment</a>
+    <a class="brand-button brand-button-outline" href="{{ '/urgent-bearing-repair/' | relative_url }}">Urgent repair</a>
+  </div>
+</section>

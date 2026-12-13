@@ -15,6 +15,14 @@
     secondary_url=repair_url
   %}
 
+  <section class="brand-home-proof brand-mist" aria-label="Applications and project evidence">
+    <ul class="brand-shell" role="list">
+      <li><a href="#industries">Industries and applications</a><p>Steam and gas turbines, generators, compressors and pumps.</p></li>
+      <li><a href="{{ '/quality-assurance/' | relative_url }}">ISO 9001:2015 certified</a><p>Dimensional inspection and material traceability.</p></li>
+      <li><a href="{{ '/case-studies/leg-journal-bearing/' | relative_url }}">Four journal bearing assemblies</a><p>Reverse engineered from incomplete housings, with running clearance checked before assembly.</p></li>
+    </ul>
+  </section>
+
   <section id="capabilities" class="brand-section">
     <div class="brand-shell">
       <h2>Supply, repair and engineering</h2>
@@ -23,25 +31,18 @@
         <li><h3><a href="{{ '/whitemetal-bearing-repair/' | relative_url }}">Service centres</a></h3><p>Inspection, re-lining, spares and re-engineering for overhaul programmes.</p></li>
         <li><h3><a href="{{ '/technical-services/' | relative_url }}">Plant operators</a></h3><p>Failure investigation, replacement bearings and upgrades for equipment in service.</p></li>
       </ul>
-      <div class="brand-home-proof">
-        <p>ISO 9001:2015 quality management, dimensional inspection and material traceability.</p>
-        <div class="brand-actions">
-          <a class="brand-button brand-button-outline" href="{{ '/quality-assurance/' | relative_url }}">Inspection and traceability</a>
-          <a class="brand-button brand-button-outline" href="{{ '/industries/' | relative_url }}">Industries and applications</a>
-        </div>
-      </div>
     </div>
   </section>
 
-  <section id="products" class="brand-section brand-section-adjacent">
-    <div class="brand-shell brand-split brand-split-narrow">
-      <h2>Bearing ranges</h2>
-      <ul class="brand-product-list">
-        <li><a href="{{ '/journal-bearings/' | relative_url }}"><strong>Journal bearings</strong><span>High-load radial support for turbomachinery and process equipment.</span></a></li>
-        <li><a href="{{ '/t-series-tilt-pad-journal-bearings/' | relative_url }}"><strong>Tilt pad bearings</strong><span>Stability and vibration control for high-speed rotating systems.</span></a></li>
-        <li><a href="{{ '/j-series-equalising-thrust-bearings/' | relative_url }}"><strong>Thrust bearings</strong><span>Axial load management for compressors, turbines and pumps.</span></a></li>
-        <li><a href="{{ '/re-engineering/' | relative_url }}"><strong>Custom engineered</strong><span>Built-to-spec bearings for unique or legacy equipment.</span></a></li>
+  <section id="industries" class="brand-section brand-section-adjacent">
+    <div class="brand-shell">
+      <h2>Industries</h2>
+      <ul class="brand-columns brand-columns-ruled" role="list">
+        <li><h3><a href="{{ '/industries/power-generation/' | relative_url }}">Power generation</a></h3><p>Steam and gas turbines, generators and boiler feed pumps.</p></li>
+        <li><h3><a href="{{ '/industries/oil-gas/' | relative_url }}">Oil and gas</a></h3><p>Gas compressors, drive turbines and process pumps.</p></li>
+        <li><h3><a href="{{ '/industries/marine-offshore/' | relative_url }}">Marine and offshore</a></h3><p>Propulsion, gearbox and auxiliary equipment bearings.</p></li>
       </ul>
+      <a class="brand-text-link" href="{{ '/industries/' | relative_url }}">View all industries</a>
     </div>
   </section>
 
@@ -62,7 +63,19 @@
     </div>
   </section>
 
-  <section id="technical-library" class="brand-section">
+  <section id="products" class="brand-section">
+    <div class="brand-shell brand-split brand-split-narrow">
+      <h2>Bearing ranges</h2>
+      <ul class="brand-product-list">
+        <li><a href="{{ '/journal-bearings/' | relative_url }}"><strong>Journal bearings</strong><span>High-load radial support for turbomachinery and process equipment.</span></a></li>
+        <li><a href="{{ '/t-series-tilt-pad-journal-bearings/' | relative_url }}"><strong>Tilt pad bearings</strong><span>Stability and vibration control for high-speed rotating systems.</span></a></li>
+        <li><a href="{{ '/j-series-equalising-thrust-bearings/' | relative_url }}"><strong>Thrust bearings</strong><span>Axial load management for compressors, turbines and pumps.</span></a></li>
+        <li><a href="{{ '/re-engineering/' | relative_url }}"><strong>Custom engineered</strong><span>Built-to-spec bearings for unique or legacy equipment.</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="technical-library" class="brand-section brand-section-adjacent">
     <div class="brand-shell brand-split brand-split-narrow">
       <div>
         <h2>Technical library</h2>
@@ -75,17 +88,6 @@
         <li><a href="{{ topic_page.url | relative_url }}"><strong>{{ topic.title | escape }}</strong><span>{{ topic.description | escape }}</span></a></li>
         {% endfor %}
       </ul>
-    </div>
-  </section>
-
-  <section id="about-oiltech" class="brand-section brand-section-adjacent">
-    <div class="brand-shell brand-split brand-split-narrow">
-      <h2>Oiltech Bearings</h2>
-      <div>
-        <p>Oiltech was founded in 2018 by three directors with more than 70 years of combined experience, including technology transfer contracts, joint ventures and international business development.</p>
-        <p>From Newcastle, Oiltech supplies bearings worldwide and provides bearing design and finite element analysis for OEMs, including steam turbine manufacturers.</p>
-        <a class="brand-text-link" href="{{ '/bearing-design-analysis/' | relative_url }}">Bearing design and analysis</a>
-      </div>
     </div>
   </section>
 

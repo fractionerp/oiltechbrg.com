@@ -28,7 +28,7 @@
               {% for subitem in item.dropdown %}
               {% if item.title != 'Engineering' or engineering_pages contains subitem.url %}
               {% if subitem.title == 'Emergency Repair' and item.title == 'Services' %}
-              <li><a href="{{ '/whitemetal-bearing-repair/#urgent-repair' | relative_url }}">Urgent repair</a></li>
+              <li><a href="{{ '/urgent-bearing-repair/' | relative_url }}"{% if page.url == '/urgent-bearing-repair/' %} aria-current="page"{% endif %}>Urgent repair</a></li>
               {% else %}
               {% assign subitem_title = subitem.title %}
               {% if subitem.url == '/technical-services/' %}

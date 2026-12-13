@@ -1,35 +1,47 @@
 - title: Fatigue
   url: /technical-library/bearing-failure/fatigue/
   image: /assets/img/failures/fatigue.webp
+  image_height: 480
   alt: Fatigue cracking and material loss in a whitemetal bearing lining
+  pattern: Networks of cracks, flaking or missing pieces of lining.
   summary: Cyclic loading, vibration and high temperature can initiate cracks and lead to lining pullout.
 
 - title: Oil Starvation & Wiping
   url: /technical-library/bearing-failure/oil-starvation-wiping/
   image: /assets/img/failures/oil-starvation.webp
+  image_height: 427
   alt: Wiped whitemetal bearing caused by oil starvation
+  pattern: Smeared lining in the direction of rotation, sometimes with heat discolouration.
   summary: Interrupted or inadequate lubrication can collapse the oil film, causing rubbing, smearing and melting.
 
 - title: Wire Wool & Black Scab
   url: /technical-library/bearing-failure/black-scab-wire-wool/
   image: /assets/img/failures/black-scab.webp
+  image_height: 480
   alt: Black scab and wire wool damage on a whitemetal bearing
+  pattern: A hard, dark inclusion in the lining or fine wire-like metal debris.
   summary: Embedded hard particles can machine the shaft and generate wire-like metallic debris.
 
 - title: Contamination & Scoring
   url: /technical-library/bearing-failure/contamination-scoring/
   image: /assets/img/failures/contamination.webp
+  image_height: 411
   alt: Contamination scoring across a whitemetal bearing surface
+  pattern: Circumferential grooves, embedded particles or matching score lines on the shaft.
   summary: Dirt or metallic debris in the lubricant can score the lining and damage the mating surface.
 
 - title: Misalignment
   url: /technical-library/bearing-failure/misalignment/
   image: /assets/img/failures/misalignment.webp
+  image_height: 400
   alt: Uneven whitemetal bearing damage caused by misalignment
+  pattern: Wear concentrated at one end or edge, often with a diagonal or tapered contact mark.
   summary: Geometric or operational misalignment concentrates load and temperature at an edge or end of the bearing.
 
 - title: Electrical Discharge
   url: /technical-library/bearing-failure/electrical-discharge/
   image: /assets/img/failures/electrical-discharge.webp
+  image_height: 480
   alt: Electrical discharge pitting in a whitemetal bearing lining
+  pattern: Fine pits, a frosted surface or branching spark tracks.
   summary: Stray current or shaft magnetism can produce pitting, frosting or spark tracks across the bearing surface.

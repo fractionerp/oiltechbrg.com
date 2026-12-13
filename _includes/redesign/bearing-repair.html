@@ -23,7 +23,10 @@
     <section id="urgent-repair">
       <h2>Urgent breakdown</h2>
       <p>Call to discuss availability. Have the machine type, bearing reference or dimensions, and required return date ready. Photographs of the damage can help with the initial assessment.</p>
-      <a class="brand-text-link" href="{{ repair_call_url }}">Call {{ site.company.phone }}</a>
+      <div class="brand-actions">
+        <a class="brand-button brand-button-outline" href="{{ repair_call_url }}">Call {{ site.company.phone }}</a>
+        <a class="brand-button brand-button-outline" href="{{ '/urgent-bearing-repair/' | relative_url }}">Urgent repair details</a>
+      </div>
     </section>
   </div>
 
@@ -34,23 +37,23 @@
         <p>We assess the condition of the shell or pads before recommending re-lining, re-engineering or replacement. We repair fixed-profile and tilting-pad journal bearings and thrust bearings from turbines, compressors, generators, pumps and gearboxes.</p>
         <a class="brand-text-link" href="{{ '/bearing-failure-modes/' | relative_url }}">Identify bearing damage patterns</a>
       </div>
-      <ol class="brand-repair-process" role="list" aria-label="Repair stages">
+      <ol class="brand-workflow" role="list" aria-label="Repair stages">
         <li>
-          <span class="brand-repair-step" aria-hidden="true">01</span>
+          <span class="brand-workflow-step" aria-hidden="true">01</span>
           <div>
             <h3>Assess</h3>
             <p>Inspect the bearing, record its condition and define the repair scope.</p>
           </div>
         </li>
         <li>
-          <span class="brand-repair-step" aria-hidden="true">02</span>
+          <span class="brand-workflow-step" aria-hidden="true">02</span>
           <div>
             <h3>Restore</h3>
             <p>Where suitable, strip the damaged lining, prepare the backing and re-line. Machine to the agreed dimensions.</p>
           </div>
         </li>
         <li>
-          <span class="brand-repair-step" aria-hidden="true">03</span>
+          <span class="brand-workflow-step" aria-hidden="true">03</span>
           <div>
             <h3>Verify</h3>
             <p>Check critical dimensions and inspect the lining.</p>

@@ -1,5 +1,6 @@
 ---
 layout: page
+brand_preview: true
 topic: failure-analysis
 title: "Whitemetal Bearing Failure Analysis Guide"
 description: "Compare common whitemetal and Babbitt bearing failure modes, recognise visible damage patterns and access dedicated diagnosis and corrective-action guides."
@@ -27,6 +28,9 @@ last_modified_at: 2026-07-31
 }
 </script>
 
+{% if site.brand_preview %}
+  {% include redesign/failure-modes.html %}
+{% else %}
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/slide/repair.jpeg' | relative_url }}" class="hero-bg" alt="Whitemetal bearing undergoing failure inspection">
   <div class="hero-overlay"></div>
@@ -104,3 +108,4 @@ last_modified_at: 2026-07-31
     <div class="cta-buttons"><a href="{{ '/contact/' | relative_url }}" class="cta-btn">Request Failure Analysis</a><a href="{{ '/technical-library/' | relative_url }}" class="cta-btn cta-btn-outline">Technical Library</a></div>
   </div></div>
 </section>
+{% endif %}
