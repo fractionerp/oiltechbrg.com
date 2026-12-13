@@ -1,15 +1,14 @@
-<header class="brand-library-intro">
+<header class="brand-library-intro brand-library-home-intro">
   <h1>Technical library</h1>
   <p class="brand-intro">Engineering references for specifying, inspecting and maintaining hydrodynamic whitemetal bearings.</p>
 </header>
 
-<section class="brand-library-section" aria-labelledby="library-topics">
-  <h2 id="library-topics">Browse by topic</h2>
+<section class="brand-library-section" aria-label="Library topics">
   <ul class="brand-library-grid">
     {% for topic in site.data.library_topics %}
     {% assign topic_page = site.pages | where: "topic", topic.id | first %}
     <li><a href="{{ topic_page.url | relative_url }}">
-      <h3>{{ topic.title | escape }}</h3>
+      <h2>{{ topic.title | escape }}</h2>
       <p>{{ topic.description | escape }}</p>
     </a></li>
     {% endfor %}
