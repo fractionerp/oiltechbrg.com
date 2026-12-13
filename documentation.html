@@ -1,11 +1,15 @@
 ---
 layout: page
+brand_preview: true
 title: "Documentation & Policies"
 description: "Company documentation, quality policies, health and safety, and environmental policies for Oiltech Bearings Ltd."
 keywords: "oiltech documentation, quality policy, health safety policy, environmental policy"
 robots: noindex
 ---
 
+{% if site.brand_preview %}
+  {% include redesign/documentation.html %}
+{% else %}
 <!-- ======= Header Section ======= -->
 <section class="positioning" style="margin-top: 70px; padding: 60px 0;">
   <div class="container">
@@ -106,3 +110,4 @@ robots: noindex
     </div>
   </div>
 </section><!-- End Final CTA -->
+{% endif %}

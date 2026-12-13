@@ -1,5 +1,6 @@
 ---
 layout: default
+brand_preview: true
 title: "404 - Page Not Found"
 description: "Page not found"
 noindex: true
@@ -7,6 +8,20 @@ permalink: /404.html
 sitemap: false
 ---
 
+{% if site.brand_preview %}
+<main id="main" class="brand-service">
+  <section class="brand-section brand-dark">
+    <div class="brand-shell">
+      <h1>Page not found</h1>
+      <p class="brand-intro">Use the bearing product range or the Technical Library to find the page you need.</p>
+      <div class="brand-actions">
+        <a class="brand-button brand-button-primary" href="{{ '/babbitt-bearing-product-ranges/' | relative_url }}">Bearing product range</a>
+        <a class="brand-button" href="{{ '/technical-library/' | relative_url }}">Technical Library</a>
+      </div>
+    </div>
+  </section>
+</main>
+{% else %}
 <!-- ======= Header ======= -->
 <header id="header" class="fixed-top header-inner-pages">
   <div class="container-fluid d-flex align-items-center justify-content-between">
@@ -43,3 +58,4 @@ sitemap: false
   to { transform: rotate(360deg); }
 }
 </style>
+{% endif %}

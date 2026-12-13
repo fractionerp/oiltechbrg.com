@@ -1,22 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
 
-{% assign redesign = false %}
-{% if site.brand_preview and page.brand_preview %}
-  {% assign redesign = true %}
+{% assign legacy_content = false %}
+{% if site.brand_preview %}
   {% assign brand_asset_version = site.time | date: '%s' %}
+  {% unless page.brand_preview %}{% assign legacy_content = true %}{% endunless %}
 {% endif %}
 
 <head>
-{% include head.html redesign=redesign brand_asset_version=brand_asset_version %}
+{% include head.html redesign=site.brand_preview legacy_content=legacy_content brand_asset_version=brand_asset_version %}
 </head>
 
-{% if redesign %}
-<body class="brand">
+{% if site.brand_preview %}
+<body class="brand{% if legacy_content %} brand-legacy{% endif %}">
 <a class="brand-skip" href="#main">Skip to content</a>
 {% include redesign/header.html %}
 {{ content }}
 {% include redesign/footer.html %}
+{% if legacy_content %}
+<script src="{{ '/assets/vendor/bootstrap/js/bootstrap.bundle.min.js' | relative_url }}" defer></script>
+{% endif %}
 <script src="{{ '/assets/js/brand-preview.js' | relative_url }}?v={{ brand_asset_version }}" defer></script>
 {% else %}
 <body>

@@ -1,0 +1,32 @@
+{% assign phone_url = site.company.phone | remove: ' ' | remove: '(0)' | prepend: 'tel:' %}
+<div class="brand-service">
+  <section id="hero" class="brand-section brand-dark brand-hero">
+    <div class="brand-shell">
+      <h1>Contact Oiltech</h1>
+      <p class="brand-intro">Talk to us about bearing manufacture, design, repair or failure assessment.</p>
+      <div class="brand-actions">
+        <a class="brand-button brand-button-primary" href="#enquiry-form">Send an enquiry</a>
+        <a class="brand-button" href="{{ phone_url }}">Call for urgent repair</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="brand-section">
+    <div class="brand-shell brand-split">
+      <div>
+        <h2>What to include</h2>
+        <dl class="brand-specifications">
+          <div><dt>New manufacture</dt><dd>Part number, drawing revision, quantities and delivery date.</dd></div>
+          <div><dt>Repair</dt><dd>Machine type, bearing condition and required return date.</dd></div>
+          <div><dt>Engineering</dt><dd>Application, operating conditions and the issue you want to address.</dd></div>
+        </dl>
+        <p>To share drawings or photographs, email <a href="mailto:{{ site.company.email }}">{{ site.company.email }}</a>.</p>
+        <a class="brand-text-link" href="{{ phone_url }}">Call {{ site.company.phone }}</a>
+      </div>
+      <div id="enquiry-form">
+        <h2>Send an enquiry</h2>
+        {% include enquiry-form.html %}
+      </div>
+    </div>
+  </section>
+</div>

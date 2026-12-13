@@ -1,0 +1,52 @@
+{% assign series = site.data.series_specs[include.series] %}
+{% assign contact_url = '/contact/#enquiry-form' | relative_url %}
+<div class="brand-service">
+  {% include redesign/photo-hero.html
+    heading=series.name
+    intro=series.intro
+    image=series.photo
+    image_alt=series.photo_alt
+    image_width=series.photo_width
+    image_height=series.photo_height
+    primary="Discuss your requirements"
+    primary_url=contact_url
+    secondary="View specifications"
+    secondary_url="#about"
+  %}
+
+  <section id="services" class="brand-section">
+    <div id="about" class="brand-shell brand-split">
+      <div>
+        <h2>{{ series.detail_heading }}</h2>
+        <p>{{ series.detail }}</p>
+        <a class="brand-text-link" href="{{ series.guide_url | relative_url }}">{{ series.guide_label }}</a>
+      </div>
+      <div>
+        <h2 class="brand-spec-heading">Specifications</h2>
+        <dl class="brand-specifications">
+          {% for item in series.specifications %}
+          <div><dt>{{ item.label }}</dt><dd>{{ item.value }}</dd></div>
+          {% endfor %}
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="brand-section brand-mist">
+    <div class="brand-shell brand-split brand-split-middle">
+      <div class="brand-drawing">
+        <img src="{{ series.drawing | relative_url }}" alt="Engineering illustration of {{ series.name }}" width="{{ series.drawing_width }}" height="{{ series.drawing_height }}" loading="lazy" decoding="async">
+      </div>
+      <div>
+        <h2>Related specifications and guides</h2>
+        <ul class="brand-result-list">
+          {% for reference in series.related %}
+          <li><a href="{{ reference.url | relative_url }}">{{ reference.title }}</a><br>{{ reference.description }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  {% include redesign/contact.html heading="Discuss your bearing specification" description="Share the machine type, dimensions, loads, speed and oil conditions, or send a drawing or part reference." secondary="View product ranges" secondary_url="/babbitt-bearing-product-ranges/" %}
+</div>

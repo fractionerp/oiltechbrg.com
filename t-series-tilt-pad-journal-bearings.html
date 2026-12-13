@@ -1,11 +1,15 @@
 ---
 layout: page
+brand_preview: true
 title: "T Series Tilting Journal Pad (TJP) Bearings"
 description: "T Series tilt pad journal bearings for high-speed industrial turbomachinery. Flooded or directed lubrication with centre or offset pivot."
 keywords: "tilt pad journal bearings, t-series tilt pad, journal pad bearings, tilt pad bearings, journal bearings"
 last_modified_at: 2026-08-29
 ---
 
+{% if site.brand_preview %}
+  {% include redesign/bearing-series.html series="t-series" %}
+{% else %}
 <!-- ======= Services Section ======= -->
 <section id="services" class="services">
   <div class="container-fluid">
@@ -53,3 +57,4 @@ last_modified_at: 2026-08-29
     </div>
   </div>
 </section><!-- End About Section -->
+{% endif %}

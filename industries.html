@@ -1,10 +1,14 @@
 ---
 layout: page
+brand_preview: true
 title: "Industries & Applications"
 description: "Bearing solutions for power generation, oil & gas, mining, petrochemical, marine and general industry."
 keywords: "power generation bearings, oil gas bearings, marine bearings, mining bearings, petrochemical bearings, turbine bearings, compressor bearings"
 ---
 
+{% if site.brand_preview %}
+  {% include redesign/industries.html %}
+{% else %}
 <!-- ======= Page Hero ======= -->
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/slide/steam-turbine.jpg' | relative_url }}" class="hero-bg" alt="Industries and Applications">
@@ -267,3 +271,4 @@ keywords: "power generation bearings, oil gas bearings, marine bearings, mining 
     </div>
   </div>
 </section><!-- End Final CTA -->
+{% endif %}

@@ -1,0 +1,58 @@
+{% assign oem_url = '/oem-bearing-supply/' | relative_url %}
+{% assign repair_url = '/whitemetal-bearing-repair/' | relative_url %}
+<div class="brand-service">
+  {% include redesign/photo-hero.html
+    heading="Turbine and generator bearings"
+    intro="Whitemetal journal and thrust bearings for steam turbines, gas turbines and generators. Oiltech supports OEM production and service work on equipment already in operation."
+    image="/assets/img/tilt-pad-steam-turbine.webp"
+    image_alt="Whitemetal-lined tilting pads for a steam turbine bearing"
+    image_width=640
+    image_height=480
+    primary="Discuss OEM supply"
+    primary_url=oem_url
+    secondary="Repair and outage support"
+    secondary_url=repair_url
+  %}
+
+  <section class="brand-section">
+    <div class="brand-shell brand-split brand-split-narrow">
+      <div>
+        <h2>Bearing types</h2>
+        <p>Start with shaft loads, speed and oil supply. For manufacture to drawing, include the part reference and drawing revision.</p>
+      </div>
+      <ul class="brand-product-list">
+        <li><a href="{{ '/t-series-tilt-pad-journal-bearings/' | relative_url }}"><strong>Tilting-pad journal bearings</strong><span>Radial support for high-speed turbine and generator shafts.</span></a></li>
+        <li><a href="{{ '/j-series-equalising-thrust-bearings/' | relative_url }}"><strong>Equalising thrust bearings</strong><span>Axial load support with self-levelling pads.</span></a></li>
+        <li><a href="{{ '/journal-bearings/' | relative_url }}"><strong>Fixed-profile journal bearings</strong><span>Options for pumps, exciters and other auxiliary equipment.</span></a></li>
+        <li><a href="{{ '/babbitt-bearing-product-ranges/' | relative_url }}"><strong>Combined bearing assemblies</strong><span>Journal and thrust support integrated into one assembly where the application requires it.</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="brand-section brand-mist">
+    <div class="brand-shell brand-split brand-split-middle">
+      <img class="brand-photo" src="{{ '/assets/img/completed-bearing-with-seals.webp' | relative_url }}" alt="Completed steam turbine bearing assembly with seals" width="800" height="600" loading="lazy" decoding="async">
+      <div>
+        <p class="brand-label">Case study</p>
+        <h2>Steam turbine bearing rebuild</h2>
+        <p>Working with the service company, Oiltech used damaged parts and partial drawings to produce manufacturing drawings for the journal and equalising thrust bearing assemblies, housings and seals. The team repaired reusable components and remanufactured damaged parts.</p>
+        <div class="brand-actions">
+          <a class="brand-button brand-button-outline" href="{{ '/case-studies/turbine-wreckage-to-certified-rebuild/' | relative_url }}">Read the turbine rebuild case study <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="brand-section">
+    <div class="brand-shell">
+      <h2>Support across the bearing lifecycle</h2>
+      <ul class="brand-columns brand-columns-ruled">
+        <li><h3><a href="{{ '/oem-bearing-supply/' | relative_url }}">OEM production</a></h3><p>Make-to-print manufacture, repeat orders and spares.</p></li>
+        <li><h3><a href="{{ '/bearing-design-analysis/' | relative_url }}">Bearing design and analysis</a></h3><p>Oil-film performance, thermal behaviour and bearing stiffness and damping.</p></li>
+        <li><h3><a href="{{ '/whitemetal-bearing-repair/' | relative_url }}">Planned and urgent repair</a></h3><p>Inspection, re-lining and restoration with the service centre or plant team.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  {% include redesign/contact.html heading="Discuss your turbine or generator bearings" description="Share the machine type, bearing reference, scope of work and required delivery or return date." secondary="View industries" secondary_url="/industries/" %}
+</div>

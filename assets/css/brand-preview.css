@@ -256,6 +256,7 @@
 .brand-product-list strong { color: var(--ink); font-size: clamp(1.125rem, 1.6vw, 1.4rem); font-weight: 500; }
 .brand-product-list a:hover strong, .brand-columns h3 a:hover { text-decoration: underline; text-underline-offset: .22em; }
 .brand-product-list span, .brand-columns p { font-size: 1rem; }
+.brand-range-list { margin-top: 1.15rem; }
 
 .brand-columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem; margin-top: 2.25rem; }
 .brand-columns p { margin-top: .4rem; }
@@ -295,6 +296,19 @@
 .brand-home .brand-text-link, .brand-service .brand-text-link {
   text-decoration-color: var(--amber-deep);
 }
+.brand-home-proof {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem 1.5rem;
+  margin-top: 1.75rem;
+  padding: clamp(1rem, 2.25vw, 1.5rem);
+  border-inline-start: 2px solid var(--amber);
+  background: #e9ecee;
+}
+.brand-home-proof .brand-actions { margin: 0; }
+.brand .brand-home-proof p { margin: 0; font-size: 1rem; }
 
 .brand .brand-spec-heading { font-size: 1.65rem; font-weight: 400; letter-spacing: -.02em; }
 .brand-specifications { margin: 1rem 0 0; border-top: 1px solid var(--mist); }
@@ -311,6 +325,35 @@
 .brand-drawing { display: grid; place-items: center; min-width: 0; padding: 1.75rem; background: var(--whitemetal); }
 .brand-drawing img { width: auto; height: clamp(12rem, 30vw, 23rem); object-fit: contain; }
 .brand .brand-note { font-size: .9375rem; }
+
+.brand-contact-form { margin-top: 1.25rem; }
+.brand-contact-form .form-group { margin-bottom: 1rem; }
+.brand-contact-form label {
+  display: block;
+  margin-bottom: .35rem;
+  color: var(--ink);
+  font-weight: 500;
+}
+.brand-contact-form :is(input, textarea) {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: .55rem .65rem;
+  border: 1px solid var(--steel);
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+}
+.brand-contact-form textarea { resize: vertical; }
+.brand-contact-form .small { margin: 0 0 1rem; font-size: .9rem; }
+.brand-contact-form a { text-underline-offset: .2em; }
+.brand-contact-form button { cursor: pointer; }
+.brand .brand-contact-form .brand-button-primary:hover {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--whitemetal);
+}
 
 .brand-library {
   --library-top-space: clamp(2.5rem, 5vw, 4.5rem);

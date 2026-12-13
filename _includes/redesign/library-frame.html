@@ -1,0 +1,10 @@
+<div class="brand-shell brand-library">
+  {% include redesign/library-sidebar.html %}
+  <div>
+    <div id="library-page-content">
+      {{ include.content }}
+    </div>
+    {% include redesign/library-search-results.html %}
+  </div>
+</div>
+<script src="{{ '/assets/js/library-search.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

@@ -1,11 +1,15 @@
 ---
 layout: page
+brand_preview: true
 title: "Quality Assurance for OEM Bearing Supply"
 description: "Quality assurance for OEM hydrodynamic bearings — controlled manufacturing, digital traceability, material certification and consistent performance."
 keywords: "bearing quality assurance, OEM quality control, ISO 4386-1 ultrasonic testing, ISO 4386-3 dye penetrant testing, bearing inspection, material traceability, manufacturing quality, bearing certification"
 last_modified_at: 2026-07-31
 ---
 
+{% if site.brand_preview %}
+  {% include redesign/quality.html %}
+{% else %}
 <!-- ======= Hero Section ======= -->
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/slide/steam-turbine.jpg' | relative_url }}" class="hero-bg" alt="Quality Assurance for OEM Bearing Supply">
@@ -306,3 +310,4 @@ last_modified_at: 2026-07-31
     </div>
   </div>
 </section><!-- End Final CTA -->
+{% endif %}

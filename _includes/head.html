@@ -68,8 +68,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 {% if include.redesign %}
+{% if include.legacy_content %}
+{% if page.preload_image %}
+<link rel="preload" href="{{ page.preload_image | relative_url }}" as="image" fetchpriority="high">
+{% endif %}
+<link href="{{ '/assets/vendor/bootstrap/css/bootstrap.min.css' | relative_url }}" rel="stylesheet">
+<link href="{{ '/assets/vendor/bootstrap-icons/bootstrap-icons.css' | relative_url }}" rel="stylesheet">
+<link href="{{ '/assets/vendor/boxicons/css/boxicons.min.css' | relative_url }}" rel="stylesheet">
+<link href="{{ '/assets/vendor/remixicon/remixicon.css' | relative_url }}" rel="stylesheet">
+<link href="{{ '/assets/css/style.css' | relative_url }}" rel="stylesheet">
+{% endif %}
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
 <link href="{{ '/assets/css/brand-preview.css' | relative_url }}?v={{ include.brand_asset_version }}" rel="stylesheet">
+{% if include.legacy_content %}
+<link href="{{ '/assets/css/brand-legacy.css' | relative_url }}?v={{ include.brand_asset_version }}" rel="stylesheet">
+{% endif %}
 {% else %}
 <link rel="preconnect" href="https://kit.fontawesome.com" crossorigin>
 {% unless site.brand_preview %}

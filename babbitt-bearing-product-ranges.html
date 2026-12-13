@@ -1,5 +1,6 @@
 ---
 layout: page
+brand_preview: true
 title: "Bearing Product Range"
 description: "Hydrodynamic bearing solutions for critical rotating equipment — journal bearings, tilt pad bearings, thrust bearings, combined assemblies and seals."
 keywords: "bearing product range, journal bearings, tilt pad bearings, thrust bearings, equalising thrust bearings, modular thrust bearings, hydrodynamic bearings"
@@ -7,6 +8,9 @@ redirect_from:
   - /products/
 ---
 
+{% if site.brand_preview %}
+  {% include redesign/product-ranges.html %}
+{% else %}
 <!-- ======= Page Hero ======= -->
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/slide/j-series.JPG' | relative_url }}" class="hero-bg" alt="Bearing Product Range">
@@ -424,3 +428,4 @@ redirect_from:
     </div>
   </div>
 </section><!-- End Final CTA -->
+{% endif %}

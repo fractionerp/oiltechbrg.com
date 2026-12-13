@@ -4,7 +4,7 @@
     <h2 id="library-search-heading" tabindex="-1">Search results</h2>
     <button type="button" class="brand-library-clear">Clear search</button>
   </div>
-  {% assign entries = site.pages | where_exp: "entry", "entry.url contains '/technical-library/'" | where_exp: "entry", "entry.url != '/technical-library/'" | where_exp: "entry", "entry.redirect_to == nil" | sort_natural: "title" %}
+  {% assign entries = site.pages | where_exp: "entry", "entry.url contains '/technical-library/' or entry.url == '/bearing-failure-modes/'" | where_exp: "entry", "entry.url != '/technical-library/'" | where_exp: "entry", "entry.redirect_to == nil" | sort_natural: "title" %}
   <ul class="brand-product-list">
     {% for entry in entries %}
     <li data-library-keywords="{{ entry.keywords | escape }}" hidden>

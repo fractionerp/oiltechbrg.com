@@ -3,5 +3,13 @@ layout: default
 ---
 
 <main id="main">
+  {% assign library_page = false %}
+  {% if page.url contains '/technical-library/' or page.url == '/bearing-failure-modes/' %}
+    {% assign library_page = true %}
+  {% endif %}
+  {% if site.brand_preview and library_page %}
+  {% include redesign/library-frame.html content=content %}
+  {% else %}
   {{ content }}
+  {% endif %}
 </main><!-- End #main -->

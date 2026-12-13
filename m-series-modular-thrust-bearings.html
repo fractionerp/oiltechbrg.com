@@ -1,10 +1,14 @@
 ---
 layout: page
+brand_preview: true
 title: "M Series Modular Thrust Bearings"
 description: "M series modular thrust bearings used in turbomachinery"
 keywords: "modular thrust bearings, glacier thrust bearings, compact bearings, direct lubrication thrust bearings, offset pivot thrust bearings"
 ---
 
+{% if site.brand_preview %}
+  {% include redesign/bearing-series.html series="m-series" %}
+{% else %}
 <!-- ======= Services Section ======= -->
 <section id="services" class="services">
   <div class="container-fluid">
@@ -52,3 +56,4 @@ keywords: "modular thrust bearings, glacier thrust bearings, compact bearings, d
     </div>
   </div>
 </section><!-- End About Section -->
+{% endif %}

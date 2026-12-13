@@ -10,12 +10,21 @@ keywords: "re-engineering bearings, reverse engineering, obsolete bearings, bear
   <img src="{{ '/assets/img/slide/leg-journal.jpg' | relative_url }}" class="hero-bg" alt="Re-Engineering Bearings">
   <div class="hero-overlay"></div>
   <div class="hero-content">
+    {% if site.brand_preview %}
+    <h1>Bearing re-engineering and replacement</h1>
+    <p>Reverse engineering and manufacture from existing parts, incomplete drawings or obsolete bearing references.</p>
+    <div class="hero-ctas">
+      <a href="{{ '/contact/#enquiry-form' | relative_url }}" class="btn-hero-primary">Discuss a replacement</a>
+      <a href="{{ '/case-studies/' | relative_url }}" class="btn-hero-secondary">View case studies</a>
+    </div>
+    {% else %}
     <h1>Re-Engineering Critical Bearings When OEM Supply Is No Longer an Option</h1>
     <p>Replacement, reverse engineering and performance optimisation of hydrodynamic bearings — enabling operators and service providers to overcome obsolescence, long lead times and legacy design limitations.</p>
     <div class="hero-ctas">
       <a href="{{ '/contact/' | relative_url }}" class="btn-hero-primary">Request Technical Assessment</a>
       <a href="{{ '/contact/' | relative_url }}" class="btn-hero-secondary">Speak to an Engineer</a>
     </div>
+    {% endif %}
   </div>
 </section><!-- End Page Hero -->
 

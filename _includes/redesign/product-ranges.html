@@ -1,0 +1,52 @@
+{% assign oem_url = '/oem-bearing-supply/' | relative_url %}
+<div class="brand-service">
+  {% include redesign/photo-hero.html
+    heading="Bearing product range"
+    intro="Whitemetal journal and thrust bearings for turbines, compressors and rotating equipment. Select a bearing by load direction, geometry and operating duty."
+    image="/assets/img/header.webp"
+    image_alt="Finished journal bearing assemblies arranged on a workshop bench"
+    image_width=1200
+    image_height=800
+    primary="Compare bearing ranges"
+    primary_url="#products-grid"
+    secondary="OEM bearing supply"
+    secondary_url=oem_url
+  %}
+
+  <section id="products-grid" class="brand-section">
+    <div class="brand-shell brand-split">
+      <div>
+        <h2>Journal bearings</h2>
+        <p>Radial support for shafts in turbines, compressors, pumps and gearboxes.</p>
+        <ul class="brand-product-list brand-range-list">
+          <li><a href="{{ '/journal-bearings/#a-series' | relative_url }}"><strong>A Series</strong><span>Plain fixed-profile journal bearings.</span></a></li>
+          <li><a href="{{ '/journal-bearings/#b-series' | relative_url }}"><strong>B Series</strong><span>Flanged fixed-profile journal bearings.</span></a></li>
+          <li><a href="{{ '/journal-bearings/#c-series' | relative_url }}"><strong>C Series</strong><span>Journal bearings with single or double location faces.</span></a></li>
+          <li><a href="{{ '/t-series-tilt-pad-journal-bearings/' | relative_url }}"><strong>T Series</strong><span>Tilting-pad journal bearings for high-speed turbomachinery.</span></a></li>
+        </ul>
+        <a class="brand-text-link" href="{{ '/technical-library/fixed-profile-vs-tilting-pad-journal-bearings/' | relative_url }}">Compare fixed-profile and tilting-pad designs</a>
+      </div>
+      <div>
+        <h2>Thrust bearings</h2>
+        <p>Axial load support for rotating equipment.</p>
+        <ul class="brand-product-list brand-range-list">
+          <li><a href="{{ '/j-series-equalising-thrust-bearings/' | relative_url }}"><strong>J Series</strong><span>Equalising thrust bearings with self-levelling pads.</span></a></li>
+          <li><a href="{{ '/m-series-modular-thrust-bearings/' | relative_url }}"><strong>M Series</strong><span>Modular thrust bearings with flooded or direct lubrication.</span></a></li>
+        </ul>
+        <a class="brand-text-link" href="{{ '/technical-library/hydrodynamic-lubrication/' | relative_url }}">How journal and thrust bearings carry load</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="brand-section brand-mist">
+    <div class="brand-shell brand-split brand-split-narrow">
+      <h2>Custom assemblies and replacements</h2>
+      <div>
+        <p>Oiltech also supplies combined journal and thrust assemblies, labyrinth seals and other bearing components. Bearing geometry, whitemetal grade, backing material and instrumentation can be specified for the application.</p>
+        <a class="brand-text-link" href="{{ '/legacy-oem-bearing-replacements/' | relative_url }}">Identify a legacy bearing reference</a>
+      </div>
+    </div>
+  </section>
+
+  {% include redesign/contact.html heading="Discuss a bearing specification" description="Share the machine type, shaft diameter, speed, loads and lubrication conditions, or tell us which drawing or part reference you need to match." secondary="Bearing design and analysis" secondary_url="/bearing-design-analysis/" %}
+</div>

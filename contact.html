@@ -1,10 +1,14 @@
 ---
 layout: page
+brand_preview: true
 title: "Contact Us"
 description: "Contact Oiltech Bearings for bearing manufacturing, repair, technical support and engineering services."
 keywords: "contact oiltech, bearing enquiry, bearing quote, urgent bearing repair, technical support"
 ---
 
+{% if site.brand_preview %}
+  {% include redesign/enquiries.html %}
+{% else %}
 <!-- ======= Page Hero ======= -->
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/slide/steam-turbine.jpg' | relative_url }}" class="hero-bg" alt="Contact Oiltech">
@@ -103,42 +107,8 @@ keywords: "contact oiltech, bearing enquiry, bearing quote, urgent bearing repai
 
       <!-- Contact Form -->
       <div class="col-lg-6 col-md-7">
-        <div class="contact-form-box p-4"{% if site.brand_preview %} id="enquiry-form" style="scroll-margin-top: 6rem;"{% endif %}>
-          <form action="https://formspree.io/f/mknkdwgo" method="POST">
-            <div class="form-group mb-4">
-              <label for="name">Name *</label>
-              <input type="text" name="Name" class="form-control" id="name" required>
-            </div>
-
-            <div class="form-group mb-4">
-              <label for="email">Email address *</label>
-              <input type="email" name="Email" class="form-control" id="email" required>
-              <small class="form-text text-muted">We'll never share your email with anyone else.</small>
-            </div>
-
-            <div class="form-group mb-4">
-              <label for="company">Company</label>
-              <input type="text" name="Company" class="form-control" id="company">
-            </div>
-
-            <div class="form-group mb-4">
-              <label for="telephone">Telephone</label>
-              <input type="tel" name="Telephone" class="form-control" id="telephone">
-            </div>
-
-            <div class="form-group mb-4">
-              <label for="message">Message *</label>
-              <textarea class="form-control" id="message" name="Message" rows="5" required></textarea>
-            </div>
-
-            <div class="mb-4">
-              <p class="small">By submitting this form you are accepting the terms of our <a href="{{ '/privacy/' | relative_url }}">privacy policy</a>.</p>
-            </div>
-
-            <div class="text-center">
-              <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
-            </div>
-          </form>
+        <div class="contact-form-box p-4">
+          {% include enquiry-form.html %}
         </div>
       </div>
     </div>
@@ -188,3 +158,4 @@ keywords: "contact oiltech, bearing enquiry, bearing quote, urgent bearing repai
     </div>
   </div>
 </section><!-- End Why Contact -->
+{% endif %}

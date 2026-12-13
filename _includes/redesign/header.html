@@ -22,12 +22,21 @@
               {% if item.title == 'Products' %}
               <li><a href="{{ '/oem-bearing-supply/' | relative_url }}"{% if page.url == '/oem-bearing-supply/' %} aria-current="page"{% endif %}>OEM bearing supply</a></li>
               {% endif %}
+              {% if item.title == 'Case Studies' %}
+              <li><a href="{{ '/case-studies/' | relative_url }}"{% if page.url == '/case-studies/' %} aria-current="page"{% endif %}>All case studies</a></li>
+              {% endif %}
               {% for subitem in item.dropdown %}
               {% if item.title != 'Engineering' or engineering_pages contains subitem.url %}
               {% if subitem.title == 'Emergency Repair' and item.title == 'Services' %}
               <li><a href="{{ '/whitemetal-bearing-repair/#urgent-repair' | relative_url }}">Urgent repair</a></li>
               {% else %}
-              <li><a href="{{ subitem.url | relative_url }}"{% if page.url == subitem.url %} aria-current="page"{% endif %}>{{ subitem.title | escape }}</a></li>
+              {% assign subitem_title = subitem.title %}
+              {% if subitem.url == '/technical-services/' %}
+                {% assign subitem_title = 'Failure investigation' %}
+              {% elsif subitem.url == '/bearing-design-analysis/' %}
+                {% assign subitem_title = 'Bearing design and analysis' %}
+              {% endif %}
+              <li><a href="{{ subitem.url | relative_url }}"{% if page.url == subitem.url %} aria-current="page"{% endif %}>{{ subitem_title | escape }}</a></li>
               {% endif %}
               {% endif %}
               {% endfor %}

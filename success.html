@@ -1,11 +1,23 @@
 ---
 layout: page
+brand_preview: true
 title: "Thanks for Your Request"
 description: "We have received your request"
 noindex: true
 sitemap: false
 ---
 
+{% if site.brand_preview %}
+<section class="brand-section brand-dark">
+  <div class="brand-shell">
+    <h1>Enquiry received</h1>
+    <p class="brand-intro">Thank you. The Oiltech team will review your enquiry and get in touch.</p>
+    <div class="brand-actions">
+      <a class="brand-button" href="{{ '/' | relative_url }}">Return to the homepage</a>
+    </div>
+  </div>
+</section>
+{% else %}
 <!-- ======= Success Section ======= -->
 <section id="services" class="services">
   <div class="container-fluid">
@@ -25,3 +37,4 @@ sitemap: false
   </div>
 </section>
 <!-- End Success Section -->
+{% endif %}

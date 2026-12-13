@@ -10,12 +10,21 @@ keywords: "bearing design, FEA analysis, oil film analysis, bearing performance,
   <img src="{{ '/assets/img/slide/steam-turbine.jpg' | relative_url }}" class="hero-bg" alt="Bearing Design and Analysis">
   <div class="hero-overlay"></div>
   <div class="hero-content">
+    {% if site.brand_preview %}
+    <h1>Bearing design and analysis</h1>
+    <p>Bearing geometry, oil-film modelling and finite element analysis for turbomachinery OEMs and service centres.</p>
+    <div class="hero-ctas">
+      <a href="{{ '/contact/#enquiry-form' | relative_url }}" class="btn-hero-primary">Discuss a bearing design</a>
+      <a href="#design-deliverables" class="btn-hero-secondary">See inputs and outputs</a>
+    </div>
+    {% else %}
     <h1>Advanced Bearing Design and Analysis for Performance, Stability and Reliability</h1>
     <p>Engineering-led design and simulation of hydrodynamic bearings — predicting real-world performance, optimising operation and preventing failure in critical rotating equipment.</p>
     <div class="hero-ctas">
       <a href="{{ '/contact/' | relative_url }}" class="btn-hero-primary">Speak to an Engineer</a>
       <a href="{{ '/contact/' | relative_url }}" class="btn-hero-secondary">Request Design Support</a>
     </div>
+    {% endif %}
   </div>
 </section><!-- End Page Hero -->
 
@@ -132,7 +141,7 @@ keywords: "bearing design, FEA analysis, oil film analysis, bearing performance,
 </section><!-- End Design Optimisation -->
 
 <!-- ======= Inputs & Outputs ======= -->
-<section class="services">
+<section class="services"{% if site.brand_preview %} id="design-deliverables"{% endif %}>
   <div class="container-fluid">
     <div class="section-title">
       <h3><span>Engineering Inputs &amp; Outputs</span></h3>

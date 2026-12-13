@@ -10,12 +10,21 @@ keywords: "bearing failure analysis, bearing design, oil film analysis, turbomac
   <img src="{{ '/assets/img/slide/steam-turbine.jpg' | relative_url }}" class="hero-bg" alt="Technical Services">
   <div class="hero-overlay"></div>
   <div class="hero-content">
+    {% if site.brand_preview %}
+    <h1>Bearing assessment and failure investigation</h1>
+    <p>Assessment of bearing condition, operating data and damage patterns to guide repair, replacement or design changes.</p>
+    <div class="hero-ctas">
+      <a href="{{ '/contact/#enquiry-form' | relative_url }}" class="btn-hero-primary">Discuss a bearing problem</a>
+      <a href="{{ '/bearing-failure-modes/' | relative_url }}" class="btn-hero-secondary">Browse failure guides</a>
+    </div>
+    {% else %}
     <h1>Engineering Analysis, Failure Diagnosis and Performance Optimisation for Critical Rotating Equipment</h1>
     <p>Specialist technical services for hydrodynamic bearings — helping operators, OEMs and service providers diagnose issues, improve performance and prevent future failures.</p>
     <div class="hero-ctas">
       <a href="{{ '/contact/' | relative_url }}" class="btn-hero-primary">Speak to an Engineer</a>
       <a href="{{ '/contact/' | relative_url }}" class="btn-hero-secondary">Request Technical Support</a>
     </div>
+    {% endif %}
   </div>
 </section><!-- End Page Hero -->
 

@@ -1,0 +1,69 @@
+t-series:
+  name: T Series tilting-pad journal bearings
+  intro: Tilting-pad journal bearings for high-speed compressors, turbines and other turbomachinery.
+  photo: /assets/img/tiltpadjournal.webp
+  photo_alt: Whitemetal-lined tilting-pad journal bearing
+  photo_width: 800
+  photo_height: 533
+  detail_heading: Geometry and operating duty
+  detail: T Series bearings use four or five pads, with load-on-pad or load-between-pads arrangements. Bearing performance depends on pad geometry, oil supply and operating conditions.
+  specifications:
+    - label: Shaft diameter
+      value: 50 to 260 mm
+    - label: Lubrication
+      value: Flooded or directed.
+    - label: Pads and pivots
+      value: Steel or copper-chrome-zirconium backing, with cylindrical or spherical pivots and centre or offset positions.
+    - label: Lining
+      value: BS3332-A (ASTM B23 Grade 2) whitemetal.
+    - label: Instrumentation
+      value: Pads machined for your sensors or supplied with instrumentation installed.
+  guide_url: /technical-library/fixed-profile-vs-tilting-pad-journal-bearings/
+  guide_label: Compare fixed-profile and tilting-pad journal bearings
+  drawing: /assets/img/t-series.webp
+  drawing_width: 768
+  drawing_height: 848
+  related:
+    - url: /technical-library/journal-bearing-preload-explained/
+      title: Journal bearing preload
+      description: Pad curvature and assembled clearance.
+    - url: /technical-library/bearing-stiffness-damping-coefficients/
+      title: Stiffness and damping
+      description: Bearing coefficients for a rotor model.
+    - url: /technical-library/bearing-temperature-sensors/
+      title: Instrumentation
+      description: RTDs, thermocouples and sensor placement.
+
+m-series:
+  name: M Series modular thrust bearings
+  intro: Modular thrust bearings for pumps, gearboxes, motors and small steam turbines.
+  photo: /assets/img/gallery/m-series.webp
+  photo_alt: M Series modular thrust bearing assembly
+  photo_width: 480
+  photo_height: 640
+  detail_heading: Pad configuration and oil supply
+  detail: The number of thrust pads varies with bearing diameter. Directed lubrication can be fed through the pad retaining stops. Flooded configurations are also available.
+  specifications:
+    - label: Internal diameter
+      value: 50 to 500 mm
+    - label: Lubrication
+      value: Flooded or directed through the pad retaining stops.
+    - label: Pivots
+      value: Centre or offset arrangements.
+    - label: Instrumentation
+      value: Pads machined for your sensors or supplied with instrumentation installed.
+  guide_url: /technical-library/hydrodynamic-lubrication/
+  guide_label: How the oil film supports thrust loads
+  drawing: /assets/img/m-series.webp
+  drawing_width: 768
+  drawing_height: 831
+  related:
+    - url: /j-series-equalising-thrust-bearings/
+      title: J Series equalising thrust bearings
+      description: Compare self-levelling pad assemblies.
+    - url: /technical-library/bearing-temperature-sensors/
+      title: Bearing temperature sensors
+      description: Sensor selection and placement in thrust pads.
+    - url: /legacy-oem-bearing-replacements/
+      title: Legacy bearing replacements
+      description: Identify an older thrust-bearing reference.
