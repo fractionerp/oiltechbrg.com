@@ -6,6 +6,9 @@
   {% assign meta_title = page.title | append: ' | ' | append: site.title %}
 {% endif %}
 {% assign meta_description = page.description | default: site.description %}
+{% if site.brand_preview and page.preview_description %}
+  {% assign meta_description = page.preview_description %}
+{% endif %}
 {% assign og_image = page.image | default: '/assets/img/og-image.jpg' | absolute_url %}
 {% assign og_image_type = page.image_type | default: 'image/jpeg' %}
 {% assign og_image_width = page.image_width | default: 1200 %}
