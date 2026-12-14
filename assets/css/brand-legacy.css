@@ -30,6 +30,60 @@
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
 }
 
+.brand-legacy .hydrodynamic-guide {
+  max-width: 56rem;
+  margin-inline: auto;
+}
+
+.brand-legacy .hydrodynamic-guide > .brand-library-intro { padding-bottom: 1.75rem; }
+.brand-legacy #main .hydrodynamic-guide > section {
+  padding-block: 1.75rem;
+  border-top: 1px solid var(--mist);
+  background: transparent;
+}
+
+.brand-legacy .hydrodynamic-guide > section > .container {
+  max-width: none;
+  padding-inline: 0;
+}
+
+.brand-legacy .hydrodynamic-guide .section-title {
+  text-align: start;
+}
+
+.brand-legacy .hydrodynamic-guide .section-title p { margin-inline: 0; }
+.brand-legacy .hydrodynamic-guide .hydrodynamic-definition .col-lg-10 { width: 100%; }
+.brand-legacy .hydrodynamic-guide .hydrodynamic-definition p {
+  color: var(--graphite);
+  font-size: 1.0625rem;
+  text-align: start;
+}
+.brand-legacy .hydrodynamic-guide .hydrodynamic-definition strong { color: var(--ink); }
+.brand-legacy .hydrodynamic-guide .hydrodynamic-distinction {
+  max-width: 65ch;
+  margin-inline: 0;
+  padding: .8rem 1rem;
+  border: 0;
+  border-inline-start: 2px solid var(--amber-deep);
+  background: var(--mist);
+  color: var(--graphite);
+  font-size: .9375rem;
+}
+.brand-legacy .hydrodynamic-guide .hydrodynamic-distinction i { color: var(--steel); }
+
+.brand-legacy .hydrodynamic-guide .hydrodynamic-steps {
+  grid-template-columns: 1fr;
+}
+.brand-legacy .hydrodynamic-guide .hydrodynamic-steps li {
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, 1fr);
+  gap: .9rem;
+  padding: .8rem 0;
+  border: 0;
+  border-bottom: 1px solid var(--mist);
+}
+.brand-legacy .hydrodynamic-guide .hydrodynamic-steps li > span { margin: 0; }
+
 .brand-legacy #hero.page-hero {
   --inner-image-height: clamp(11rem, 42vw, 20rem);
   min-height: 0;

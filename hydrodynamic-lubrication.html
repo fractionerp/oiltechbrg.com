@@ -41,6 +41,18 @@ last_modified_at: 2026-07-31
 }
 </script>
 
+{% if site.brand_preview %}
+<article class="hydrodynamic-guide">
+  <header class="brand-library-intro">
+    <a class="brand-library-back" href="{{ '/technical-library/design-and-lubrication/' | relative_url }}">← Design and lubrication</a>
+    <h1>Hydrodynamic lubrication</h1>
+    <p class="brand-intro">How rotation, lubricant viscosity and converging geometry create the pressure that supports a shaft without continuous surface contact.</p>
+    <div class="brand-actions">
+      <a class="brand-button brand-button-outline" href="#how-it-works">How the oil film forms</a>
+      <a class="brand-button brand-button-outline" href="{{ '/technical-library/bearing-terminology/' | relative_url }}">Bearing terminology</a>
+    </div>
+  </header>
+{% else %}
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/tiltpadjournal.webp' | relative_url }}" class="hero-bg" alt="Tilting-pad journal bearing showing individual hydrodynamic pads">
   <div class="hero-overlay"></div>
@@ -53,6 +65,7 @@ last_modified_at: 2026-07-31
     </div>
   </div>
 </section>
+{% endif %}
 
 <section class="hydrodynamic-definition">
   <div class="container">
@@ -178,6 +191,17 @@ last_modified_at: 2026-07-31
   </div>
 </section>
 
+{% if site.brand_preview %}
+  <section class="brand-library-section">
+    <h2>Apply the principle</h2>
+    <p>Use the rules-of-thumb reference for preliminary checks, or send Oiltech the operating data for a full bearing performance review.</p>
+    <div class="brand-actions">
+      <a class="brand-button brand-button-outline" href="{{ '/technical-library/bearing-rules-of-thumb/' | relative_url }}">Rules of thumb</a>
+      <a class="brand-button brand-button-outline" href="{{ '/contact/#enquiry-form' | relative_url }}">Ask an engineer</a>
+    </div>
+  </section>
+</article>
+{% else %}
 <section class="final-cta">
   <div class="container"><div class="text-center">
     <h3>Apply the Principle to a Real Bearing</h3>
@@ -185,3 +209,4 @@ last_modified_at: 2026-07-31
     <div class="cta-buttons"><a href="{{ '/technical-library/bearing-rules-of-thumb/' | relative_url }}" class="cta-btn">Rules of Thumb</a><a href="{{ '/contact/' | relative_url }}" class="cta-btn cta-btn-outline">Ask an Engineer</a></div>
   </div></div>
 </section>
+{% endif %}
