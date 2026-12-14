@@ -23,26 +23,31 @@
     </ul>
   </section>
 
-  <section id="capabilities" class="brand-section">
+  <section id="capabilities" class="brand-section" aria-labelledby="capabilities-heading">
     <div class="brand-shell">
-      <h2>Supply, repair and engineering</h2>
-      <ul class="brand-columns brand-columns-ruled">
-        <li><h3><a href="{{ '/oem-bearing-supply/' | relative_url }}">OEMs</a></h3><p>Make-to-print production and bearing design for steam turbines and other rotating equipment.</p></li>
-        <li><h3><a href="{{ '/whitemetal-bearing-repair/' | relative_url }}">Service centres</a></h3><p>Inspection, re-lining, spares and re-engineering for overhaul programmes.</p></li>
-        <li><h3><a href="{{ '/technical-services/' | relative_url }}">Plant operators</a></h3><p>Failure investigation, replacement bearings and upgrades for equipment in service.</p></li>
-      </ul>
-    </div>
-  </section>
+      <h2 id="capabilities-heading">Supply, repair and engineering</h2>
+      <div class="brand-home-applications">
+        <div class="brand-home-capabilities brand-dark">
+          <img class="brand-photo" src="{{ '/assets/img/slide/repair.webp' | relative_url }}" alt="Machined whitemetal-lined bearing shells on a workshop bench" width="1024" height="616" loading="lazy" decoding="async">
+          <nav aria-label="Bearing services">
+            <ul class="brand-home-service-links" role="list">
+              <li><a href="{{ oem_url }}">OEM bearing supply</a></li>
+              <li><a href="{{ repair_url }}">Repair and overhaul</a></li>
+              <li><a href="{{ '/technical-services/' | relative_url }}">Failure investigation</a></li>
+            </ul>
+          </nav>
+        </div>
 
-  <section id="industries" class="brand-section brand-section-adjacent">
-    <div class="brand-shell">
-      <h2>Industries</h2>
-      <ul class="brand-columns brand-columns-ruled" role="list">
-        <li><h3><a href="{{ '/industries/power-generation/' | relative_url }}">Power generation</a></h3><p>Steam and gas turbines, generators and boiler feed pumps.</p></li>
-        <li><h3><a href="{{ '/industries/oil-gas/' | relative_url }}">Oil and gas</a></h3><p>Gas compressors, drive turbines and process pumps.</p></li>
-        <li><h3><a href="{{ '/industries/marine-offshore/' | relative_url }}">Marine and offshore</a></h3><p>Propulsion, gearbox and auxiliary equipment bearings.</p></li>
-      </ul>
-      <a class="brand-text-link" href="{{ '/industries/' | relative_url }}">View all industries</a>
+        <section id="industries" class="brand-home-industries brand-mist" aria-labelledby="home-industries-heading">
+          <h3 id="home-industries-heading">Industries</h3>
+          <ul class="brand-home-industry-links" role="list">
+            <li><a href="{{ '/industries/power-generation/' | relative_url }}"><strong>Power generation</strong><span>Steam and gas turbines, generators</span></a></li>
+            <li><a href="{{ '/industries/oil-gas/' | relative_url }}"><strong>Oil and gas</strong><span>Compressors, drive turbines and pumps</span></a></li>
+            <li><a href="{{ '/industries/marine-offshore/' | relative_url }}"><strong>Marine and offshore</strong><span>Propulsion and gearbox bearings</span></a></li>
+          </ul>
+          <a class="brand-button brand-button-outline" href="{{ '/industries/' | relative_url }}">View all industries</a>
+        </section>
+      </div>
     </div>
   </section>
 
