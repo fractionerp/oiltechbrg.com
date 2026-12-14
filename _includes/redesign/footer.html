@@ -1,16 +1,5 @@
 <footer class="brand-footer">
   <div class="brand-shell brand-footer-inner">
-    <div>
-      <h2>{{ site.company.name }}</h2>
-      <address>
-        Unit 3 Browns Park, Brunswick Industrial Estate<br>
-        Newcastle upon Tyne, NE13 7GD, United Kingdom
-      </address>
-      <div class="brand-footer-contact">
-        <a href="tel:{{ site.company.phone | remove: ' ' | remove: '(0)' }}">{{ site.company.phone }}</a>
-        <a href="mailto:{{ site.company.email }}">{{ site.company.email }}</a>
-      </div>
-    </div>
     <nav class="brand-footer-navigation" aria-label="Footer navigation">
       <div>
         <h2>Bearings and services</h2>
@@ -40,6 +29,17 @@
         </ul>
       </div>
     </nav>
+    <div>
+      <h2>{{ site.company.name }}</h2>
+      <address>
+        Unit 3 Browns Park, Brunswick Industrial Estate<br>
+        Newcastle upon Tyne, NE13 7GD, United Kingdom
+      </address>
+      <div class="brand-footer-contact">
+        <a href="tel:{{ site.company.phone | remove: ' ' | remove: '(0)' }}">{{ site.company.phone }}</a>
+        <a href="mailto:{{ site.company.email }}">{{ site.company.email }}</a>
+      </div>
+    </div>
   </div>
   <div class="brand-shell brand-footer-legal">
     <a href="{{ '/privacy/' | relative_url }}">Privacy policy</a>
