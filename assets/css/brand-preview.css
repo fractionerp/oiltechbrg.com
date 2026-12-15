@@ -307,6 +307,7 @@
   width: calc(100% * var(--photo-width) / var(--photo-height));
   transform: translate(-50%, -50%) rotate(-90deg);
 }
+.brand-case-photo-crop { aspect-ratio: var(--photo-crop-ratio); object-fit: cover; }
 .brand-case-figures figcaption { margin-top: .55rem; font-size: .9375rem; }
 .brand-case-outcome .brand-result-list { margin-top: 0; }
 .brand-result-list { margin-top: 1.25rem; }
@@ -354,6 +355,13 @@
 }
 .brand .brand-home-proof p { margin-top: .35rem; font-size: 1rem; }
 
+.brand-home-capabilities-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+}
 .brand-home-applications {
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);

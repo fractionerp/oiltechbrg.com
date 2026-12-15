@@ -1,0 +1,90 @@
+---
+layout: page
+brand_preview: true
+title: Whitemetal Bearing Manufacturing Capability
+description: See how Oiltech controls drawing revisions and materials, records shop-floor operations and verifies whitemetal bearings before dispatch.
+permalink: /manufacturing-capability/
+---
+
+{% assign manufacturing_enquiry_url = '/contact/#enquiry-form' | relative_url %}
+<div class="brand-service">
+  {% include redesign/photo-hero.html
+    heading="Bearing manufacturing capability"
+    intro="From drawing revision to inspection report, we record how a whitemetal bearing is made and verified."
+    image="/assets/img/slide/leg-journal.webp"
+    image_alt="Finished leading-edge groove journal bearing assemblies on a workshop bench"
+    image_width=1200
+    image_height=800
+    primary="See the production process"
+    primary_url="#production-record"
+    secondary="Discuss a production requirement"
+    secondary_url=manufacturing_enquiry_url
+  %}
+
+  <section id="production-record" class="brand-section" aria-labelledby="production-record-heading">
+    <div class="brand-shell brand-split brand-split-narrow">
+      <div>
+        <h2 id="production-record-heading">One production record</h2>
+        <p>Our enterprise resource planning (ERP) system connects the bill of materials and drawing revision with the purchase orders, shop-floor records and inspection results for the job.</p>
+        <a class="brand-text-link" href="{{ '/oem-bearing-supply/' | relative_url }}">Make-to-print and repeat supply</a>
+      </div>
+      <ol class="brand-workflow" role="list">
+        <li>
+          <span class="brand-workflow-step" aria-hidden="true">01</span>
+          <div>
+            <h3>Control the drawing and materials</h3>
+            <p>We record the bill of materials and drawing revision in the ERP, along with changes that affect the job.</p>
+          </div>
+        </li>
+        <li>
+          <span class="brand-workflow-step" aria-hidden="true">02</span>
+          <div>
+            <h3>Buy materials and file the certificates</h3>
+            <p>Material requirements planning (MRP) drives purchasing directly in the ERP. AI collects material certificates from suppliers and files them against the purchase orders.</p>
+          </div>
+        </li>
+        <li>
+          <span class="brand-workflow-step" aria-hidden="true">03</span>
+          <div>
+            <h3>Capture what happens on the shop floor</h3>
+            <p>Operators follow standard operating procedures in the ERP. Approved operators sign off their work, and the shop floor records actual process times. AI uses those times to monitor the process and keep planning and part costing up to date.</p>
+          </div>
+        </li>
+        <li>
+          <span class="brand-workflow-step" aria-hidden="true">04</span>
+          <div>
+            <h3>Build the inspection report from the results</h3>
+            <p>We enter dimensional measurements and non-destructive testing (NDT) results directly into the ERP at inspection. The system uses those records to prepare the inspection report.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="brand-section brand-mist" aria-labelledby="casting-and-machining">
+    <div class="brand-shell brand-split brand-split-middle">
+      <div>
+        <h2 id="casting-and-machining">Casting and machining</h2>
+        <p>We centrifugally cast whitemetal linings where the job calls for it, then machine the bearing to the drawing. The agreed inspection requirements establish which dimensions and lining features we check.</p>
+        <a class="brand-text-link" href="{{ '/quality-assurance/' | relative_url }}">Inspection methods and standards</a>
+      </div>
+      <img class="brand-photo brand-case-photo" src="{{ '/assets/img/slide/repair.webp' | relative_url }}" alt="Machined whitemetal-lined bearing shells lined up on a workshop bench" width="1024" height="616" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+  <section class="brand-section" aria-labelledby="quality-at-source">
+    <div class="brand-shell brand-split brand-split-middle">
+      <img class="brand-photo brand-case-photo" src="{{ '/assets/img/leg-lift-check.webp' | relative_url }}" alt="Dial indicator checking the running clearance of a journal bearing" width="640" height="427" loading="lazy" decoding="async">
+      <div>
+        <h2 id="quality-at-source">Quality at source</h2>
+        <p>We capture checks where the work happens. Depending on the job, that means recording critical dimensions, ultrasonic bond test results or dye penetrant inspection results against the bearing.</p>
+        <p>For a set of four leading-edge groove journal bearings, we used a lift check to verify running clearance before final assembly.</p>
+        <div class="brand-actions">
+          <a class="brand-button brand-button-outline" href="{{ '/case-studies/leg-journal-bearing/' | relative_url }}">See the clearance check in context</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {% include redesign/contact.html heading="Discuss a production requirement" description="Share your drawing revision, quantities, delivery schedule and inspection requirements." secondary="OEM bearing supply" secondary_url="/oem-bearing-supply/" %}
+</div>

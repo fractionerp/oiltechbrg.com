@@ -100,6 +100,7 @@ high-speed-fan-thrust-bearing-upgrade:
           alt: Close-up of scored and damaged thrust pad surfaces
           width: 900
           height: 1200
+          crop_ratio: 1334 / 1000
           caption: Surface damage and scoring on the failed pads.
     - id: thrust-bearing-redesign
       heading: Changing the pivots and backing
