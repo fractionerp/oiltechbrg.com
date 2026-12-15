@@ -229,9 +229,29 @@
   background: var(--photo-hero-fade);
   pointer-events: none;
 }
-.brand-photo-hero-fit .brand-photo-hero-media img {
-  object-fit: contain;
-  object-position: right center;
+#design-hero {
+  /* Drawing excerpt in source pixels: 650, 36 to 1575, 714. */
+  --drawing-crop-width: 925;
+  --drawing-crop-height: 678;
+  --drawing-frame-height: var(--photo-hero-height);
+}
+#design-hero .brand-photo-hero-media {
+  display: grid;
+  place-items: center end;
+  background: #fff;
+}
+#design-hero .brand-photo-hero-crop {
+  position: relative;
+  overflow: hidden;
+  width: min(100%, calc(var(--drawing-frame-height) * var(--drawing-crop-width) / var(--drawing-crop-height)));
+  aspect-ratio: var(--drawing-crop-width) / var(--drawing-crop-height);
+}
+#design-hero .brand-photo-hero-crop img {
+  position: absolute;
+  inset: calc(-36 * 100% / var(--drawing-crop-height)) auto auto calc(-650 * 100% / var(--drawing-crop-width));
+  width: calc(1600 * 100% / var(--drawing-crop-width));
+  max-width: none;
+  height: auto;
 }
 .brand-actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.75rem; }
 .brand .brand-button {
@@ -868,7 +888,8 @@
     inset: auto;
     height: var(--photo-hero-image-height-mobile);
   }
-  .brand-photo-hero-fit .brand-photo-hero-media img { object-position: center; }
+  #design-hero { --drawing-frame-height: var(--photo-hero-image-height-mobile); }
+  #design-hero .brand-photo-hero-media { justify-items: center; }
   .brand-library { display: block; }
   .brand-library-sidebar {
     position: static;

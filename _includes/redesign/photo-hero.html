@@ -1,4 +1,4 @@
-<section id="{{ include.hero_id | default: 'hero' | escape }}" class="brand-hero brand-dark brand-photo-hero{% if include.full_image %} brand-photo-hero-fit{% endif %}">
+<section id="{{ include.hero_id | default: 'hero' | escape }}" class="brand-hero brand-dark brand-photo-hero">
   <div class="brand-shell brand-photo-hero-content">
     <div class="brand-photo-hero-copy">
       {% if include.label %}
@@ -13,6 +13,8 @@
     </div>
   </div>
   <div class="brand-photo-hero-media">
-    <img src="{{ include.image | relative_url }}" alt="{{ include.image_alt | escape }}" width="{{ include.image_width }}" height="{{ include.image_height }}" fetchpriority="high">
+    {% if include.crop_image %}<div class="brand-photo-hero-crop">{% endif %}
+      <img src="{{ include.image | relative_url }}" alt="{{ include.image_alt | escape }}" width="{{ include.image_width }}" height="{{ include.image_height }}" fetchpriority="high">
+    {% if include.crop_image %}</div>{% endif %}
   </div>
 </section>
