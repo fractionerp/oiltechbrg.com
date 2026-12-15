@@ -1,5 +1,7 @@
 ---
 layout: page
+brand_preview: true
+case_study: high-speed-fan-thrust-bearing-upgrade
 title: "High-Speed Fan Thrust Bearing Upgrade Case Study"
 description: "Re-engineering and upgrading a repeatedly failing high-speed fan thrust bearing using FEA analysis, spherical offset pivots and copper-chrome-zirconium backing material."
 keywords: "fan thrust bearing upgrade, high speed fan bearing failure, tilting pad thrust bearing, spherical pivot thrust bearing, offset pivot thrust bearing, copper chrome zirconium thrust pads, bearing FEA analysis"
@@ -11,6 +13,47 @@ image_type: "image/jpeg"
 preload_image: "/assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/new-thrust-bearing-assembly.webp"
 ---
 
+<!-- ======= Case Study Structured Data ======= -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "High-Speed Fan Thrust Bearing Upgrade",
+  "description": "FEA-led redesign of a repeatedly failing high-speed fan thrust bearing using spherical offset pivots and copper-chrome-zirconium backing material.",
+  "image": [
+    "{{ '/assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/high-speed-fan-thrust-bearing-upgrade-og.jpg' | absolute_url }}",
+    "{{ '/assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/new-thrust-bearing-assembly.webp' | absolute_url }}",
+    "{{ '/assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/new-thrust-pad-set.webp' | absolute_url }}"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Oiltech Bearings Ltd",
+    "url": "{{ '/' | absolute_url }}"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Oiltech Bearings Ltd",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "{{ '/assets/img/logo.png' | absolute_url }}"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "{{ page.url | absolute_url }}"
+  },
+  "about": [
+    "High-speed fan thrust bearing failure",
+    "Tilting pad thrust bearing redesign",
+    "Bearing FEA analysis",
+    "Copper-chrome-zirconium thrust pads"
+  ]
+}
+</script>
+
+{% if site.brand_preview %}
+  {% include redesign/case-study.html %}
+{% else %}
 <!-- ======= Page Hero ======= -->
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/new-thrust-bearing-assembly.webp' | relative_url }}" class="hero-bg" alt="Upgraded tilting pad thrust bearing assembly for high-speed fan" width="1600" height="1066" fetchpriority="high" decoding="async">
@@ -223,44 +266,6 @@ preload_image: "/assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/n
   </div>
 </section><!-- End Capabilities -->
 
-<!-- ======= Case Study Structured Data ======= -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "High-Speed Fan Thrust Bearing Upgrade",
-  "description": "FEA-led redesign of a repeatedly failing high-speed fan thrust bearing using spherical offset pivots and copper-chrome-zirconium backing material.",
-  "image": [
-    "{{ '/assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/high-speed-fan-thrust-bearing-upgrade-og.jpg' | absolute_url }}",
-    "{{ '/assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/new-thrust-bearing-assembly.webp' | absolute_url }}",
-    "{{ '/assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/new-thrust-pad-set.webp' | absolute_url }}"
-  ],
-  "author": {
-    "@type": "Organization",
-    "name": "Oiltech Bearings Ltd",
-    "url": "{{ '/' | absolute_url }}"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Oiltech Bearings Ltd",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "{{ '/assets/img/logo.png' | absolute_url }}"
-    }
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "{{ page.url | absolute_url }}"
-  },
-  "about": [
-    "High-speed fan thrust bearing failure",
-    "Tilting pad thrust bearing redesign",
-    "Bearing FEA analysis",
-    "Copper-chrome-zirconium thrust pads"
-  ]
-}
-</script>
-
 <!-- ======= More Case Studies ======= -->
 <section class="industries-home">
   <div class="container">
@@ -298,3 +303,4 @@ preload_image: "/assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/n
     </div>
   </div>
 </section><!-- End More Case Studies -->
+{% endif %}

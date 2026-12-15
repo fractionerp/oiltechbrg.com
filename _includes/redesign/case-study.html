@@ -1,0 +1,77 @@
+{% assign study = site.data.case_studies[page.case_study] %}
+{% assign enquiry_url = '/contact/#enquiry-form' | relative_url %}
+<div class="brand-service{% if study.hero_right %} brand-case-hero-right{% endif %}">
+  {% include redesign/photo-hero.html
+    label="Case study"
+    heading=study.heading
+    intro=study.intro
+    image=study.hero.image
+    image_alt=study.hero.alt
+    image_width=study.hero.width
+    image_height=study.hero.height
+    primary="See the project"
+    primary_url="#project"
+    secondary="Discuss a bearing project"
+    secondary_url=enquiry_url
+  %}
+
+  <section class="brand-mist" aria-label="Project at a glance">
+    <dl class="brand-shell brand-case-facts">
+      {% for fact in study.facts %}
+      <div><dt>{{ fact.label | escape }}</dt><dd>{{ fact.value | escape }}</dd></div>
+      {% endfor %}
+    </dl>
+  </section>
+
+  <div id="project" class="brand-shell">
+    {% for stage in study.stages %}
+    <section class="brand-case-stage brand-split brand-split-narrow" aria-labelledby="{{ stage.id }}">
+      <div>
+        <h2 id="{{ stage.id }}">{{ stage.heading | escape }}</h2>
+        {{ stage.copy | markdownify }}
+        {% if stage.link %}
+        <a class="brand-text-link" href="{{ stage.link.url | relative_url }}">{{ stage.link.label | escape }}</a>
+        {% endif %}
+      </div>
+      <div class="brand-case-figures">
+        {% for photo in stage.photos %}
+        <figure>
+          <img class="brand-photo brand-case-photo" src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async">
+          <figcaption>{{ photo.caption | escape }}</figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+    </section>
+    {% endfor %}
+  </div>
+
+  <section class="brand-section brand-mist brand-case-outcome" aria-labelledby="outcome-heading">
+    <div class="brand-shell brand-split brand-split-narrow">
+      <h2 id="outcome-heading">Outcome</h2>
+      <ul class="brand-result-list" role="list">
+        {% for outcome in study.outcomes %}
+        <li>{{ outcome | escape }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+
+  <section class="brand-section" aria-labelledby="related-projects-heading">
+    <div class="brand-shell brand-split brand-split-narrow">
+      <div>
+        <h2 id="related-projects-heading">Related projects</h2>
+        <a class="brand-text-link" href="{{ '/case-studies/' | relative_url }}">All case studies</a>
+      </div>
+      <ul class="brand-product-list" role="list">
+        {% for entry in site.data.case_studies %}
+        {% if entry[0] != page.case_study %}
+        {% assign related_url = entry[0] | prepend: '/case-studies/' | append: '/' %}
+        <li><a href="{{ related_url | relative_url }}"><strong>{{ entry[1].heading | escape }}</strong><span>{{ entry[1].summary | escape }}</span></a></li>
+        {% endif %}
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+
+  {% include redesign/contact.html heading="Discuss a bearing project" description=study.enquiry secondary=study.service.label secondary_url=study.service.url %}
+</div>

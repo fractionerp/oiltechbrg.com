@@ -1,0 +1,267 @@
+turbine-wreckage-to-certified-rebuild:
+  heading: Steam turbine bearing rebuild
+  intro: Oiltech recovered the geometry from damaged components and partial drawings, then rebuilt the bearings with the service company responsible for restoring the turbine.
+  summary: Manufacturing drawings, repair and remanufacture from damaged components.
+  hero:
+    image: /assets/img/turbine-longitudinal-section.webp
+    alt: Longitudinal section drawing of the steam turbine
+    width: 1200
+    height: 697
+  facts:
+    - label: Application
+      value: Industrial steam turbine
+    - label: Components
+      value: Journal bearings, equalising thrust bearings and shaft seals
+    - label: Design approval
+      value: Insurance underwriter sign-off
+  stages:
+    - id: recover-geometry
+      heading: Recovering the geometry
+      copy: |
+        A catastrophic failure destroyed the turbine and severely damaged the rotor, bearings, housings and seals. The operator had general arrangement drawings. Detailed manufacturing drawings were unavailable.
+
+        Oiltech measured the surviving parts and recorded material and geometric evidence. The general arrangement drawings provided the overall assembly geometry.
+      photos:
+        - image: /assets/img/steam-turbine-bearing-housing.webp
+          alt: Steam turbine bearing housing with damage around the bore
+          width: 800
+          height: 600
+          caption: Bearing housing as received.
+        - image: /assets/img/thrust-bearing-carrier.webp
+          alt: Close-up of the damaged thrust bearing carrier and its machined holes
+          width: 800
+          height: 600
+          caption: Thrust bearing carrier from the damaged turbine.
+    - id: repair-and-remanufacture
+      heading: From measurements to manufacture
+      copy: |
+        Oiltech combined the measurements and drawings to produce manufacturing drawings for the housings, shaft seals and bearing assemblies. The engineering team documented its interpretation of the original geometry and agreed the drawings with the service company.
+
+        Oiltech assessed each component, repaired the parts that met the requirements for reuse and remanufactured the heavily damaged parts.
+      photos:
+        - image: /assets/img/bearing-assembly.webp
+          alt: Machined bearing housing showing the internal parts and retaining plates
+          width: 800
+          height: 600
+          caption: Journal bearing internals before fitting the end covers and floating seals.
+    - id: redesign-and-approval
+      heading: Simplifying the thrust bearing
+      copy: |
+        Oiltech simplified the equalising thrust bearing’s levelling plate geometry. The redesign kept the load-sharing function and made the part easier to manufacture, assemble and source as a spare.
+
+        The end user and the insurance underwriter reviewed the engineering case. They approved the redesign and authorised manufacture.
+      photos:
+        - image: /assets/img/completed-bearing-with-seals.webp
+          alt: Finished steam turbine bearing assembly with machined end covers and seals
+          width: 800
+          height: 600
+          caption: Completed bearing assembly with seals, ready for installation.
+  outcomes:
+    - Complete manufacturing drawings recovered from physical evidence and partial records.
+    - Reusable parts repaired and damaged parts remanufactured.
+    - Simpler equalising thrust bearing design approved by the insurer.
+  enquiry: Share the available drawings, damaged parts or photographs so we can discuss the rebuild.
+  service:
+    label: Turbine and generator bearings
+    url: /industries/power-generation/
+
+high-speed-fan-thrust-bearing-upgrade:
+  heading: High-speed fan thrust bearing upgrade
+  intro: An FEA-led redesign ended repeated thrust bearing failures and fitted the existing bearing envelope.
+  summary: Offset spherical pivots and improved pad heat transfer ended recurring failures.
+  hero_right: true
+  hero:
+    image: /assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/new-thrust-bearing-assembly.webp
+    alt: Completed high-speed fan thrust bearing with tilting pads in its carrier
+    width: 1600
+    height: 1066
+  facts:
+    - label: Application
+      value: High-speed industrial fan
+    - label: Service history
+      value: Thrust bearing failures every three to six months
+    - label: Scope
+      value: FEA, redesign and in-house manufacture
+  stages:
+    - id: failure-investigation
+      heading: Establishing the failure baseline
+      copy: |
+        The fan ran in one direction with a standard, non-equalising thrust bearing intended for bidirectional operation. Its central bar pivots allowed pad movement in one plane. Repeated failures caused downtime and frequent overhauls.
+
+        Oiltech modelled the existing bearing and checked the finite element analysis (FEA) against its known operating and failure behaviour. That gave the team a baseline for evaluating design changes.
+      photos:
+        - image: /assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/as-received-failed-thrust-bearing.webp
+          alt: Failed thrust bearing assembly as received
+          width: 1000
+          height: 1334
+          caption: The original non-equalising thrust bearing.
+        - image: /assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/failed-bearing-close-up.webp
+          alt: Close-up of scored and damaged thrust pad surfaces
+          width: 900
+          height: 1200
+          caption: Surface damage and scoring on the failed pads.
+    - id: thrust-bearing-redesign
+      heading: Changing the pivots and backing
+      copy: |
+        Spherical pivots let each pad align in two planes. Moving the pivot off centre for the fan’s direction of rotation reduced oil-film temperature at the same load.
+
+        Copper-chrome-zirconium backing improved heat transfer from the oil film. Oiltech also selected the base-ring material for the higher local loads at the spherical pivots.
+      photos:
+        - image: /assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/new-thrust-pad-set.webp
+          alt: New tilting thrust pads arranged in a ring
+          width: 900
+          height: 600
+          caption: New copper-chrome-zirconium-backed thrust pads.
+        - image: /assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/remanufactured-thrust-bearing-detail.webp
+          alt: Detail of upgraded thrust pads fitted into the carrier
+          width: 1000
+          height: 667
+          caption: The new pads installed in the carrier.
+    - id: manufacture-and-delivery
+      heading: Building to the existing envelope
+      copy: |
+        Oiltech manufactured the upgraded assembly in house. It fitted the original envelope and combined lower oil-film temperature with a thicker film, giving the bearing more margin before failure.
+      photos:
+        - image: /assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/new-and-old-thrust-bearing-comparison.webp
+          alt: Failed and upgraded thrust bearing assemblies side by side
+          width: 900
+          height: 600
+          caption: The original and upgraded assemblies shown together.
+  outcomes:
+    - The recurring three-to-six-month failure pattern ended.
+    - Lower oil-film temperature and greater film thickness increased the operating margin.
+    - The replacement fitted the existing bearing envelope.
+  enquiry: Share the bearing drawing, operating data and failure history for an engineering review.
+  service:
+    label: Bearing design and analysis
+    url: /bearing-design-analysis/
+
+howden-fan-bearing-upgrade:
+  heading: Howden fan bearing upgrade
+  intro: Oiltech designed and tested a hydrodynamic bearing conversion for a process fan running above 200°C in a hydrogen environment.
+  summary: An oil-ring-lubricated conversion from rolling element to hydrodynamic bearings.
+  hero:
+    image: /assets/img/howden-bearing-asy.webp
+    alt: Completed hydrodynamic bearing assembly mounted on the Howden fan shaft
+    width: 800
+    height: 533
+  facts:
+    - label: Application
+      value: Belt-driven Howden process fan
+    - label: Operating conditions
+      value: Above 200°C in a hydrogen environment
+    - label: Delivery
+      value: Eight weeks to meet a scheduled overhaul
+  stages:
+    - id: assess-the-fan
+      heading: Working within the existing fan
+      copy: |
+        The original rolling element bearings typically lasted about six months. The operator wanted a replacement that would fit the fan and operate without an external pressurised oil system.
+
+        Oiltech assessed the loads and load directions estimated by the operator to establish whether a hydrodynamic bearing could work within those constraints.
+      photos:
+        - image: /assets/img/howen-fan-current.webp
+          alt: Howden fan shaft with two bearing housings and a belt-drive pulley
+          width: 780
+          height: 585
+          caption: Original belt-driven fan and bearing arrangement.
+    - id: design-and-production
+      heading: Inclining the bearing split
+      copy: |
+        The belt drive placed the load almost horizontally. Oiltech inclined the split line to keep the joint out of the loaded zone and allow the oil rings to operate.
+
+        The team coordinated design, casting and manufacture to deliver the bearing assembly and cast housing in time for the scheduled overhaul.
+      photos:
+        - image: /assets/img/howden-fan-design.webp
+          alt: Engineering model showing the fan shaft through the new bearing housings
+          width: 800
+          height: 478
+          caption: Hydrodynamic bearing design with an inclined split line.
+    - id: test-and-refine
+      heading: Refining the design on the test stand
+      copy: |
+        The first test run showed overheating at a journal bearing location face. Oiltech added taper lands to deal with the higher-than-expected thrust load.
+
+        The second run showed improved temperatures and stability. With oil rings supplying the lubricant, further heat dissipation remained an area for development.
+      photos:
+        - image: /assets/img/howden-fan-test.webp
+          alt: Howden fan and hydrodynamic bearing assembly installed on a test stand
+          width: 640
+          height: 427
+          caption: Trial installation using a standby fan.
+  outcomes:
+    - Purpose-designed hydrodynamic bearings replaced the rolling element arrangement.
+    - Oil-ring lubrication avoided an external pressurised oil system.
+    - The second test run showed improved temperature performance and stability.
+  enquiry: Tell us about the equipment, operating conditions and the problem you need to address.
+  service:
+    label: Bearing design and analysis
+    url: /bearing-design-analysis/
+
+leg-journal-bearing:
+  heading: Leading-edge groove journal bearings
+  intro: Oiltech designed new pads from four incomplete bearing housings, then manufactured and checked the replacement assemblies.
+  summary: New journal pads and four assemblies from housings with missing parts and drawings.
+  hero:
+    image: /assets/img/slide/leg-journal.webp
+    alt: Row of finished leading-edge groove journal bearing assemblies in the workshop
+    width: 1200
+    height: 800
+  facts:
+    - label: Bearing type
+      value: Leading-edge groove tilting-pad journal bearing
+    - label: Starting point
+      value: Four incomplete housings, with no original drawings
+    - label: Verification
+      value: Running clearance checked before assembly
+  stages:
+    - id: measure-existing-housings
+      heading: Starting with the housings
+      copy: |
+        Four housings arrived without their journal pads. Some oil transfer tubes were missing or broken, but the housings and end covers were usable.
+
+        Oiltech measured those parts and built 3D models of the internal geometry to establish what the new pads had to fit.
+      photos:
+        - image: /assets/img/LEG-bearing-housing.webp
+          alt: Leading-edge groove journal bearing housing without its pads
+          width: 640
+          height: 480
+          caption: One of the housings as received.
+    - id: design-the-pads
+      heading: Designing the missing pads
+      copy: |
+        The pads had to fit the original housings, match the shaft diameter and align with the oil transfer tubes. Oiltech specified the preload and reconstructed the leading-edge groove geometry for the application.
+      link:
+        label: Journal bearing preload explained
+        url: /technical-library/journal-bearing-preload-explained/
+      photos:
+        - image: /assets/img/leg-solid-model.webp
+          alt: Three-dimensional model of the leading-edge groove journal bearing
+          width: 640
+          height: 452
+          caption: Model based on measurements from the housing and end covers.
+    - id: check-clearance-and-assemble
+      heading: Checking clearance before delivery
+      copy: |
+        Oiltech used a horizontal lift check with a mandrel representing the journal to verify running clearance. The team fitted the new pads, oil transfer tubes and O-rings to the original housings.
+
+        Four assemblies were completed within weeks and delivered ready for installation.
+      photos:
+        - image: /assets/img/leg-lift-check.webp
+          alt: Dial indicator measuring lift on a journal bearing fitted over a mandrel
+          width: 640
+          height: 427
+          caption: Running clearance checked with a mandrel before final assembly.
+        - image: /assets/img/finished-leg-journal-bearings.webp
+          alt: Close view into a completed leading-edge groove journal bearing assembly
+          width: 640
+          height: 480
+          caption: New pads installed in the original housing.
+  outcomes:
+    - Four assemblies delivered within weeks.
+    - Original housings returned to usable condition with new pads, transfer tubes and seals.
+    - Running clearance verified before final assembly.
+  enquiry: Share the drawing, bearing reference or available parts so we can assess the supply options.
+  service:
+    label: OEM bearing supply
+    url: /oem-bearing-supply/

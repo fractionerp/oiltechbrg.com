@@ -1,10 +1,14 @@
 ---
 layout: page
+brand_preview: true
+case_study: howden-fan-bearing-upgrade
 title: "Howden Fan Bearing Upgrade Case Study"
 description: "Replacing failing rolling element bearings on a high-temperature Howden fan with a custom hydrodynamic bearing solution."
 keywords: "fan bearing upgrade, hydrodynamic bearing, rolling element replacement, Howden fan, high temperature bearings, bearing reliability"
 ---
-
+{% if site.brand_preview %}
+  {% include redesign/case-study.html %}
+{% else %}
 <!-- ======= Page Hero ======= -->
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/howden-bearing-asy.jpg' | relative_url }}" class="hero-bg" alt="Howden Fan Bearing Assembly">
@@ -266,3 +270,4 @@ keywords: "fan bearing upgrade, hydrodynamic bearing, rolling element replacemen
     </div>
   </div>
 </section><!-- End Final CTA -->
+{% endif %}
