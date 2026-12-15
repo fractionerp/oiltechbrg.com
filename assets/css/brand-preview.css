@@ -179,9 +179,13 @@
 }
 .brand-workflow h3 { margin-top: .2rem; }
 .brand-workflow p { margin-top: .3rem; font-size: 1rem; }
-.brand-workflow .brand-case-figures { margin-block: .85rem; }
 .brand-workflow .brand-repair-standards { margin-top: .5rem; font-size: .9rem; }
 .brand-repair-standards span { font-family: var(--mono); white-space: nowrap; }
+.brand-production-workflow { margin-top: 1.75rem; }
+.brand-production-workflow .brand-case-figures {
+  grid-column: 2;
+  width: min(100%, 24rem);
+}
 .brand-service [id] { scroll-margin-block-start: 1.25rem; }
 .brand-photo-hero { position: relative; isolation: isolate; }
 .brand-photo-hero-content {
@@ -224,7 +228,11 @@
   max-height: 40rem;
   object-fit: contain;
 }
-.brand-photo-hero-fit .brand-photo-hero-media::after { content: none; }
+.brand-photo-hero-fit:not(.brand-photo-hero-blend) .brand-photo-hero-media::after { content: none; }
+#re-engineering-hero .brand-photo-hero-media img {
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
 .brand-actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.75rem; }
 .brand .brand-button {
   display: inline-flex;
@@ -333,7 +341,6 @@
   align-items: start;
   gap: 1rem;
 }
-.brand-workshop-photos { grid-template-columns: repeat(auto-fit, minmax(min(100%, 10.5rem), 1fr)); }
 .brand-case-figures figure { margin: 0; }
 .brand-case-photo-rotate-left {
   position: relative;
@@ -833,6 +840,10 @@
 }
 
 @media (width > 52em) {
+  .brand-production-workflow li {
+    grid-template-columns: var(--step-size) minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .brand-production-workflow .brand-case-figures { grid-column: 3; justify-self: end; }
   .brand-photo-hero-fit { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .brand-photo-hero-fit .brand-photo-hero-content {
     grid-area: 1 / 1 / 2 / -1;
@@ -845,6 +856,14 @@
     align-self: center;
   }
   .brand-photo-hero-fit .brand-photo-hero-media img { object-position: right center; }
+  .brand-photo-hero-blend .brand-photo-hero-media {
+    width: min(100%, 40rem);
+    justify-self: end;
+  }
+  .brand-photo-hero-blend .brand-photo-hero-media::after {
+    background: linear-gradient(90deg, var(--ink), rgb(14 26 43 / 60%) 12%, transparent 36%);
+  }
+  #re-engineering-hero .brand-photo-hero-media { width: min(100%, 60rem); }
   .brand-case-hero-right .brand-photo-hero-media { inset-inline-start: 50%; }
   .brand-case-hero-right .brand-photo-hero-media::after {
     background: linear-gradient(90deg, var(--ink), rgb(14 26 43 / 70%) 12%, transparent 42%);

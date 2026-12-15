@@ -23,53 +23,62 @@ permalink: /manufacturing-capability/
   %}
 
   <section id="production-record" class="brand-section" aria-labelledby="production-record-heading">
-    <div class="brand-shell brand-split brand-split-narrow">
-      <div>
-        <h2 id="production-record-heading">One production record</h2>
-        <p>Our enterprise resource planning (ERP) system connects the bill of materials and drawing revision with the purchase orders, shop-floor records and inspection results for the job.</p>
-        <p>We use the shop-floor records to review how work flows and make improvements to repeat jobs.</p>
-        <a class="brand-text-link" href="{{ '/oem-bearing-supply/' | relative_url }}">Make-to-print and repeat supply</a>
-        <div class="brand-case-figures brand-service-proof">
-          <figure>
-            <img class="brand-photo brand-case-photo" src="{{ '/assets/img/material-stock-and-documentation.webp' | relative_url }}" alt="Metal billets and rings with identification markings beside their paperwork" width="1050" height="1400" loading="lazy" decoding="async">
-            <figcaption>Identified material stock and its job paperwork.</figcaption>
-          </figure>
-        </div>
-      </div>
-      <ol class="brand-workflow" role="list">
+    <div class="brand-shell">
+      <h2 id="production-record-heading">One production record</h2>
+      <p>Our enterprise resource planning (ERP) system connects the bill of materials and drawing revision with the purchase orders, shop-floor records and inspection results for the job.</p>
+      <p>We use the shop-floor records to review how work flows and make improvements to repeat jobs.</p>
+      <a class="brand-text-link" href="{{ '/oem-bearing-supply/' | relative_url }}">Make-to-print and repeat supply</a>
+      <ol class="brand-workflow brand-production-workflow" role="list">
         <li>
           <span class="brand-workflow-step" aria-hidden="true">01</span>
           <div>
             <h3>Control the drawing and materials</h3>
-            <p>We record the bill of materials and drawing revision in the ERP, along with changes that affect the job.</p>
+            <p>We record the bill of materials, drawing revision and changes that affect the job in the ERP. Material requirements planning (MRP) drives purchasing, and AI collects supplier material certificates and files them against the purchase orders.</p>
+          </div>
+          <div class="brand-case-figures">
+            <figure>
+              <img class="brand-photo brand-case-photo" src="{{ '/assets/img/material-stock-and-documentation.webp' | relative_url }}" alt="Metal billets and rings with identification markings beside their paperwork" width="1050" height="1400" loading="lazy" decoding="async">
+              <figcaption>Identified material stock and its job paperwork.</figcaption>
+            </figure>
           </div>
         </li>
         <li>
           <span class="brand-workflow-step" aria-hidden="true">02</span>
           <div>
-            <h3>Buy materials and file the certificates</h3>
-            <p>Material requirements planning (MRP) drives purchasing directly in the ERP. AI collects material certificates from suppliers and files them against the purchase orders.</p>
+            <h3>Follow approved procedures</h3>
+            <p>Operators follow standard operating procedures (SOPs) in the ERP, which records procedure revisions, approval status and training completion. Approved operators sign off their work.</p>
+          </div>
+          <div class="brand-case-figures">
+            <figure>
+              <img class="brand-photo brand-case-photo" src="{{ sop_image_url }}" alt="ERP register showing procedure references, revisions, approval status and operator training completion" width="1908" height="870" loading="lazy" decoding="async">
+              <figcaption><a href="{{ sop_image_url }}">View the full-size SOP register</a></figcaption>
+            </figure>
           </div>
         </li>
         <li>
           <span class="brand-workflow-step" aria-hidden="true">03</span>
           <div>
-            <h3>Capture what happens on the shop floor</h3>
-            <p>Operators follow standard operating procedures (SOPs) in the ERP, which records procedure revisions, approval status and training completion. Approved operators sign off their work.</p>
-            <div class="brand-case-figures">
-              <figure>
-                <img class="brand-photo brand-case-photo" src="{{ sop_image_url }}" alt="ERP register showing procedure references, revisions, approval status and operator training completion" width="1908" height="870" loading="lazy" decoding="async">
-                <figcaption><a href="{{ sop_image_url }}">View the full-size SOP register</a></figcaption>
-              </figure>
-            </div>
-            <p>The shop floor records actual process times. AI uses those times to monitor the process and keep planning and part costing up to date.</p>
+            <h3>Machine to the drawing</h3>
+            <p>We machine the bearing to the approved drawing and record actual process times on the shop floor. AI uses those times to monitor the process and keep planning and part costing up to date.</p>
+          </div>
+          <div class="brand-case-figures">
+            <figure>
+              <img class="brand-photo brand-case-photo" src="{{ '/assets/img/bearing-shell-lathe.webp' | relative_url }}" alt="Split bearing shell held in a lathe chuck, with the cutting tool in the foreground" width="1050" height="1400" loading="lazy" decoding="async">
+              <figcaption>Split bearing shell set up for machining.</figcaption>
+            </figure>
           </div>
         </li>
         <li>
           <span class="brand-workflow-step" aria-hidden="true">04</span>
           <div>
-            <h3>Build the inspection report from the results</h3>
-            <p>We enter dimensional measurements and non-destructive testing (NDT) results directly into the ERP at inspection. The system uses those records to prepare the inspection report.</p>
+            <h3>Inspect and report</h3>
+            <p>We check critical dimensions and carry out non-destructive testing (NDT), including ultrasonic bond testing and dye penetrant inspection where specified. We record the results directly in the ERP, which uses them to prepare the inspection report.</p>
+          </div>
+          <div class="brand-case-figures">
+            <figure>
+              <img class="brand-photo brand-case-photo" src="{{ '/assets/img/bearing-ultrasonic-inspection.webp' | relative_url }}" alt="Ultrasonic probe against the bearing lining with the test instrument display behind it" width="907" height="1210" loading="lazy" decoding="async">
+              <figcaption>Ultrasonic inspection of a bearing lining.</figcaption>
+            </figure>
           </div>
         </li>
       </ol>
@@ -77,20 +86,16 @@ permalink: /manufacturing-capability/
   </section>
 
   <section class="brand-section brand-mist" aria-labelledby="casting-and-machining">
-    <div class="brand-shell brand-split brand-split-narrow brand-split-middle">
+    <div class="brand-shell brand-split brand-split-middle">
       <div>
         <h2 id="casting-and-machining">Centrifugal casting and machining</h2>
         <p>We centrifugally cast whitemetal linings where the job calls for it, then machine the bearing to the drawing. The agreed inspection requirements establish which dimensions and lining features we check.</p>
         <a class="brand-text-link" href="{{ '/quality-assurance/' | relative_url }}">Inspection methods and standards</a>
       </div>
-      <div class="brand-case-figures brand-workshop-photos">
-        <figure>
+      <div class="brand-case-figures">
+        <figure class="brand-photo-portrait">
           <img class="brand-photo brand-case-photo" src="{{ '/assets/img/centrifugal-cast-whitemetal-lining.webp' | relative_url }}" alt="Rough whitemetal lining inside a bearing shell" width="1050" height="1400" loading="lazy" decoding="async">
           <figcaption>Whitemetal lining after centrifugal casting.</figcaption>
-        </figure>
-        <figure>
-          <img class="brand-photo brand-case-photo" src="{{ '/assets/img/bearing-shell-lathe.webp' | relative_url }}" alt="Split bearing shell held in a lathe chuck, with the cutting tool in the foreground" width="1050" height="1400" loading="lazy" decoding="async">
-          <figcaption>Split bearing shell set up for machining.</figcaption>
         </figure>
       </div>
     </div>
@@ -98,7 +103,7 @@ permalink: /manufacturing-capability/
 
   <section class="brand-section" aria-labelledby="quality-at-source">
     <div class="brand-shell brand-split brand-split-middle">
-      <img class="brand-photo brand-photo-portrait brand-case-photo" src="{{ '/assets/img/bearing-ultrasonic-inspection.webp' | relative_url }}" alt="Ultrasonic probe against the bearing lining with the test instrument display behind it" width="907" height="1210" loading="lazy" decoding="async">
+      <img class="brand-photo brand-case-photo" src="{{ '/assets/img/leg-lift-check.webp' | relative_url }}" alt="Dial indicator measuring lift on a journal bearing fitted over a mandrel" width="640" height="427" loading="lazy" decoding="async">
       <div>
         <h2 id="quality-at-source">Quality at source</h2>
         <p>We capture checks where the work happens. Depending on the job, that means recording critical dimensions, ultrasonic bond test results or dye penetrant inspection results against the bearing.</p>
