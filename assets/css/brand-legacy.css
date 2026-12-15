@@ -30,29 +30,33 @@
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
 }
 
-.brand-legacy .hydrodynamic-guide {
+.brand-legacy .brand-library-guide {
   max-width: 56rem;
   margin-inline: auto;
 }
 
-.brand-legacy .hydrodynamic-guide > .brand-library-intro { padding-bottom: 1.75rem; }
-.brand-legacy #main .hydrodynamic-guide > section {
+.brand-legacy .brand-library-guide > .brand-library-intro { padding-bottom: 1.75rem; }
+.brand-legacy #main .brand-library-guide > section {
   padding-block: 1.75rem;
   border-top: 1px solid var(--mist);
   background: transparent;
 }
 
-.brand-legacy .hydrodynamic-guide > section > .container {
+.brand-legacy .brand-library-guide > section > .container {
   max-width: none;
   padding-inline: 0;
 }
 
-.brand-legacy .hydrodynamic-guide .section-title {
+.brand-legacy .brand-library-guide .section-title {
   text-align: start;
 }
 
-.brand-legacy .hydrodynamic-guide .section-title p { margin-inline: 0; }
-.brand-legacy .hydrodynamic-guide .hydrodynamic-definition .col-lg-10 { width: 100%; }
+.brand-legacy .brand-library-guide .section-title p { margin-inline: 0; }
+.brand-legacy .brand-library-guide :is(.hydrodynamic-definition, .profile-answer) .col-lg-10 { width: 100%; }
+.brand-legacy .brand-library-guide .profile-common :is(p, a) { color: var(--graphite); }
+.brand-legacy .brand-library-guide .profile-common h2 { color: var(--ink); }
+.brand-legacy .brand-library-guide .profile-common .profile-label { color: var(--amber-deep); }
+
 .brand-legacy .hydrodynamic-guide .hydrodynamic-definition p {
   color: var(--graphite);
   font-size: 1.0625rem;
@@ -337,14 +341,13 @@
 
 .brand-legacy #library-page-content .backing-functions span { color: var(--graphite); }
 
-.brand-legacy #library-page-content :is(.profile-common, .coeff-answer, .temp-answer, .preload-answer, .thickness-answer) {
+.brand-legacy #library-page-content :is(.coeff-answer, .temp-answer, .preload-answer, .thickness-answer) {
   background: var(--ink);
   color: var(--whitemetal);
 }
-.brand-legacy #library-page-content :is(.profile-common, .coeff-answer, .temp-answer, .preload-answer, .thickness-answer) :is(h2, p) {
+.brand-legacy #library-page-content :is(.coeff-answer, .temp-answer, .preload-answer, .thickness-answer) :is(h2, p) {
   color: inherit;
 }
-.brand-legacy #library-page-content .profile-common :is(.profile-label, a) { color: var(--amber); }
 
 .brand-legacy #library-page-content :is(
   .coeff-workflow li > span, .temp-monitoring li > span, .hydrodynamic-steps li > span, .preload-calculation-steps li > span,

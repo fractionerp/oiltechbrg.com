@@ -7,17 +7,21 @@ permalink: /urgent-bearing-repair/
 ---
 
 {% assign urgent_phone = site.company.phone | remove: ' ' | remove: '(0)' | prepend: 'tel:' %}
+{% assign urgent_call_label = site.company.phone | prepend: 'Call ' %}
+{% assign urgent_email = site.company.email | prepend: 'mailto:' | append: '?subject=Urgent%20bearing%20repair' %}
 <div class="brand-service">
-  <section class="brand-section brand-dark brand-hero">
-    <div class="brand-shell">
-      <h1>Urgent bearing repair</h1>
-      <p class="brand-intro">Call when a whitemetal or Babbitt bearing failure has stopped your equipment. We’ll discuss the damage, repair availability and your required return date.</p>
-      <div class="brand-actions">
-        <a class="brand-button brand-button-primary" href="{{ urgent_phone }}">Call {{ site.company.phone }}</a>
-        <a class="brand-button" href="mailto:{{ site.company.email }}?subject=Urgent%20bearing%20repair">Email bearing photographs</a>
-      </div>
-    </div>
-  </section>
+  {% include redesign/photo-hero.html
+    heading="Urgent bearing repair"
+    intro="Call when a whitemetal or Babbitt bearing failure has stopped your equipment. We’ll discuss the damage, repair availability and your required return date."
+    image="/assets/img/slide/urgent-bearing-repair.webp"
+    image_alt="Six thrust bearing pads arranged in a ring, with dark wear marks on the running surfaces"
+    image_width=1600
+    image_height=1200
+    primary=urgent_call_label
+    primary_url=urgent_phone
+    secondary="Email bearing photographs"
+    secondary_url=urgent_email
+  %}
 
   <section class="brand-section" aria-labelledby="urgent-details">
     <div class="brand-shell brand-split brand-split-narrow">
