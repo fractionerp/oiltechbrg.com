@@ -89,7 +89,6 @@
 .brand-legacy .hydrodynamic-guide .hydrodynamic-steps li > span { margin: 0; }
 
 .brand-legacy #hero.page-hero {
-  --inner-image-height: clamp(11rem, 42vw, 20rem);
   min-height: 0;
   padding: 0;
   background: var(--ink);
@@ -106,9 +105,9 @@
 
 .brand-legacy #hero.page-hero .hero-content {
   width: min(100% - 3rem, 82rem);
-  min-height: clamp(24rem, 34vw, 33rem);
+  min-height: var(--photo-hero-height);
   margin-inline: auto;
-  padding: clamp(3rem, 6vw, 5rem) 0;
+  padding: var(--photo-hero-padding) 0;
   align-items: flex-start;
   text-align: left;
 }
@@ -403,10 +402,6 @@
 
 .brand-legacy #library-page-content .table-responsive:focus-visible { outline-offset: 2px; }
 
-.brand-legacy .brand-library #hero.page-hero .hero-content {
-  min-height: 20rem;
-}
-
 @media (max-width: 767px) {
   .brand-legacy #library-page-content :is(
     .rules-table, .hydrodynamic-table, .thickness-table, .coeff-table,
@@ -425,8 +420,7 @@
 }
 
 @media (max-width: 52em) {
-  .brand-legacy #hero.page-hero .hero-content,
-  .brand-legacy .brand-library #hero.page-hero .hero-content {
+  .brand-legacy #hero.page-hero .hero-content {
     min-height: auto;
     padding-block: 2.75rem 1.5rem;
   }
@@ -439,7 +433,7 @@
     position: relative;
     inset: auto;
     width: 100%;
-    height: var(--inner-image-height);
+    height: var(--photo-hero-image-height-mobile);
   }
 
   .brand-legacy #hero.page-hero {
@@ -450,6 +444,6 @@
   .brand-legacy #hero.page-hero .hero-overlay {
     inset: auto 0 0;
     width: 100%;
-    height: var(--inner-image-height);
+    height: var(--photo-hero-image-height-mobile);
   }
 }

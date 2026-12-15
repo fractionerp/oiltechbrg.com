@@ -10,6 +10,9 @@
   --mono: "IBM Plex Mono", monospace;
   --nav-font-size: .875rem;
   --section-space: clamp(3.75rem, 8.35vw, 7.5rem);
+  --photo-hero-height: clamp(34rem, 42vw, 40rem);
+  --photo-hero-image-height-mobile: clamp(14rem, 61vw, 25rem);
+  --photo-hero-padding: clamp(2.5rem, 4.5vw, 4rem);
   --photo-hero-image-start: 37%;
   --photo-hero-fade: linear-gradient(90deg, var(--ink), rgb(14 26 43 / 92%) 28%, transparent 70%);
   margin: 0;
@@ -189,14 +192,14 @@
   width: min(100%, 24rem);
 }
 .brand-service [id] { scroll-margin-block-start: 1.25rem; }
-.brand-photo-hero { position: relative; isolation: isolate; }
+.brand-photo-hero { position: relative; isolation: isolate; padding: 0; }
 .brand-photo-hero-content {
   position: relative;
   z-index: 1;
   display: flex;
   align-items: center;
-  min-height: clamp(28rem, 42vw, 40rem);
-  padding-block: 4rem;
+  min-height: var(--photo-hero-height);
+  padding-block: var(--photo-hero-padding);
 }
 .brand-photo-hero-copy { max-width: min(36rem, 45%); }
 .brand-photo-hero-copy::before {
@@ -224,15 +227,9 @@
   background: var(--photo-hero-fade);
   pointer-events: none;
 }
-.brand-photo-hero-fit .brand-photo-hero-media { height: auto; }
 .brand-photo-hero-fit .brand-photo-hero-media img {
-  height: auto;
-  max-height: 40rem;
   object-fit: contain;
-}
-#re-engineering-hero .brand-photo-hero-media img {
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
+  object-position: right center;
 }
 .brand-actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.75rem; }
 .brand .brand-button {
@@ -845,22 +842,6 @@
     grid-template-columns: var(--step-size) minmax(0, 1fr) minmax(0, 1fr);
   }
   .brand-production-workflow .brand-case-figures { grid-column: 3; justify-self: end; }
-  .brand-photo-hero-fit { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .brand-photo-hero-fit .brand-photo-hero-content {
-    grid-area: 1 / 1 / 2 / -1;
-    min-height: 0;
-  }
-  .brand-photo-hero-fit .brand-photo-hero-media {
-    position: relative;
-    inset: auto;
-    grid-area: 1 / 2 / 2 / 3;
-    align-self: center;
-    width: min(100%, 40rem);
-    justify-self: end;
-  }
-  .brand-photo-hero-fit .brand-photo-hero-media img { object-position: right center; }
-  #re-engineering-hero .brand-photo-hero-media { width: min(100%, 60rem); }
-  .brand-case-hero-right .brand-photo-hero-media { inset-inline-start: 50%; }
 }
 
 @media (width > 62em) {
@@ -883,8 +864,9 @@
   .brand-photo-hero-media {
     position: relative;
     inset: auto;
-    height: clamp(14rem, 61vw, 25rem);
+    height: var(--photo-hero-image-height-mobile);
   }
+  .brand-photo-hero-fit .brand-photo-hero-media img { object-position: center; }
   .brand-library { display: block; }
   .brand-library-sidebar {
     position: static;

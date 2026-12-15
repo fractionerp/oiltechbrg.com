@@ -1,15 +1,18 @@
 {% assign phone_url = site.company.phone | remove: ' ' | remove: '(0)' | prepend: 'tel:' %}
 <div class="brand-service">
-  <section id="hero" class="brand-section brand-dark brand-hero">
-    <div class="brand-shell">
-      <h1>Contact Oiltech</h1>
-      <p class="brand-intro">Talk to us about bearing manufacture, design, repair or failure assessment.</p>
-      <div class="brand-actions">
-        <a class="brand-button brand-button-primary" href="#enquiry-form">Send an enquiry</a>
-        <a class="brand-button" href="{{ phone_url }}">Call for urgent repair</a>
-      </div>
-    </div>
-  </section>
+  {% include redesign/photo-hero.html
+    label="Newcastle upon Tyne, UK"
+    heading="Contact Oiltech"
+    intro="Talk to us about bearing manufacture, design, repair or failure assessment."
+    image="/assets/img/slide/newcastle-tyne-bridge.webp"
+    image_alt="The Tyne Bridge and the Glasshouse reflected in the River Tyne"
+    image_width=1600
+    image_height=1067
+    primary="Send an enquiry"
+    primary_url="#enquiry-form"
+    secondary="Call for urgent repair"
+    secondary_url=phone_url
+  %}
 
   <section id="contact" class="brand-section">
     <div class="brand-shell brand-split">
