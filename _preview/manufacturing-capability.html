@@ -7,6 +7,7 @@ permalink: /manufacturing-capability/
 ---
 
 {% assign manufacturing_enquiry_url = '/contact/#enquiry-form' | relative_url %}
+{% assign sop_image_url = '/assets/img/erp-sop-register.webp' | relative_url %}
 <div class="brand-service">
   {% include redesign/photo-hero.html
     heading="Bearing manufacturing capability"
@@ -28,6 +29,12 @@ permalink: /manufacturing-capability/
         <p>Our enterprise resource planning (ERP) system connects the bill of materials and drawing revision with the purchase orders, shop-floor records and inspection results for the job.</p>
         <p>We use the shop-floor records to review how work flows and make improvements to repeat jobs.</p>
         <a class="brand-text-link" href="{{ '/oem-bearing-supply/' | relative_url }}">Make-to-print and repeat supply</a>
+        <div class="brand-case-figures brand-service-proof">
+          <figure>
+            <img class="brand-photo brand-case-photo" src="{{ '/assets/img/material-stock-and-documentation.webp' | relative_url }}" alt="Metal billets and rings with identification markings beside their paperwork" width="1050" height="1400" loading="lazy" decoding="async">
+            <figcaption>Identified material stock and its job paperwork.</figcaption>
+          </figure>
+        </div>
       </div>
       <ol class="brand-workflow" role="list">
         <li>
@@ -48,7 +55,14 @@ permalink: /manufacturing-capability/
           <span class="brand-workflow-step" aria-hidden="true">03</span>
           <div>
             <h3>Capture what happens on the shop floor</h3>
-            <p>Operators follow standard operating procedures in the ERP. Approved operators sign off their work, and the shop floor records actual process times. AI uses those times to monitor the process and keep planning and part costing up to date.</p>
+            <p>Operators follow standard operating procedures (SOPs) in the ERP, which records procedure revisions, approval status and training completion. Approved operators sign off their work.</p>
+            <div class="brand-case-figures">
+              <figure>
+                <img class="brand-photo brand-case-photo" src="{{ sop_image_url }}" alt="ERP register showing procedure references, revisions, approval status and operator training completion" width="1908" height="870" loading="lazy" decoding="async">
+                <figcaption><a href="{{ sop_image_url }}">View the full-size SOP register</a></figcaption>
+              </figure>
+            </div>
+            <p>The shop floor records actual process times. AI uses those times to monitor the process and keep planning and part costing up to date.</p>
           </div>
         </li>
         <li>
@@ -63,13 +77,22 @@ permalink: /manufacturing-capability/
   </section>
 
   <section class="brand-section brand-mist" aria-labelledby="casting-and-machining">
-    <div class="brand-shell brand-split brand-split-middle">
+    <div class="brand-shell brand-split brand-split-narrow brand-split-middle">
       <div>
         <h2 id="casting-and-machining">Centrifugal casting and machining</h2>
         <p>We centrifugally cast whitemetal linings where the job calls for it, then machine the bearing to the drawing. The agreed inspection requirements establish which dimensions and lining features we check.</p>
         <a class="brand-text-link" href="{{ '/quality-assurance/' | relative_url }}">Inspection methods and standards</a>
       </div>
-      <img class="brand-photo brand-photo-portrait brand-case-photo" src="{{ '/assets/img/centrifugal-cast-whitemetal-lining.webp' | relative_url }}" alt="As-cast whitemetal lining inside a bearing shell before machining" width="1050" height="1400" loading="lazy" decoding="async">
+      <div class="brand-case-figures brand-workshop-photos">
+        <figure>
+          <img class="brand-photo brand-case-photo" src="{{ '/assets/img/centrifugal-cast-whitemetal-lining.webp' | relative_url }}" alt="Rough whitemetal lining inside a bearing shell" width="1050" height="1400" loading="lazy" decoding="async">
+          <figcaption>Whitemetal lining after centrifugal casting.</figcaption>
+        </figure>
+        <figure>
+          <img class="brand-photo brand-case-photo" src="{{ '/assets/img/bearing-shell-lathe.webp' | relative_url }}" alt="Split bearing shell held in a lathe chuck, with the cutting tool in the foreground" width="1050" height="1400" loading="lazy" decoding="async">
+          <figcaption>Split bearing shell set up for machining.</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 

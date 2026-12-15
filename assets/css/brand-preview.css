@@ -179,6 +179,7 @@
 }
 .brand-workflow h3 { margin-top: .2rem; }
 .brand-workflow p { margin-top: .3rem; font-size: 1rem; }
+.brand-workflow .brand-case-figures { margin-block: .85rem; }
 .brand-workflow .brand-repair-standards { margin-top: .5rem; font-size: .9rem; }
 .brand-repair-standards span { font-family: var(--mono); white-space: nowrap; }
 .brand-service [id] { scroll-margin-block-start: 1.25rem; }
@@ -332,6 +333,7 @@
   align-items: start;
   gap: 1rem;
 }
+.brand-workshop-photos { grid-template-columns: repeat(auto-fit, minmax(min(100%, 10.5rem), 1fr)); }
 .brand-case-figures figure { margin: 0; }
 .brand-case-photo-rotate-left {
   position: relative;
