@@ -10,6 +10,8 @@
   --mono: "IBM Plex Mono", monospace;
   --nav-font-size: .875rem;
   --section-space: clamp(3.75rem, 8.35vw, 7.5rem);
+  --photo-hero-image-start: 37%;
+  --photo-hero-fade: linear-gradient(90deg, var(--ink), rgb(14 26 43 / 92%) 28%, transparent 70%);
   margin: 0;
   background: var(--whitemetal);
   color: var(--graphite);
@@ -207,7 +209,7 @@
 }
 .brand-photo-hero-media {
   position: absolute;
-  inset: 0 0 0 37%;
+  inset: 0 0 0 var(--photo-hero-image-start);
   overflow: hidden;
 }
 .brand-photo-hero-media img {
@@ -219,7 +221,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, var(--ink), rgb(14 26 43 / 92%) 28%, transparent 70%);
+  background: var(--photo-hero-fade);
   pointer-events: none;
 }
 .brand-photo-hero-fit .brand-photo-hero-media { height: auto; }
@@ -228,7 +230,6 @@
   max-height: 40rem;
   object-fit: contain;
 }
-.brand-photo-hero-fit:not(.brand-photo-hero-blend) .brand-photo-hero-media::after { content: none; }
 #re-engineering-hero .brand-photo-hero-media img {
   aspect-ratio: 3 / 2;
   object-fit: cover;
@@ -854,20 +855,12 @@
     inset: auto;
     grid-area: 1 / 2 / 2 / 3;
     align-self: center;
-  }
-  .brand-photo-hero-fit .brand-photo-hero-media img { object-position: right center; }
-  .brand-photo-hero-blend .brand-photo-hero-media {
     width: min(100%, 40rem);
     justify-self: end;
   }
-  .brand-photo-hero-blend .brand-photo-hero-media::after {
-    background: linear-gradient(90deg, var(--ink), rgb(14 26 43 / 60%) 12%, transparent 36%);
-  }
+  .brand-photo-hero-fit .brand-photo-hero-media img { object-position: right center; }
   #re-engineering-hero .brand-photo-hero-media { width: min(100%, 60rem); }
   .brand-case-hero-right .brand-photo-hero-media { inset-inline-start: 50%; }
-  .brand-case-hero-right .brand-photo-hero-media::after {
-    background: linear-gradient(90deg, var(--ink), rgb(14 26 43 / 70%) 12%, transparent 42%);
-  }
 }
 
 @media (width > 62em) {
@@ -875,6 +868,9 @@
 }
 
 @media (max-width: 52em) {
+  .brand {
+    --photo-hero-fade: linear-gradient(180deg, var(--ink), rgb(14 26 43 / 12%) 40%, transparent 65%);
+  }
   .brand-footer-inner { grid-template-columns: 1fr; }
   .brand-case-index { grid-template-columns: 1fr; }
   .brand-home-applications { grid-template-columns: 1fr; }
@@ -888,9 +884,6 @@
     position: relative;
     inset: auto;
     height: clamp(14rem, 61vw, 25rem);
-  }
-  .brand-photo-hero-media::after {
-    background: linear-gradient(180deg, var(--ink), rgb(14 26 43 / 12%) 40%, transparent 65%);
   }
   .brand-library { display: block; }
   .brand-library-sidebar {
