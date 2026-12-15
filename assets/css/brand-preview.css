@@ -105,6 +105,7 @@
   border: 1px solid var(--dark-rule);
   background: var(--ink);
 }
+.brand-nav .brand-nav-align-end > ul { inset-inline: auto 0; }
 .brand-nav details li + li { border-top: 1px solid var(--dark-rule); }
 .brand-nav .brand-nav-contact { border: 1px solid var(--steel); padding-inline: .9rem; }
 .brand-menu-toggle {

@@ -12,7 +12,7 @@
         {% if primary_items contains item.title %}
         <li>
           {% if item.dropdown %}
-          <details name="brand-navigation-group">
+          <details name="brand-navigation-group"{% if item.title == 'Case Studies' %} class="brand-nav-align-end"{% endif %}>
             <summary>{{ item.title | capitalize }}</summary>
             <ul>
               {% assign item_destination = item.dropdown | where: 'url', item.url | first %}
