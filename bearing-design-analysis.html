@@ -7,19 +7,23 @@ keywords: "bearing design, FEA analysis, oil film analysis, bearing performance,
 
 <!-- ======= Page Hero ======= -->
 {% if site.brand_preview %}
-<section class="brand-dark brand-hero brand-design-hero" aria-labelledby="design-hero-heading">
-  <div class="brand-shell brand-split brand-split-middle">
-    <div>
-      <h1 id="design-hero-heading">Bearing design and analysis</h1>
-      <p class="brand-intro">Bearing geometry, oil-film modelling and finite element analysis for turbomachinery OEMs and service centres.</p>
-      <div class="brand-actions">
-        <a href="{{ '/contact/#enquiry-form' | relative_url }}" class="brand-button brand-button-primary">Discuss a bearing design</a>
-        <a href="#design-deliverables" class="brand-button">See inputs and outputs</a>
-      </div>
-    </div>
-    <img class="brand-photo brand-case-photo" src="{{ '/assets/img/slide/bearing-design-model.webp' | relative_url }}" alt="CAD model of a split bearing assembly with three reference planes" width="1387" height="1400" fetchpriority="high" decoding="async">
-  </div>
-</section>
+{% assign design_enquiry = '/contact/#enquiry-form' | relative_url %}
+<div class="brand-service">
+  {% include redesign/photo-hero.html
+    hero_id="design-hero"
+    heading="Bearing design and analysis"
+    intro="Bearing geometry, oil-film modelling and finite element analysis for turbomachinery OEMs and service centres."
+    image="/assets/img/slide/bearing-design-model.webp"
+    image_alt="CAD model of a split bearing assembly with three reference planes"
+    image_width=1387
+    image_height=1400
+    full_image=true
+    primary="Discuss a bearing design"
+    primary_url=design_enquiry
+    secondary="See inputs and outputs"
+    secondary_url="#design-deliverables"
+  %}
+</div>
 {% else %}
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/slide/steam-turbine.jpg' | relative_url }}" class="hero-bg" alt="Bearing Design and Analysis">

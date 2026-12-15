@@ -11,20 +11,20 @@ redirect_from:
 ---
 
 {% if site.brand_preview %}
+{% assign consultancy_enquiry = '/contact/#enquiry-form' | relative_url %}
 <div class="brand-service">
-  <section class="brand-section brand-dark brand-hero" aria-labelledby="consultancy-hero-heading">
-    <div class="brand-shell brand-split brand-split-middle">
-      <div>
-        <h1 id="consultancy-hero-heading">Bearing and rotating equipment consultancy</h1>
-        <p class="brand-intro">Engineering support for OEMs, service centres and operators assessing machine condition, investigating bearing problems or selecting materials for an application.</p>
-        <div class="brand-actions">
-          <a class="brand-button brand-button-primary" href="{{ '/contact/#enquiry-form' | relative_url }}">Speak to an engineer</a>
-          <a class="brand-button" href="#consultancy-scope">See what we assess</a>
-        </div>
-      </div>
-      <img class="brand-photo brand-case-photo" src="{{ '/assets/img/howen-fan-current.webp' | relative_url }}" alt="Process fan shaft with two bearing housings and a belt-drive pulley" width="780" height="585" fetchpriority="high" decoding="async">
-    </div>
-  </section>
+  {% include redesign/photo-hero.html
+    heading="Bearing and rotating equipment consultancy"
+    intro="Engineering support for OEMs, service centres and operators assessing machine condition, investigating bearing problems or selecting materials for an application."
+    image="/assets/img/slide/steam-turbine.jpg"
+    image_alt="Steam turbine rotor with exposed blade stages"
+    image_width=800
+    image_height=600
+    primary="Speak to an engineer"
+    primary_url=consultancy_enquiry
+    secondary="See what we assess"
+    secondary_url="#consultancy-scope"
+  %}
 
   <section id="consultancy-scope" class="brand-section" aria-labelledby="consultancy-scope-heading">
     <div class="brand-shell brand-split brand-split-narrow">

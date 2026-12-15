@@ -217,6 +217,13 @@
   background: linear-gradient(90deg, var(--ink), rgb(14 26 43 / 92%) 28%, transparent 70%);
   pointer-events: none;
 }
+.brand-photo-hero-fit .brand-photo-hero-media { height: auto; }
+.brand-photo-hero-fit .brand-photo-hero-media img {
+  height: auto;
+  max-height: 40rem;
+  object-fit: contain;
+}
+.brand-photo-hero-fit .brand-photo-hero-media::after { content: none; }
 .brand-actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.75rem; }
 .brand .brand-button {
   display: inline-flex;
@@ -794,6 +801,18 @@
 }
 
 @media (width > 52em) {
+  .brand-photo-hero-fit { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .brand-photo-hero-fit .brand-photo-hero-content {
+    grid-area: 1 / 1 / 2 / -1;
+    min-height: 0;
+  }
+  .brand-photo-hero-fit .brand-photo-hero-media {
+    position: relative;
+    inset: auto;
+    grid-area: 1 / 2 / 2 / 3;
+    align-self: center;
+  }
+  .brand-photo-hero-fit .brand-photo-hero-media img { object-position: right center; }
   .brand-case-hero-right .brand-photo-hero-media { inset-inline-start: 50%; }
   .brand-case-hero-right .brand-photo-hero-media::after {
     background: linear-gradient(90deg, var(--ink), rgb(14 26 43 / 70%) 12%, transparent 42%);

@@ -7,19 +7,24 @@ keywords: "re-engineering bearings, reverse engineering, obsolete bearings, bear
 
 <!-- ======= Page Hero ======= -->
 {% if site.brand_preview %}
-<section class="brand-dark brand-hero" aria-labelledby="re-engineering-hero-heading">
-  <div class="brand-shell brand-split brand-split-narrow brand-split-middle">
-    <div>
-      <h1 id="re-engineering-hero-heading">Bearing re-engineering and replacement</h1>
-      <p class="brand-intro">Reverse engineering and manufacture from existing parts, incomplete drawings or obsolete bearing references.</p>
-      <div class="brand-actions">
-        <a href="{{ '/contact/#enquiry-form' | relative_url }}" class="brand-button brand-button-primary">Discuss a replacement</a>
-        <a href="{{ '/case-studies/' | relative_url }}" class="brand-button">View case studies</a>
-      </div>
-    </div>
-    <img class="brand-photo brand-case-photo" src="{{ '/assets/img/slide/re-engineering-comparison.webp' | relative_url }}" alt="New bearing shells and pads laid out beside the worn original components" width="1600" height="1200" fetchpriority="high" decoding="async">
-  </div>
-</section>
+{% assign replacement_enquiry = '/contact/#enquiry-form' | relative_url %}
+{% assign case_studies_url = '/case-studies/' | relative_url %}
+<div class="brand-service">
+  {% include redesign/photo-hero.html
+    hero_id="re-engineering-hero"
+    heading="Bearing re-engineering and replacement"
+    intro="Reverse engineering and manufacture from existing parts, incomplete drawings or obsolete bearing references."
+    image="/assets/img/slide/re-engineering-comparison.webp"
+    image_alt="New bearing shells and pads laid out beside the worn original components"
+    image_width=1600
+    image_height=1200
+    full_image=true
+    primary="Discuss a replacement"
+    primary_url=replacement_enquiry
+    secondary="View case studies"
+    secondary_url=case_studies_url
+  %}
+</div>
 {% else %}
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/slide/leg-journal.jpg' | relative_url }}" class="hero-bg" alt="Re-Engineering Bearings">

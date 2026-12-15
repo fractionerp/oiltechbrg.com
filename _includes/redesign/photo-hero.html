@@ -1,4 +1,4 @@
-<section id="hero" class="brand-hero brand-dark brand-photo-hero">
+<section id="{{ include.hero_id | default: 'hero' | escape }}" class="brand-hero brand-dark brand-photo-hero{% if include.full_image %} brand-photo-hero-fit{% endif %}">
   <div class="brand-shell brand-photo-hero-content">
     <div class="brand-photo-hero-copy">
       {% if include.label %}

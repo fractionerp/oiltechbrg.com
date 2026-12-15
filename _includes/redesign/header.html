@@ -6,45 +6,46 @@
     <button class="brand-menu-toggle" type="button" aria-expanded="false" aria-controls="brand-navigation" hidden>Menu</button>
     <nav id="brand-navigation" class="brand-nav" aria-label="Main navigation">
       <ul>
-        {% assign primary_items = 'Products|Services|Engineering|Case Studies|Contact' | split: '|' %}
+        {% assign primary_items = 'Services|Products|Engineering|Case Studies|Contact' | split: '|' %}
         {% assign engineering_pages = '/bearing-design-analysis/|/consultancy/|/technical-library/' | split: '|' %}
-        {% for item in site.data.navigation.main %}
-        {% if primary_items contains item.title %}
+        {% for title in primary_items %}
+        {% assign item = site.data.navigation.main | where: 'title', title | first %}
         <li>
           {% if item.dropdown %}
           <details name="brand-navigation-group"{% if item.title == 'Case Studies' %} class="brand-nav-align-end"{% endif %}>
-            <summary>{{ item.title | capitalize }}</summary>
+            <summary>{% if item.title == 'Products' %}Product ranges{% else %}{{ item.title | capitalize }}{% endif %}</summary>
             <ul>
-              {% assign item_destination = item.dropdown | where: 'url', item.url | first %}
-              {% unless item_destination %}
-              <li><a href="{{ item.url | relative_url }}">Overview</a></li>
-              {% endunless %}
-              {% if item.title == 'Products' %}
+              {% case item.title %}
+              {% when 'Services' %}
               <li><a href="{{ '/oem-bearing-supply/' | relative_url }}"{% if page.url == '/oem-bearing-supply/' %} aria-current="page"{% endif %}>OEM bearing supply</a></li>
-              {% endif %}
-              {% if item.title == 'Case Studies' %}
+              {% when 'Products' %}
+              <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>All product ranges</a></li>
+              {% when 'Case Studies' %}
               <li><a href="{{ '/case-studies/' | relative_url }}"{% if page.url == '/case-studies/' %} aria-current="page"{% endif %}>All case studies</a></li>
-              {% endif %}
+              {% endcase %}
               {% for subitem in item.dropdown %}
-              {% if item.title != 'Engineering' or engineering_pages contains subitem.url %}
-              {% if subitem.title == 'Emergency Repair' and item.title == 'Services' %}
-              <li><a href="{{ '/urgent-bearing-repair/' | relative_url }}"{% if page.url == '/urgent-bearing-repair/' %} aria-current="page"{% endif %}>Urgent repair</a></li>
-              {% else %}
+              {% if item.title == 'Engineering' %}
+                {% unless engineering_pages contains subitem.url %}{% continue %}{% endunless %}
+              {% endif %}
+              {% if item.title == 'Services' and subitem.title == 'Emergency Repair' %}{% continue %}{% endif %}
               {% assign subitem_title = subitem.title %}
-              {% if subitem.url == '/bearing-design-analysis/' %}
+              {% case subitem.url %}
+              {% when '/bearing-design-analysis/' %}
                 {% assign subitem_title = 'Bearing design and analysis' %}
-              {% endif %}
+              {% when '/re-engineering/' %}
+                {% assign subitem_title = 'Re-engineering' %}
+              {% endcase %}
               <li><a href="{{ subitem.url | relative_url }}"{% if page.url == subitem.url %} aria-current="page"{% endif %}>{{ subitem_title | escape }}</a></li>
-              {% endif %}
-              {% endif %}
               {% endfor %}
+              {% if item.title == 'Services' %}
+              <li><a href="{{ '/urgent-bearing-repair/' | relative_url }}"{% if page.url == '/urgent-bearing-repair/' %} aria-current="page"{% endif %}>Urgent repair</a></li>
+              {% endif %}
             </ul>
           </details>
           {% else %}
           <a class="brand-nav-contact" href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
           {% endif %}
         </li>
-        {% endif %}
         {% endfor %}
       </ul>
     </nav>
