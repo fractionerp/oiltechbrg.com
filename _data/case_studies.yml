@@ -2,6 +2,7 @@ turbine-wreckage-to-certified-rebuild:
   heading: Steam turbine bearing rebuild
   intro: Oiltech recovered the geometry from damaged components and partial drawings, then rebuilt the bearings with the service company responsible for restoring the turbine.
   summary: Manufacturing drawings, repair and remanufacture from damaged components.
+  thumbnail: /assets/img/completed-bearing-with-seals.webp
   hero:
     image: /assets/img/turbine-longitudinal-section.webp
     alt: Longitudinal section drawing of the steam turbine
@@ -204,6 +205,7 @@ leg-journal-bearing:
   heading: Leading-edge groove journal bearings
   intro: Oiltech designed new pads from four incomplete bearing housings, then manufactured and checked the replacement assemblies.
   summary: New journal pads and four assemblies from housings with missing parts and drawings.
+  thumbnail: /assets/img/finished-leg-journal-bearings.webp
   hero:
     image: /assets/img/slide/leg-journal.webp
     alt: Row of finished leading-edge groove journal bearing assemblies in the workshop

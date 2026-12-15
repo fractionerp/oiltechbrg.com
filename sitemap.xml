@@ -37,7 +37,7 @@ sitemap: false
 {%- elsif url contains "journal-bearings" or url contains "thrust-bearings" or url contains "product-ranges" -%}
   {%- assign priority = "0.9" -%}
   {%- assign changefreq = "monthly" -%}
-{%- elsif url contains "quality-assurance" or url contains "re-engineering" or url contains "technical-services" or url contains "whitemetal-bearing-repair" or url contains "bearing-design-analysis" or url contains "bearing-failure-modes" -%}
+{%- elsif url contains "quality-assurance" or url contains "re-engineering" or url == "/consultancy/" or url contains "whitemetal-bearing-repair" or url contains "bearing-design-analysis" or url contains "bearing-failure-modes" -%}
   {%- assign priority = "0.9" -%}
   {%- assign changefreq = "monthly" -%}
 {%- elsif url contains "/about" or url contains "/contact" or url contains "/faq" or url contains "/documentation" or url contains "/sustainability" -%}

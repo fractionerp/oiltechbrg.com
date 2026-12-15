@@ -6,27 +6,34 @@ keywords: "re-engineering bearings, reverse engineering, obsolete bearings, bear
 ---
 
 <!-- ======= Page Hero ======= -->
+{% if site.brand_preview %}
+<section class="brand-dark brand-hero" aria-labelledby="re-engineering-hero-heading">
+  <div class="brand-shell brand-split brand-split-narrow brand-split-middle">
+    <div>
+      <h1 id="re-engineering-hero-heading">Bearing re-engineering and replacement</h1>
+      <p class="brand-intro">Reverse engineering and manufacture from existing parts, incomplete drawings or obsolete bearing references.</p>
+      <div class="brand-actions">
+        <a href="{{ '/contact/#enquiry-form' | relative_url }}" class="brand-button brand-button-primary">Discuss a replacement</a>
+        <a href="{{ '/case-studies/' | relative_url }}" class="brand-button">View case studies</a>
+      </div>
+    </div>
+    <img class="brand-photo brand-case-photo" src="{{ '/assets/img/slide/re-engineering-comparison.webp' | relative_url }}" alt="New bearing shells and pads laid out beside the worn original components" width="1600" height="1200" fetchpriority="high" decoding="async">
+  </div>
+</section>
+{% else %}
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/slide/leg-journal.jpg' | relative_url }}" class="hero-bg" alt="Re-Engineering Bearings">
   <div class="hero-overlay"></div>
   <div class="hero-content">
-    {% if site.brand_preview %}
-    <h1>Bearing re-engineering and replacement</h1>
-    <p>Reverse engineering and manufacture from existing parts, incomplete drawings or obsolete bearing references.</p>
-    <div class="hero-ctas">
-      <a href="{{ '/contact/#enquiry-form' | relative_url }}" class="btn-hero-primary">Discuss a replacement</a>
-      <a href="{{ '/case-studies/' | relative_url }}" class="btn-hero-secondary">View case studies</a>
-    </div>
-    {% else %}
     <h1>Re-Engineering Critical Bearings When OEM Supply Is No Longer an Option</h1>
     <p>Replacement, reverse engineering and performance optimisation of hydrodynamic bearings — enabling operators and service providers to overcome obsolescence, long lead times and legacy design limitations.</p>
     <div class="hero-ctas">
       <a href="{{ '/contact/' | relative_url }}" class="btn-hero-primary">Request Technical Assessment</a>
       <a href="{{ '/contact/' | relative_url }}" class="btn-hero-secondary">Speak to an Engineer</a>
     </div>
-    {% endif %}
   </div>
 </section><!-- End Page Hero -->
+{% endif %}
 
 <!-- ======= Overview ======= -->
 <section class="positioning">
@@ -250,10 +257,10 @@ keywords: "re-engineering bearings, reverse engineering, obsolete bearings, bear
         </a>
       </div>
       <div class="col-lg-4 col-md-6">
-        <a href="{{ '/technical-services/' | relative_url }}" style="text-decoration: none;">
+        <a href="{{ '/consultancy/' | relative_url }}" style="text-decoration: none;">
           <div class="industry-card">
             <div class="icon"><i class="ri-search-eye-line"></i></div>
-            <h3>Technical Services &amp; Failure Analysis</h3>
+            <h3>Engineering consultancy</h3>
           </div>
         </a>
       </div>

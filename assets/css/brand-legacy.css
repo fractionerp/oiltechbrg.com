@@ -18,6 +18,8 @@
   max-width: none;
 }
 
+.brand-design-hero img { width: min(100%, 28rem); justify-self: center; }
+
 .brand-legacy #library-page-content > section > :is(.container, .container-fluid) {
   width: 100%;
   max-width: none;

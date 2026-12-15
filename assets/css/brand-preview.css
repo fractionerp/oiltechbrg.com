@@ -310,6 +310,41 @@
 .brand-case-photo-crop { aspect-ratio: var(--photo-crop-ratio); object-fit: cover; }
 .brand-case-figures figcaption { margin-top: .55rem; font-size: .9375rem; }
 .brand-case-outcome .brand-result-list { margin-top: 0; }
+.brand-case-index {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(1.75rem, 4vw, 4rem);
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid #aeb8c2;
+  list-style: none;
+}
+.brand-case-index li { border-top: 1px solid #aeb8c2; }
+.brand-case-index a {
+  display: grid;
+  grid-template-columns: clamp(5rem, 11vw, 10rem) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(.7rem, 1.6vw, 1.4rem);
+  min-height: 100%;
+  padding-block: 1.15rem;
+  text-decoration: none;
+}
+.brand-case-index img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: .55rem;
+}
+.brand .brand-case-index h2 {
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: normal;
+}
+.brand .brand-case-index p { margin-top: .35rem; font-size: .9375rem; }
+.brand-case-index a::after { content: "→" / ""; color: var(--amber-deep); }
+.brand-case-index a:hover h2 { text-decoration: underline; text-underline-offset: .2em; }
 .brand-result-list { margin-top: 1.25rem; }
 .brand-result-list li { padding-block: .55rem; border-bottom: 1px solid #bfc7ce; }
 .brand-service-proof .brand-result-list { margin-top: .5rem; }
@@ -767,6 +802,7 @@
 
 @media (max-width: 52em) {
   .brand-footer-inner { grid-template-columns: 1fr; }
+  .brand-case-index { grid-template-columns: 1fr; }
   .brand-home-applications { grid-template-columns: 1fr; }
   .brand-case-stage, .brand-case-outcome .brand-split { grid-template-columns: 1fr; gap: 1.75rem; }
   .brand-photo-hero-content {

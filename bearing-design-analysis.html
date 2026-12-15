@@ -6,73 +6,34 @@ keywords: "bearing design, FEA analysis, oil film analysis, bearing performance,
 ---
 
 <!-- ======= Page Hero ======= -->
+{% if site.brand_preview %}
+<section class="brand-dark brand-hero brand-design-hero" aria-labelledby="design-hero-heading">
+  <div class="brand-shell brand-split brand-split-middle">
+    <div>
+      <h1 id="design-hero-heading">Bearing design and analysis</h1>
+      <p class="brand-intro">Bearing geometry, oil-film modelling and finite element analysis for turbomachinery OEMs and service centres.</p>
+      <div class="brand-actions">
+        <a href="{{ '/contact/#enquiry-form' | relative_url }}" class="brand-button brand-button-primary">Discuss a bearing design</a>
+        <a href="#design-deliverables" class="brand-button">See inputs and outputs</a>
+      </div>
+    </div>
+    <img class="brand-photo brand-case-photo" src="{{ '/assets/img/slide/bearing-design-model.webp' | relative_url }}" alt="CAD model of a split bearing assembly with three reference planes" width="1387" height="1400" fetchpriority="high" decoding="async">
+  </div>
+</section>
+{% else %}
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/slide/steam-turbine.jpg' | relative_url }}" class="hero-bg" alt="Bearing Design and Analysis">
   <div class="hero-overlay"></div>
   <div class="hero-content">
-    {% if site.brand_preview %}
-    <h1>Bearing design and analysis</h1>
-    <p>Bearing geometry, oil-film modelling and finite element analysis for turbomachinery OEMs and service centres.</p>
-    <div class="hero-ctas">
-      <a href="{{ '/contact/#enquiry-form' | relative_url }}" class="btn-hero-primary">Discuss a bearing design</a>
-      <a href="#design-deliverables" class="btn-hero-secondary">See inputs and outputs</a>
-    </div>
-    {% else %}
     <h1>Advanced Bearing Design and Analysis for Performance, Stability and Reliability</h1>
     <p>Engineering-led design and simulation of hydrodynamic bearings — predicting real-world performance, optimising operation and preventing failure in critical rotating equipment.</p>
     <div class="hero-ctas">
       <a href="{{ '/contact/' | relative_url }}" class="btn-hero-primary">Speak to an Engineer</a>
       <a href="{{ '/contact/' | relative_url }}" class="btn-hero-secondary">Request Design Support</a>
     </div>
-    {% endif %}
   </div>
 </section><!-- End Page Hero -->
-
-<!-- ======= Overview ======= -->
-<section class="positioning">
-  <div class="container">
-    <div class="text-center">
-      <p>Oiltech provides advanced bearing design and analysis services to ensure reliable performance of turbines, compressors and rotating machinery.</p>
-      <p style="margin-top: 15px;">Using a combination of engineering expertise and simulation tools, we evaluate bearing behaviour under real operating conditions — allowing performance to be predicted, optimised and validated before implementation.</p>
-    </div>
-  </div>
-</section><!-- End Overview -->
-
-<!-- ======= Why It Matters ======= -->
-<section class="cta">
-  <div class="container">
-    <div class="text-center">
-      <h2>Why Design &amp; Analysis Matters</h2>
-      <p>Hydrodynamic bearings operate on extremely thin oil films, often only tens of microns thick.</p>
-      <p>Small changes in load, speed, lubrication or geometry can significantly impact performance, stability and reliability.</p>
-      <p>Without proper analysis, issues such as overheating, instability or premature failure can occur.</p>
-    </div>
-  </div>
-</section><!-- End Why It Matters -->
-
-<!-- ======= When To Engage ======= -->
-<section class="who-we-support">
-  <div class="container">
-    <div class="section-title">
-      <h2 class="section-heading"><span>When To Engage Oiltech</span></h2>
-      <p>Design and analysis support is typically required when:</p>
-    </div>
-    <div class="row justify-content-center">
-      <div class="col-lg-8">
-        <div class="support-box">
-          <div class="icon"><i class="ri-question-line"></i></div>
-          <ul>
-            <li>A new bearing is required for a specific application</li>
-            <li>Equipment is experiencing vibration or instability</li>
-            <li>Existing bearings are underperforming</li>
-            <li>Operating conditions have changed (load, speed, temperature)</li>
-            <li>A failure has occurred and redesign is needed</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-</section><!-- End When To Engage -->
+{% endif %}
 
 <!-- ======= Design & Analysis Capability ======= -->
 <section class="info-rows">
@@ -127,6 +88,40 @@ keywords: "bearing design, FEA analysis, oil film analysis, bearing performance,
     </div>
   </div>
 </section><!-- End Capability -->
+
+<!-- ======= When To Engage ======= -->
+<section class="who-we-support">
+  <div class="container">
+    <div class="section-title">
+      <h2 class="section-heading"><span>When To Engage Oiltech</span></h2>
+      <p>Design and analysis support is typically required when:</p>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="support-box">
+          <div class="icon"><i class="ri-question-line"></i></div>
+          <ul>
+            <li>A new bearing is required for a specific application</li>
+            <li>Equipment is experiencing vibration or instability</li>
+            <li>Existing bearings are underperforming</li>
+            <li>Operating conditions have changed (load, speed, temperature)</li>
+            <li>A failure has occurred and redesign is needed</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section><!-- End When To Engage -->
+
+<!-- ======= Overview ======= -->
+<section class="positioning">
+  <div class="container">
+    <div class="text-center">
+      <p>Oiltech provides advanced bearing design and analysis services to ensure reliable performance of turbines, compressors and rotating machinery.</p>
+      <p style="margin-top: 15px;">Using a combination of engineering expertise and simulation tools, we evaluate bearing behaviour under real operating conditions — allowing performance to be predicted, optimised and validated before implementation.</p>
+    </div>
+  </div>
+</section><!-- End Overview -->
 
 <!-- ======= Design Optimisation ======= -->
 <section class="cta2">
@@ -322,16 +317,17 @@ keywords: "bearing design, FEA analysis, oil film analysis, bearing performance,
   </div>
 </section><!-- End Related Services -->
 
-<!-- ======= Final CTA ======= -->
+<!-- ======= Why It Matters ======= -->
 <section class="final-cta">
   <div class="container">
     <div class="text-center">
-      <h2>Need to Improve Bearing Performance or Validate a Design?</h2>
-      <p>Speak to our engineering team to analyse your application and develop a reliable, optimised solution.</p>
+      <h2>Why Design &amp; Analysis Matters</h2>
+      <p>Hydrodynamic bearings operate on extremely thin oil films, often only tens of microns thick.</p>
+      <p>Small changes in load, speed, lubrication or geometry can significantly impact performance, stability and reliability.</p>
+      <p>Without proper analysis, issues such as overheating, instability or premature failure can occur.</p>
       <div class="cta-buttons">
-        <a href="{{ '/contact/' | relative_url }}" class="cta-btn">Request Design Support</a>
-        <a href="{{ '/contact/' | relative_url }}" class="cta-btn cta-btn-outline">Contact Engineering Team</a>
+        <a href="{{ '/contact/#enquiry-form' | relative_url }}" class="cta-btn">Discuss a bearing design</a>
       </div>
     </div>
   </div>
-</section><!-- End Final CTA -->
+</section><!-- End Why It Matters -->

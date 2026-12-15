@@ -18,10 +18,10 @@
   icon: ri-pencil-ruler-2-line
   description: "Mechanical design and FEA verification of oil film performance for new applications and upgrades to bearing performance."
 
-- title: Technical Support
-  url: /technical-support/
+- title: Consultancy
+  url: /consultancy/
   icon: ri-customer-service-2-fill
-  description: "Field support for troubleshooting bearings and specific application problems. Failure mode analysis and consultancy for bearings."
+  description: "Machine condition, vibration and temperature review, bearing failure investigation and material selection."
 
 - title: Product Ranges
   url: /babbitt-bearing-product-ranges/

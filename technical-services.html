@@ -1,30 +1,87 @@
 ---
 layout: page
-title: "Technical Services & Engineering Support"
-description: "Engineering analysis, failure diagnosis and performance optimisation for hydrodynamic bearings and critical rotating equipment."
-keywords: "bearing failure analysis, bearing design, oil film analysis, turbomachinery, vibration analysis, bearing performance, bearing troubleshooting"
+brand_preview: true
+title: "Bearing and Rotating Equipment Consultancy"
+description: "Engineering consultancy for hydrodynamic bearings and rotating equipment. Review machine condition, vibration, temperatures, failure evidence and material choices."
+keywords: "bearing consultancy, rotating equipment consultancy, bearing troubleshooting, vibration and temperature review, bearing failure investigation, bearing material selection"
+permalink: /consultancy/
+redirect_from:
+  - /technical-services/
+  - /failure-investigation/
 ---
 
+{% if site.brand_preview %}
+<div class="brand-service">
+  <section class="brand-section brand-dark brand-hero" aria-labelledby="consultancy-hero-heading">
+    <div class="brand-shell brand-split brand-split-middle">
+      <div>
+        <h1 id="consultancy-hero-heading">Bearing and rotating equipment consultancy</h1>
+        <p class="brand-intro">Engineering support for OEMs, service centres and operators assessing machine condition, investigating bearing problems or selecting materials for an application.</p>
+        <div class="brand-actions">
+          <a class="brand-button brand-button-primary" href="{{ '/contact/#enquiry-form' | relative_url }}">Speak to an engineer</a>
+          <a class="brand-button" href="#consultancy-scope">See what we assess</a>
+        </div>
+      </div>
+      <img class="brand-photo brand-case-photo" src="{{ '/assets/img/howen-fan-current.webp' | relative_url }}" alt="Process fan shaft with two bearing housings and a belt-drive pulley" width="780" height="585" fetchpriority="high" decoding="async">
+    </div>
+  </section>
+
+  <section id="consultancy-scope" class="brand-section" aria-labelledby="consultancy-scope-heading">
+    <div class="brand-shell brand-split brand-split-narrow">
+      <div>
+        <h2 id="consultancy-scope-heading">What we assess</h2>
+        <p>In service, the first signs may be a change in vibration or a rise in temperature. During design or overhaul, the question may be whether the existing bearing and its materials suit the duty.</p>
+      </div>
+      <dl class="brand-specifications">
+        <div>
+          <dt>Operation and machine condition</dt>
+          <dd>Review operating history, inspection findings and changes in duty, load, speed or lubrication.</dd>
+        </div>
+        <div>
+          <dt>Vibration and temperature</dt>
+          <dd>Review trends alongside operating changes to help decide what to check next. See our guide to <a href="{{ '/technical-library/bearing-temperature-limits/' | relative_url }}">bearing temperature limits</a>.</dd>
+        </div>
+        <div id="failure-investigation">
+          <dt>Failure investigation</dt>
+          <dd>Compare damage on the bearing and shaft with operating history and previous repairs to identify likely causes and reduce the risk of recurrence. See <a href="{{ '/bearing-failure-modes/' | relative_url }}">bearing failure modes</a>.</dd>
+        </div>
+        <div>
+          <dt>Material selection</dt>
+          <dd>Assess lining and backing options against load, speed, operating temperature and heat transfer. See our <a href="{{ '/technical-library/fluid-film-bearing-material-selection/' | relative_url }}">bearing materials guide</a>.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  {% assign thrust_upgrade = site.data.case_studies['high-speed-fan-thrust-bearing-upgrade'] %}
+  <section class="brand-section brand-mist" aria-labelledby="consultancy-project">
+    <div class="brand-shell brand-split brand-split-middle">
+      <img class="brand-photo brand-case-photo" src="{{ thrust_upgrade.hero.image | relative_url }}" alt="{{ thrust_upgrade.hero.alt | escape }}" width="{{ thrust_upgrade.hero.width }}" height="{{ thrust_upgrade.hero.height }}" loading="lazy" decoding="async">
+      <div>
+        <p class="brand-label">Case study</p>
+        <h2 id="consultancy-project">High-speed fan thrust bearing upgrade</h2>
+        <p>After repeated failures, Oiltech used the fan’s operating history and the bearing damage to establish a baseline for analysis. Changes to pad pivots and backing material lowered oil-film temperature while keeping the replacement within the original bearing envelope.</p>
+        <div class="brand-actions">
+          <a class="brand-button brand-button-outline" href="{{ '/case-studies/high-speed-fan-thrust-bearing-upgrade/' | relative_url }}">Read the case study</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {% include redesign/contact.html heading="Discuss your application" description="Share the machine type, what has changed and any drawings, inspection photographs or operating trends you have." secondary="Bearing design and analysis" secondary_url="/bearing-design-analysis/" %}
+</div>
+{% else %}
 <!-- ======= Page Hero ======= -->
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/slide/steam-turbine.jpg' | relative_url }}" class="hero-bg" alt="Technical Services">
   <div class="hero-overlay"></div>
   <div class="hero-content">
-    {% if site.brand_preview %}
-    <h1>Bearing assessment and failure investigation</h1>
-    <p>Assessment of bearing condition, operating data and damage patterns to guide repair, replacement or design changes.</p>
-    <div class="hero-ctas">
-      <a href="{{ '/contact/#enquiry-form' | relative_url }}" class="btn-hero-primary">Discuss a bearing problem</a>
-      <a href="{{ '/bearing-failure-modes/' | relative_url }}" class="btn-hero-secondary">Browse failure guides</a>
-    </div>
-    {% else %}
-    <h1>Engineering Analysis, Failure Diagnosis and Performance Optimisation for Critical Rotating Equipment</h1>
-    <p>Specialist technical services for hydrodynamic bearings — helping operators, OEMs and service providers diagnose issues, improve performance and prevent future failures.</p>
+    <h1>Bearing and Rotating Equipment Consultancy</h1>
+    <p>Engineering support for machine condition, vibration, operating temperatures, bearing failures and material selection.</p>
     <div class="hero-ctas">
       <a href="{{ '/contact/' | relative_url }}" class="btn-hero-primary">Speak to an Engineer</a>
       <a href="{{ '/contact/' | relative_url }}" class="btn-hero-secondary">Request Technical Support</a>
     </div>
-    {% endif %}
   </div>
 </section><!-- End Page Hero -->
 
@@ -69,7 +126,7 @@ keywords: "bearing failure analysis, bearing design, oil film analysis, turbomac
       <h2 class="section-heading"><span>Core Technical Capabilities</span></h2>
     </div>
 
-    <div class="info-item">
+    <div class="info-item" id="failure-investigation">
       <div class="row align-items-center">
         <div class="col-lg-4 col-md-5 mb-3 mb-md-0">
           <img src="{{ '/assets/img/bearing-failure.jpg' | relative_url }}" class="img-fluid" alt="failure analysis" loading="lazy">
@@ -332,3 +389,4 @@ keywords: "bearing failure analysis, bearing design, oil film analysis, turbomac
     </div>
   </div>
 </section><!-- End Final CTA -->
+{% endif %}

@@ -13,14 +13,24 @@ brand_preview: true
     </div>
   </section>
 
-  <section class="brand-section">
-    <div class="brand-shell brand-split brand-split-narrow">
-      <h2>Published projects</h2>
-      <ul class="brand-product-list">
-        <li><a href="{{ '/case-studies/turbine-wreckage-to-certified-rebuild/' | relative_url }}"><strong>Steam turbine bearing rebuild</strong><span>Manufacturing drawings, repair and remanufacture from damaged components.</span></a></li>
-        <li><a href="{{ '/case-studies/leg-journal-bearing/' | relative_url }}"><strong>Leading-edge groove journal bearings</strong><span>Four assemblies manufactured and the running clearance verified.</span></a></li>
-        <li><a href="{{ '/case-studies/high-speed-fan-thrust-bearing-upgrade/' | relative_url }}"><strong>High-speed fan thrust bearing upgrade</strong><span>FEA-led changes to pivot geometry and pad heat transfer.</span></a></li>
-        <li><a href="{{ '/case-studies/howden-fan-bearing-upgrade/' | relative_url }}"><strong>Howden process fan bearings</strong><span>A hydrodynamic bearing conversion designed, manufactured and tested.</span></a></li>
+  <section class="brand-section" aria-label="Published projects">
+    <div class="brand-shell">
+      {% assign project_order = 'turbine-wreckage-to-certified-rebuild|leg-journal-bearing|high-speed-fan-thrust-bearing-upgrade|howden-fan-bearing-upgrade' | split: '|' %}
+      <ul class="brand-case-index" role="list">
+        {% for slug in project_order %}
+          {% assign study = site.data.case_studies[slug] %}
+          {% assign thumbnail = study.thumbnail | default: study.hero.image %}
+          {% assign project_url = slug | prepend: '/case-studies/' | append: '/' %}
+          <li>
+            <a href="{{ project_url | relative_url }}">
+              <img src="{{ thumbnail | relative_url }}" alt="" width="160" height="120" loading="lazy" decoding="async">
+              <div>
+                <h2>{{ study.heading | escape }}</h2>
+                <p>{{ study.summary | escape }}</p>
+              </div>
+            </a>
+          </li>
+        {% endfor %}
       </ul>
     </div>
   </section>

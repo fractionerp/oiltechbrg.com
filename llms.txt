@@ -24,7 +24,7 @@ Last reviewed: 2026-09-01
 - [Whitemetal Bearing Repair](https://oiltechbrg.com/whitemetal-bearing-repair/): Stripping, re-lining and refurbishment with ultrasonic bond testing to ISO 4386-1 and dye penetrant testing to ISO 4386-3
 - [Re-Engineering](https://oiltechbrg.com/re-engineering/): Redesign of obsolete, underperforming, or failure-prone bearings using modern materials and analysis
 - [Bearing Design and Analysis](https://oiltechbrg.com/bearing-design-analysis/): Thermo-hydrodynamic (THD) analysis, rotor-dynamic studies, and bespoke bearing design
-- [Technical Services](https://oiltechbrg.com/technical-services/): Engineering support, site investigation, and troubleshooting for bearing problems
+- [Bearing and Rotating Equipment Consultancy](https://oiltechbrg.com/consultancy/): Machine condition, vibration and temperature review, bearing failure investigation and material selection
 - [Bearing Technical Library](https://oiltechbrg.com/technical-library/): Developing technical hub for whitemetal bearing failure analysis, design, lubrication, inspection, repair, materials and installation
 - [Bearing Rules of Thumb](https://oiltechbrg.com/technical-library/bearing-rules-of-thumb/): Technician quick-reference values for Babbitt temperature, journal clearance, surface finish, lubrication, inspection standards, conversions and preliminary calculators
 - [Bearing Terminology](https://oiltechbrg.com/technical-library/bearing-terminology/): Searchable glossary distinguishing whitemetal, Babbitt, sleeve, journal, thrust, fluid-film, hydrodynamic and related bearing terms
