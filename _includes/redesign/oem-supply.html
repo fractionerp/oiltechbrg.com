@@ -57,6 +57,14 @@
         <div class="brand-service-proof">
           <h3>Case studies</h3>
           <ul class="brand-result-list">
+            {% assign manufacturing_case = site.pages | where: 'case_study', 'complex-bearing-manufacture' | first %}
+            {% if manufacturing_case %}
+            {% assign manufacturing_study = site.data.case_studies[manufacturing_case.case_study] %}
+            <li>
+              <a href="{{ manufacturing_case.url | relative_url }}">{{ manufacturing_study.heading | escape }}</a>
+              <p>{{ manufacturing_study.summary | escape }}</p>
+            </li>
+            {% endif %}
             <li>
               <a href="{{ '/case-studies/leg-journal-bearing/' | relative_url }}">Leading-edge groove journal bearings</a>
               <p>Oiltech designed new pads from incomplete housings and manufactured four assemblies. A lift check verified the running clearance before final assembly.</p>
@@ -65,13 +73,6 @@
               <a href="{{ '/case-studies/howden-fan-bearing-upgrade/' | relative_url }}">Howden process fan bearings</a>
               <p>Oiltech designed and manufactured hydrodynamic journal and thrust bearings to fit the existing fan, then verified the design on a test stand.</p>
             </li>
-            {% assign manufacturing_draft = site.pages | where: 'url', '/case-studies/complex-bearing-manufacture/' | first %}
-            {% if manufacturing_draft %}
-            <li>
-              <a href="{{ manufacturing_draft.url | relative_url }}">Complex bearing manufacture (draft)</a>
-              <p>Component details, workshop photographs and inspection evidence to be added.</p>
-            </li>
-            {% endif %}
           </ul>
         </div>
       </div>

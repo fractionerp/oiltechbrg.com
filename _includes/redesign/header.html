@@ -22,6 +22,10 @@
               <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>All product ranges</a></li>
               {% when 'Case Studies' %}
               <li><a href="{{ '/case-studies/' | relative_url }}"{% if page.url == '/case-studies/' %} aria-current="page"{% endif %}>All case studies</a></li>
+              {% assign manufacturing_case = site.pages | where: 'case_study', 'complex-bearing-manufacture' | first %}
+              {% if manufacturing_case %}
+              <li><a href="{{ manufacturing_case.url | relative_url }}"{% if page.url == manufacturing_case.url %} aria-current="page"{% endif %}>Turbine bearing manufacture</a></li>
+              {% endif %}
               {% endcase %}
               {% for subitem in item.dropdown %}
               {% if item.title == 'Engineering' %}

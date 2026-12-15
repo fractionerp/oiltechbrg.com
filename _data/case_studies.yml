@@ -1,3 +1,50 @@
+complex-bearing-manufacture:
+  heading: Two turbine bearings from GA drawings
+  intro: Oiltech used the customer’s general arrangement (GA) drawings to design every component in-house and manufacture two turbine bearings.
+  summary: In-house design and manufacture of a tilting-pad journal bearing and a 173-component combined journal and thrust bearing.
+  hero:
+    id: turbine-bearing-drawing-hero
+    image: /assets/img/case-studies/complex-bearing-manufacture/combined-turbine-bearing-drawing.webp
+    alt: Isometric drawing of the combined journal and thrust bearing, showing the thrust pads on the front face and the journal pads inside
+    width: 1176
+    height: 1119
+  facts:
+    - label: Customer input
+      value: General arrangement drawings only
+    - label: Design scope
+      value: In-house detailed design of every component
+    - label: Combined journal and thrust bearing
+      value: 173 components
+  stages:
+    - id: detail-design
+      heading: From general arrangement to component design
+      copy: |
+        The general arrangement drawings established how the two bearings fitted into the turbine. Oiltech used that envelope to design the individual components and produce the detailed drawings for manufacture and assembly in-house.
+    - id: journal-bearing
+      heading: Tilting-pad journal bearing
+      copy: |
+        The first assembly was a tilting-pad journal bearing with oil feed bars to supply lubricant to the pads. The combined unit used the same type of journal bearing. Its detailed design included hardened spherical pivots for the journal pads.
+    - id: combined-bearing
+      heading: Leading-edge groove thrust assemblies at both ends
+      copy: |
+        The combined bearing incorporated separate clockwise (CW) and counterclockwise (CCW) leading-edge groove (LEG) thrust assemblies, one at each end of the journal bearing.
+
+        The oil supply design included galleries, transfer tubes, nozzles and orifice plugs. Oiltech also detailed the thrust pads, retaining pins and rings, and the shimming for the bearing’s axial position and rotor end play.
+      photos:
+        - image: /assets/img/case-studies/complex-bearing-manufacture/ccw-thrust-assembly.webp
+          alt: End view of thrust pads arranged around the bearing bore, with an arrow indicating counterclockwise rotation
+          width: 800
+          height: 824
+          caption: Counterclockwise thrust assembly, viewed from the end of the combined bearing.
+          drawing: true
+  outcomes:
+    - A tilting-pad journal bearing with oil feed bars.
+    - A combined journal and thrust bearing with direction-specific thrust assemblies at both ends.
+  enquiry: Share your general arrangement drawings and application requirements to discuss bearing design and manufacture.
+  service:
+    label: OEM bearing supply
+    url: /oem-bearing-supply/
+
 turbine-wreckage-to-certified-rebuild:
   heading: Steam turbine bearing rebuild
   intro: Oiltech recovered the geometry from damaged components and partial drawings, then rebuilt the bearings with the service company responsible for restoring the turbine.

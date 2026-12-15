@@ -253,6 +253,12 @@
   max-width: none;
   height: auto;
 }
+#turbine-bearing-drawing-hero .brand-photo-hero-media { background: #fff; }
+#turbine-bearing-drawing-hero .brand-photo-hero-media img {
+  object-fit: contain;
+  object-position: 90% center;
+  padding: clamp(.85rem, 3vw, 2.5rem) 0;
+}
 .brand-actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.75rem; }
 .brand .brand-button {
   display: inline-flex;
@@ -373,6 +379,7 @@
   transform: translate(-50%, -50%) rotate(-90deg);
 }
 .brand-case-photo-crop { aspect-ratio: var(--photo-crop-ratio); object-fit: cover; }
+.brand-case-drawing { max-width: 24rem; }
 .brand-case-figures figcaption { margin-top: .55rem; font-size: .9375rem; }
 .brand-case-outcome .brand-result-list { margin-top: 0; }
 .brand-case-index {
@@ -889,6 +896,7 @@
   }
   #design-hero { --drawing-frame-height: var(--photo-hero-image-height-mobile); }
   #design-hero .brand-photo-hero-media { justify-items: center; }
+  #turbine-bearing-drawing-hero .brand-photo-hero-media img { object-position: center; }
   .brand-library { display: block; }
   .brand-library-sidebar {
     position: static;

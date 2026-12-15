@@ -2,6 +2,7 @@
 {% assign enquiry_url = '/contact/#enquiry-form' | relative_url %}
 <div class="brand-service">
   {% include redesign/photo-hero.html
+    hero_id=study.hero.id
     label="Case study"
     heading=study.heading
     intro=study.intro
@@ -26,23 +27,30 @@
   <div id="project" class="brand-shell">
     {% for stage in study.stages %}
     <section class="brand-case-stage brand-split brand-split-narrow" aria-labelledby="{{ stage.id }}">
-      <div>
-        <h2 id="{{ stage.id }}">{{ stage.heading | escape }}</h2>
+      {% capture stage_content %}
         {{ stage.copy | markdownify }}
         {% if stage.link %}
         <a class="brand-text-link" href="{{ stage.link.url | relative_url }}">{{ stage.link.label | escape }}</a>
         {% endif %}
+      {% endcapture %}
+      <div>
+        <h2 id="{{ stage.id }}">{{ stage.heading | escape }}</h2>
+        {% if stage.photos %}{{ stage_content }}{% endif %}
       </div>
+      {% if stage.photos %}
       <div class="brand-case-figures">
         {% for photo in stage.photos %}
         <figure>
           {% if photo.rotate_left %}<div class="brand-case-photo-rotate-left" style="--photo-width: {{ photo.width }}; --photo-height: {{ photo.height }}">{% endif %}
-          <img class="brand-photo brand-case-photo{% if photo.crop_ratio %} brand-case-photo-crop{% endif %}" src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async"{% if photo.crop_ratio %} style="--photo-crop-ratio: {{ photo.crop_ratio }}"{% endif %}{% include redesign/image-sources.html image=photo.image width=photo.width sizes="(max-width: 43em) 90vw, (max-width: 52em) 45vw, 30vw" %}>
+          <img class="brand-photo brand-case-photo{% if photo.crop_ratio %} brand-case-photo-crop{% endif %}{% if photo.drawing %} brand-case-drawing{% endif %}" src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async"{% if photo.crop_ratio %} style="--photo-crop-ratio: {{ photo.crop_ratio }}"{% endif %}{% include redesign/image-sources.html image=photo.image width=photo.width sizes="(max-width: 43em) 90vw, (max-width: 52em) 45vw, 30vw" %}>
           {% if photo.rotate_left %}</div>{% endif %}
           <figcaption>{{ photo.caption | escape }}</figcaption>
         </figure>
         {% endfor %}
       </div>
+      {% else %}
+      <div>{{ stage_content }}</div>
+      {% endif %}
     </section>
     {% endfor %}
   </div>

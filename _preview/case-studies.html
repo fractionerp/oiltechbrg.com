@@ -15,7 +15,7 @@ brand_preview: true
 
   <section class="brand-section" aria-label="Published projects">
     <div class="brand-shell">
-      {% assign project_order = 'turbine-wreckage-to-certified-rebuild|leg-journal-bearing|high-speed-fan-thrust-bearing-upgrade|howden-fan-bearing-upgrade' | split: '|' %}
+      {% assign project_order = 'complex-bearing-manufacture|turbine-wreckage-to-certified-rebuild|leg-journal-bearing|high-speed-fan-thrust-bearing-upgrade|howden-fan-bearing-upgrade' | split: '|' %}
       <ul class="brand-case-index" role="list">
         {% for slug in project_order %}
           {% assign study = site.data.case_studies[slug] %}
