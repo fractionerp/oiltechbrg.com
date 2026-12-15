@@ -306,7 +306,6 @@
 .brand .brand-text-link { display: inline-block; margin-top: 1.4rem; color: var(--ink); font-weight: 500; text-underline-offset: .25em; }
 .brand .brand-text-link:hover { text-decoration-thickness: 2px; }
 .brand-photo { width: 100%; height: auto; }
-.brand-photo-portrait { width: min(100%, 26rem); justify-self: center; }
 .brand-case-photo { border-radius: clamp(.65rem, 1.3vw, 1.125rem); }
 .brand-bearing-examples {
   display: grid;
