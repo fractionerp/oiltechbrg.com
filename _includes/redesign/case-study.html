@@ -36,7 +36,9 @@
       <div class="brand-case-figures">
         {% for photo in stage.photos %}
         <figure>
+          {% if photo.rotate_left %}<div class="brand-case-photo-rotate-left" style="--photo-width: {{ photo.width }}; --photo-height: {{ photo.height }}">{% endif %}
           <img class="brand-photo brand-case-photo" src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async">
+          {% if photo.rotate_left %}</div>{% endif %}
           <figcaption>{{ photo.caption | escape }}</figcaption>
         </figure>
         {% endfor %}

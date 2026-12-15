@@ -296,6 +296,17 @@
   gap: 1rem;
 }
 .brand-case-figures figure { margin: 0; }
+.brand-case-photo-rotate-left {
+  position: relative;
+  aspect-ratio: var(--photo-height) / var(--photo-width);
+}
+.brand-case-photo-rotate-left img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: calc(100% * var(--photo-width) / var(--photo-height));
+  transform: translate(-50%, -50%) rotate(-90deg);
+}
 .brand-case-figures figcaption { margin-top: .55rem; font-size: .9375rem; }
 .brand-case-outcome .brand-result-list { margin-top: 0; }
 .brand-result-list { margin-top: 1.25rem; }

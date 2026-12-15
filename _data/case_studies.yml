@@ -94,6 +94,7 @@ high-speed-fan-thrust-bearing-upgrade:
           alt: Failed thrust bearing assembly as received
           width: 1000
           height: 1334
+          rotate_left: true
           caption: The original non-equalising thrust bearing.
         - image: /assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/failed-bearing-close-up.webp
           alt: Close-up of scored and damaged thrust pad surfaces
