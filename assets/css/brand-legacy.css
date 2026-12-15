@@ -402,6 +402,12 @@
 
 .brand-legacy #library-page-content .table-responsive:focus-visible { outline-offset: 2px; }
 
+@media (width > 52em) {
+  .brand-legacy .brand-library #hero.page-hero :is(h1, p) {
+    max-width: min(38rem, 57%);
+  }
+}
+
 @media (max-width: 767px) {
   .brand-legacy #library-page-content :is(
     .rules-table, .hydrodynamic-table, .thickness-table, .coeff-table,
@@ -422,7 +428,7 @@
 @media (max-width: 52em) {
   .brand-legacy #hero.page-hero .hero-content {
     min-height: auto;
-    padding-block: 2.75rem 1.5rem;
+    padding-block: calc(2.75rem * var(--hero-scale)) calc(1.5rem * var(--hero-scale));
   }
 
   .brand-legacy #hero.page-hero :is(h1, p, .hero-ctas) {

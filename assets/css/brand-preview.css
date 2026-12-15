@@ -10,9 +10,10 @@
   --mono: "IBM Plex Mono", monospace;
   --nav-font-size: .875rem;
   --section-space: clamp(3.75rem, 8.35vw, 7.5rem);
-  --photo-hero-height: clamp(34rem, 42vw, 40rem);
-  --photo-hero-image-height-mobile: clamp(14rem, 61vw, 25rem);
-  --photo-hero-padding: clamp(2.5rem, 4.5vw, 4rem);
+  --hero-scale: .9;
+  --photo-hero-height: calc(clamp(34rem, 42vw, 40rem) * var(--hero-scale));
+  --photo-hero-image-height-mobile: calc(clamp(14rem, 61vw, 25rem) * var(--hero-scale));
+  --photo-hero-padding: calc(clamp(2.5rem, 4.5vw, 4rem) * var(--hero-scale));
   --photo-hero-image-start: 37%;
   --photo-hero-fade: linear-gradient(90deg, var(--ink), rgb(14 26 43 / 92%) 28%, transparent 70%);
   margin: 0;
@@ -43,6 +44,7 @@
 
 .brand-shell { width: min(100% - 3rem, 82rem); margin-inline: auto; }
 .brand-section { padding-block: var(--section-space); }
+.brand-section.brand-hero { padding-block: calc(var(--section-space) * var(--hero-scale)); }
 .brand-section-adjacent { padding-top: 0; }
 .brand-dark { background: var(--ink); color: var(--whitemetal); }
 .brand-dark h1, .brand-dark h2 { color: inherit; }
@@ -858,7 +860,7 @@
   .brand-case-stage, .brand-case-outcome .brand-split { grid-template-columns: 1fr; gap: 1.75rem; }
   .brand-photo-hero-content {
     min-height: auto;
-    padding-block: clamp(2.5rem, 7vw, 4.5rem) 1.25rem;
+    padding-block: calc(clamp(2.5rem, 7vw, 4.5rem) * var(--hero-scale)) calc(1.25rem * var(--hero-scale));
   }
   .brand-photo-hero-copy { max-width: 36rem; }
   .brand-photo-hero-media {
