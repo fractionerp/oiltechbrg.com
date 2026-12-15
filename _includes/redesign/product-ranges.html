@@ -7,13 +7,40 @@
     image_alt="Finished journal bearing assemblies arranged on a workshop bench"
     image_width=1200
     image_height=800
-    primary="Compare bearing ranges"
-    primary_url="#products-grid"
+    primary="Explore bearing types and profiles"
+    primary_url="#bearing-types"
     secondary="OEM bearing supply"
     secondary_url=oem_url
   %}
 
-  <section id="products-grid" class="brand-section">
+  <section id="bearing-types" class="brand-section" aria-labelledby="bearing-types-heading">
+    <div class="brand-shell">
+      <h2 id="bearing-types-heading">Bearing types and profiles</h2>
+      <p>Oiltech supplies individual pads and complete bearing assemblies, including fixed profiles and shell geometries made to drawing.</p>
+      {% assign bearing_groups = 'components|profiles' | split: '|' %}
+      {% for group in bearing_groups %}
+        {% if group == 'profiles' %}<h3 class="brand-bearing-profile-heading">Profile and shell illustrations</h3>{% endif %}
+        <ul class="brand-bearing-examples brand-bearing-examples-{{ group }}" role="list">
+          {% for bearing in site.data.bearing_types[group] %}
+            <li>
+              <img class="brand-photo brand-case-photo" src="{{ bearing.image | relative_url }}" alt="{{ bearing.alt | escape }}" width="{{ bearing.width | default: 720 }}" height="{{ bearing.height | default: 480 }}" loading="lazy" decoding="async">
+              {% if group == 'profiles' %}
+                <h4>{{ bearing.title | escape }}</h4>
+              {% else %}
+                <h3>{{ bearing.title | escape }}</h3>
+              {% endif %}
+              <p>{{ bearing.description | escape }}</p>
+              {% if bearing.url %}
+                <a class="brand-text-link" href="{{ bearing.url | relative_url }}">{{ bearing.link | escape }}</a>
+              {% endif %}
+            </li>
+          {% endfor %}
+        </ul>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section id="products-grid" class="brand-section brand-section-adjacent">
     <div class="brand-shell brand-split">
       <div>
         <h2>Journal bearings</h2>

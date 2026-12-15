@@ -1,0 +1,44 @@
+components:
+  - title: Thrust pads
+    image: /assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/new-thrust-pad-set.webp
+    width: 900
+    height: 600
+    alt: Finished thrust pads with copper alloy backing arranged on a bench
+    description: Whitemetal-lined pads for equalising and modular thrust bearings.
+    link: See the thrust pad upgrade
+    url: /case-studies/high-speed-fan-thrust-bearing-upgrade/#thrust-bearing-redesign
+  - title: Journal pads
+    image: /assets/img/slide/re-engineering-comparison.webp
+    width: 1600
+    height: 1200
+    alt: Replacement journal pads and shells laid out next to the worn originals
+    description: Centre- and offset-pivot pads, including leading-edge groove designs.
+    link: See the leading-edge groove project
+    url: /case-studies/leg-journal-bearing/#design-the-pads
+  - title: Journal bearings
+    image: /assets/img/fixedprofile.webp
+    width: 640
+    height: 480
+    alt: Two whitemetal-lined fixed-profile journal bearings on a workshop bench
+    description: Fixed-profile and tilting-pad journal bearings for rotating equipment.
+    link: View journal bearing ranges
+    url: /journal-bearings/
+profiles:
+  - title: Taper lands
+    image: /assets/img/taper-land-bearing-schematic.webp
+    alt: Section showing a sloped taper followed by a flat land below a moving collar
+    description: Machined tapers on axial faces create an oil wedge to carry thrust.
+    link: See the Howden fan test
+    url: /case-studies/howden-fan-bearing-upgrade/#test-and-refine
+  - title: Three-lobe journal bearings
+    image: /assets/img/three-lobe-bearing-schematic.webp
+    alt: End view showing three curved bearing lands around the shaft
+    description: Fixed-profile journal bearings with a tri-lobe bore.
+  - title: Four-lobe journal bearings
+    image: /assets/img/four-lobe-bearing-schematic.webp
+    alt: End view showing four curved bearing lands around the shaft
+    description: Fixed-profile journal bearings with four machined lobes in the bore.
+  - title: Thin-shell bearings
+    image: /assets/img/thin-shell-bearing-schematic.webp
+    alt: End view showing two thin lined half-shells around the shaft
+    description: Thin-walled, whitemetal-lined shells made to fit the specified housing and shaft.

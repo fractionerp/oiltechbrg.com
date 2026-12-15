@@ -277,7 +277,37 @@
 .brand .brand-text-link { display: inline-block; margin-top: 1.4rem; color: var(--ink); font-weight: 500; text-underline-offset: .25em; }
 .brand .brand-text-link:hover { text-decoration-thickness: 2px; }
 .brand-photo { width: 100%; height: auto; }
+.brand-photo-portrait { width: min(100%, 26rem); justify-self: center; }
 .brand-case-photo { border-radius: clamp(.65rem, 1.3vw, 1.125rem); }
+.brand-bearing-examples {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.25rem, 3vw, 2rem);
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.brand-bearing-examples-components { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.brand-bearing-examples img {
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  margin-bottom: .85rem;
+}
+.brand-bearing-examples-profiles img { border: 1px solid var(--mist); }
+.brand h3.brand-bearing-profile-heading {
+  margin-top: 2.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--mist);
+}
+.brand-bearing-examples h4 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+.brand .brand-bearing-examples p { margin-top: .5rem; }
+.brand .brand-bearing-examples .brand-text-link { margin-top: .75rem; }
 .brand-home-case-photo { aspect-ratio: 4 / 3; overflow: hidden; }
 .brand-home-case-photo img {
   height: 100%;
@@ -819,6 +849,10 @@
   }
 }
 
+@media (width > 62em) {
+  .brand-bearing-examples-profiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
 @media (max-width: 52em) {
   .brand-footer-inner { grid-template-columns: 1fr; }
   .brand-case-index { grid-template-columns: 1fr; }
@@ -854,6 +888,7 @@
   .brand-split, .brand-hero-inner { grid-template-columns: 1fr; }
   .brand-hero-inner { gap: 2.25rem; }
   .brand-columns { grid-template-columns: 1fr; }
+  .brand-bearing-examples { grid-template-columns: 1fr; }
   .brand-product-list a { grid-template-columns: minmax(0, 1fr) auto; gap: .15rem .75rem; }
   .brand-product-list a::after { grid-column: 2; grid-row: 1; }
   .brand-product-list span { grid-column: 1 / -1; }
