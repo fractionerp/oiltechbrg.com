@@ -829,7 +829,7 @@ section {
     text-align: center;
     max-width: 800px;
     margin: 0 auto 40px auto; }
-    .info-rows .intro-text h2 {
+    .info-rows .intro-text :is(h1, h2) {
       font-size: 28px;
       font-weight: 700;
       color: #394047;

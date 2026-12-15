@@ -73,9 +73,16 @@
 <link rel="preload" href="{{ page.preload_image | relative_url }}" as="image" fetchpriority="high">
 {% endif %}
 <link href="{{ '/assets/vendor/bootstrap/css/bootstrap.min.css' | relative_url }}" rel="stylesheet">
+{% if content contains 'bi-' %}
 <link href="{{ '/assets/vendor/bootstrap-icons/bootstrap-icons.css' | relative_url }}" rel="stylesheet">
+{% endif %}
+{% if content contains 'bx-' %}
 <link href="{{ '/assets/vendor/boxicons/css/boxicons.min.css' | relative_url }}" rel="stylesheet">
-<link href="{{ '/assets/vendor/remixicon/remixicon.css' | relative_url }}" rel="stylesheet">
+{% endif %}
+{% if content contains 'ri-' %}
+<link href="{{ '/assets/vendor/remixicon/remixicon.css' | relative_url }}" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="{{ '/assets/vendor/remixicon/remixicon.css' | relative_url }}" rel="stylesheet"></noscript>
+{% endif %}
 <link href="{{ '/assets/css/style.css' | relative_url }}" rel="stylesheet">
 {% endif %}
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
@@ -236,7 +243,28 @@
 }
 </script>
 
-<!-- BreadcrumbList Schema -->
+{% assign homepage_url = '/' | absolute_url %}
+{% if canonical_url == homepage_url %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": {{ site.title | jsonify }},
+  "url": {{ canonical_url | jsonify }}
+}
+</script>
+{% else %}
+{% assign breadcrumb_position = 2 %}
+{% assign breadcrumb_parent_url = '' %}
+{% if page.url contains '/technical-library/' or page.url == '/bearing-failure-modes/' %}
+  {% unless page.url == '/technical-library/' %}
+    {% assign breadcrumb_parent_url = '/technical-library/' %}
+    {% assign breadcrumb_parent_name = 'Technical Library' %}
+  {% endunless %}
+{% elsif site.brand_preview and page.url contains '/case-studies/' and page.url != '/case-studies/' %}
+  {% assign breadcrumb_parent_url = '/case-studies/' %}
+  {% assign breadcrumb_parent_name = 'Case studies' %}
+{% endif %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -247,16 +275,26 @@
       "position": 1,
       "name": "Home",
       "item": "{{ '/' | absolute_url }}"
-    }{% if page.url != "/" and page.url != "/index.html" %},
+    },
+    {% if breadcrumb_parent_url != '' %}
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "{{ page.title }}",
+      "name": {{ breadcrumb_parent_name | jsonify }},
+      "item": {{ breadcrumb_parent_url | absolute_url | jsonify }}
+    },
+    {% assign breadcrumb_position = 3 %}
+    {% endif %}
+    {
+      "@type": "ListItem",
+      "position": {{ breadcrumb_position }},
+      "name": {{ page.title | default: site.title | jsonify }},
       "item": "{{ canonical_url }}"
-    }{% endif %}
+    }
   ]
 }
 </script>
+{% endif %}
 
 {% unless site.brand_preview %}
 <!-- Google Tag Manager - moved after critical content -->
@@ -268,12 +306,4 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','{{ site.google_tag_manager }}');
 </script>
 
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', '{{ site.google_analytics }}');
-</script>
 {% endunless %}

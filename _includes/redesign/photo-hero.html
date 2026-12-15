@@ -14,7 +14,7 @@
   </div>
   <div class="brand-photo-hero-media">
     {% if include.crop_image %}<div class="brand-photo-hero-crop">{% endif %}
-      <img src="{{ include.image | relative_url }}" alt="{{ include.image_alt | escape }}" width="{{ include.image_width }}" height="{{ include.image_height }}" fetchpriority="high">
+      <img src="{{ include.image | relative_url }}" alt="{{ include.image_alt | escape }}" width="{{ include.image_width }}" height="{{ include.image_height }}" fetchpriority="high"{% unless include.crop_image %}{% include redesign/image-sources.html image=include.image width=include.image_width sizes="(max-width: 52em) 100vw, 63vw" %}{% endunless %}>
     {% if include.crop_image %}</div>{% endif %}
   </div>
 </section>

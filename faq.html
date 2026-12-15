@@ -6,6 +6,8 @@ keywords: "whitemetal bearing FAQ, white metal bearing questions, babbitt bearin
 last_modified_at: 2026-07-31
 ---
 
+{% assign repair_timing = "Repair time depends on the bearing, its condition and the work required. For a planned overhaul, tell us when you need the bearing back. For a breakdown, call to confirm availability and discuss dispatch." %}
+
 <!-- FAQ Schema -->
 <script type="application/ld+json">
 {
@@ -25,7 +27,7 @@ last_modified_at: 2026-07-31
       "name": "How long does a bearing repair typically take?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Standard bearing repairs typically take 5-10 working days depending on the size and complexity of the bearing. For emergency breakdowns, we offer expedited services and can often complete repairs within 24-72 hours. Contact us to discuss your specific timeline requirements."
+        "text": {{ repair_timing | jsonify }}
       }
     },
     {
@@ -84,7 +86,7 @@ last_modified_at: 2026-07-31
 <section class="info-rows">
   <div class="container">
     <div class="intro-text">
-      {% if site.brand_preview %}<h1>Frequently asked questions</h1>{% else %}<h2>Frequently Asked Questions</h2>{% endif %}
+      <h1>Frequently asked questions</h1>
       <p>Find answers to common questions about whitemetal, white metal and Babbitt bearings and our services.</p>
     </div>
 
@@ -111,7 +113,7 @@ last_modified_at: 2026-07-31
         </h2>
         <div id="answer2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
           <div class="accordion-body">
-            Standard bearing repairs typically take 5-10 working days depending on the size and complexity of the bearing. For emergency breakdowns, we offer expedited services and can often complete repairs within 24-72 hours. Contact us to discuss your specific timeline requirements.
+            {{ repair_timing | escape }} <a href="{{ '/contact/#enquiry-form' | relative_url }}">Contact us</a> to discuss your requirements.
           </div>
         </div>
       </div>

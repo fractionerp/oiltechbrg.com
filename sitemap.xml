@@ -4,6 +4,7 @@ sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- unless site.brand_preview -%}
 {%- assign pages = site.pages | where_exp: "p", "p.sitemap != false" | where_exp: "p", "p.url" -%}
 {%- for page in pages -%}
 {%- if page.redirect or page.redirect_to -%}{%- continue -%}{%- endif -%}
@@ -61,4 +62,5 @@ sitemap: false
     <priority>{{ priority }}</priority>
   </url>
 {%- endfor -%}
+{%- endunless -%}
 </urlset>

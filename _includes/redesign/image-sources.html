@@ -1,0 +1,14 @@
+{%- assign variant_widths = '512,800,1200' | split: ',' -%}
+{%- capture resized_sources -%}
+  {%- if include.image contains '.webp' -%}
+    {%- for variant_width in variant_widths -%}
+      {%- assign suffix = variant_width | prepend: '-' | append: '.webp' -%}
+      {%- assign variant_path = include.image | replace: '.webp', suffix -%}
+      {%- assign file = site.static_files | where: 'path', variant_path | first -%}
+      {%- if file -%}{{ variant_path | relative_url }} {{ variant_width }}w, {%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
+{%- endcapture -%}
+{%- unless resized_sources == empty -%}
+{{ ' ' }}srcset="{{ resized_sources }} {{ include.image | relative_url }} {{ include.width }}w" sizes="{{ include.sizes }}"
+{%- endunless -%}

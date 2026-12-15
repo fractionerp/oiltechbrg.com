@@ -37,7 +37,7 @@
         {% for photo in stage.photos %}
         <figure>
           {% if photo.rotate_left %}<div class="brand-case-photo-rotate-left" style="--photo-width: {{ photo.width }}; --photo-height: {{ photo.height }}">{% endif %}
-          <img class="brand-photo brand-case-photo{% if photo.crop_ratio %} brand-case-photo-crop{% endif %}" src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async"{% if photo.crop_ratio %} style="--photo-crop-ratio: {{ photo.crop_ratio }}"{% endif %}>
+          <img class="brand-photo brand-case-photo{% if photo.crop_ratio %} brand-case-photo-crop{% endif %}" src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async"{% if photo.crop_ratio %} style="--photo-crop-ratio: {{ photo.crop_ratio }}"{% endif %}{% include redesign/image-sources.html image=photo.image width=photo.width sizes="(max-width: 43em) 90vw, (max-width: 52em) 45vw, 30vw" %}>
           {% if photo.rotate_left %}</div>{% endif %}
           <figcaption>{{ photo.caption | escape }}</figcaption>
         </figure>

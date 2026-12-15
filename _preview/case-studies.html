@@ -20,6 +20,9 @@ brand_preview: true
         {% for slug in project_order %}
           {% assign study = site.data.case_studies[slug] %}
           {% assign thumbnail = study.thumbnail | default: study.hero.image %}
+          {% assign thumbnail_path = thumbnail | replace: '.webp', '-320.webp' %}
+          {% assign resized_thumbnail = site.static_files | where: 'path', thumbnail_path | first %}
+          {% if resized_thumbnail %}{% assign thumbnail = thumbnail_path %}{% endif %}
           {% assign project_url = slug | prepend: '/case-studies/' | append: '/' %}
           <li>
             <a href="{{ project_url | relative_url }}">
