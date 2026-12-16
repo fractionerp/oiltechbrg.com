@@ -1,5 +1,6 @@
 <div class="brand-service">
   {% include redesign/photo-hero.html
+    hero_id="oem-supply-hero"
     heading="OEM bearing supply"
     intro="Make-to-print manufacture and repeat supply of hydrodynamic journal and thrust bearings. Made in Newcastle upon Tyne and supplied worldwide."
     image="/assets/img/slide/oem-bearing-batch.webp"
@@ -11,6 +12,8 @@
     secondary="View bearing ranges"
     secondary_url="#bearing-ranges"
   %}
+
+  {% include redesign/supply-capacity.html %}
 
   <section class="brand-section">
     <div class="brand-shell brand-split">
@@ -84,7 +87,7 @@
       <h2>Start an OEM enquiry</h2>
       <p class="brand-intro">Include the part number, drawing revision, quantities, delivery schedule and destination. For a design enquiry, share the application and operating conditions.</p>
       <div class="brand-actions">
-        <a class="brand-button brand-button-primary" href="{{ '/contact/#contact' | relative_url }}">Send an enquiry</a>
+        <a class="brand-button brand-button-primary" href="{{ '/contact/?enquiry=manufacture#enquiry-form' | relative_url }}">Send an enquiry</a>
         <a class="brand-button" href="mailto:{{ site.company.email }}">Email drawings</a>
       </div>
     </div>

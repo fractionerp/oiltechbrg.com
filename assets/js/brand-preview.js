@@ -27,3 +27,27 @@ header.addEventListener("keydown", (event) => {
     menu.focus();
   }
 });
+
+const enquiryType = document.getElementById("enquiry-type");
+if (enquiryType) {
+  const fieldsets = enquiryType.form.querySelectorAll("[data-enquiry-details]");
+  const requestedType = new URLSearchParams(location.search).get("enquiry");
+  if (requestedType && !enquiryType.value) {
+    const option = Array.from(enquiryType.options).find(
+      (item) => item.dataset.enquiryKey === requestedType,
+    );
+    if (option) option.selected = true;
+  }
+
+  function showEnquiryDetails() {
+    const type = enquiryType.selectedOptions[0]?.dataset.enquiryKey;
+    fieldsets.forEach((fieldset) => {
+      const active = fieldset.dataset.enquiryDetails === type;
+      fieldset.hidden = !active;
+      fieldset.disabled = !active;
+    });
+  }
+
+  enquiryType.addEventListener("change", showEnquiryDetails);
+  showEnquiryDetails();
+}

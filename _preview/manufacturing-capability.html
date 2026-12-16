@@ -6,7 +6,7 @@ description: See how Oiltech controls drawing revisions and materials, records s
 permalink: /manufacturing-capability/
 ---
 
-{% assign manufacturing_enquiry_url = '/contact/#enquiry-form' | relative_url %}
+{% assign manufacturing_enquiry_url = '/contact/?enquiry=manufacture#enquiry-form' | relative_url %}
 {% assign sop_image_url = '/assets/img/erp-sop-register.webp' | relative_url %}
 <div class="brand-service">
   {% include redesign/photo-hero.html
@@ -22,6 +22,8 @@ permalink: /manufacturing-capability/
     secondary_url=manufacturing_enquiry_url
   %}
 
+  {% include redesign/supply-capacity.html %}
+
   <section id="production-record" class="brand-section" aria-labelledby="production-record-heading">
     <div class="brand-shell">
       <h2 id="production-record-heading">One production record</h2>
@@ -33,7 +35,7 @@ permalink: /manufacturing-capability/
           <span class="brand-workflow-step" aria-hidden="true">01</span>
           <div>
             <h3>Control the drawing and materials</h3>
-            <p>We record the bill of materials, drawing revision and changes that affect the job in the ERP. Material requirements planning (MRP) drives purchasing, and AI collects supplier material certificates and files them against the purchase orders.</p>
+            <p>We record the bill of materials, approved drawing revision and changes that affect the job in the ERP. Material requirements planning (MRP) drives purchasing. Supplier material certificates are filed against the relevant purchase orders so the material records can be traced back to the job.</p>
           </div>
           <div class="brand-case-figures">
             <figure>
@@ -72,7 +74,7 @@ permalink: /manufacturing-capability/
           <span class="brand-workflow-step" aria-hidden="true">04</span>
           <div>
             <h3>Machine to the drawing</h3>
-            <p>We machine the bearing to the approved drawing and record actual process times on the shop floor. AI uses those times to monitor the process and keep planning and part costing up to date.</p>
+            <p>We machine the bearing to the approved drawing and record actual process times against the job. The shop-floor records help us compare the work with the plan and update estimates and costs for repeat orders.</p>
           </div>
           <div class="brand-case-figures">
             <figure>

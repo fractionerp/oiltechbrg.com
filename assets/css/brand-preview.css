@@ -235,6 +235,12 @@
   object-fit: contain;
   mask-image: linear-gradient(90deg, transparent, #000 32%);
 }
+#oem-supply-hero .brand-photo-hero-media img {
+  width: min(100%, calc(var(--photo-hero-height) * 1.1));
+  margin-inline-start: auto;
+  object-position: center 54%;
+  mask-image: linear-gradient(90deg, transparent, #000 28%);
+}
 #design-hero {
   /* Drawing excerpt in source pixels: 650, 36 to 1575, 714. */
   --drawing-crop-width: 925;
@@ -606,9 +612,10 @@
   color: var(--ink);
   font-weight: 500;
 }
-.brand-contact-form :is(input, textarea) {
+.brand-contact-form :is(input, select, textarea) {
   display: block;
   width: 100%;
+  min-width: 0;
   min-height: 44px;
   padding: .55rem .65rem;
   border: 1px solid var(--steel);
@@ -618,6 +625,18 @@
   font: inherit;
 }
 .brand-contact-form textarea { resize: vertical; }
+.brand-enquiry-details {
+  min-width: 0;
+  margin: 0 0 1.25rem;
+  padding: .85rem 1rem 0;
+  border: 1px solid var(--steel);
+}
+.brand-enquiry-details legend { padding-inline: .35rem; color: var(--ink); font-weight: 500; }
+.brand-enquiry-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  column-gap: .85rem;
+}
 .brand-contact-form .small { margin: 0 0 1rem; font-size: .9rem; }
 .brand-contact-form a { text-underline-offset: .2em; }
 .brand-contact-form button { cursor: pointer; }
@@ -942,6 +961,11 @@
     height: var(--photo-hero-image-height-mobile);
   }
   #fan-thrust-bearing-hero .brand-photo-hero-media img {
+    margin-inline: auto;
+    mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  }
+  #oem-supply-hero .brand-photo-hero-media img {
+    width: min(100%, calc(var(--photo-hero-image-height-mobile) * 1.1));
     margin-inline: auto;
     mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
   }

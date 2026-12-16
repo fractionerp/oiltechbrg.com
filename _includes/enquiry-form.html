@@ -20,10 +20,14 @@
     <input type="tel" name="Telephone" class="form-control" id="telephone" autocomplete="tel">
   </div>
 
+  {% if site.brand_preview %}
+  {% include redesign/enquiry-details.html %}
+  {% else %}
   <div class="form-group mb-4">
     <label for="message">Message *</label>
     <textarea class="form-control" id="message" name="Message" rows="5" required></textarea>
   </div>
+  {% endif %}
 
   <div class="mb-4">
     <p class="small">{% if site.brand_preview %}Read our <a href="{{ '/privacy/' | relative_url }}">privacy policy</a> for information about how we handle your enquiry.{% else %}By submitting this form you are accepting the terms of our <a href="{{ '/privacy/' | relative_url }}">privacy policy</a>.{% endif %}</p>
