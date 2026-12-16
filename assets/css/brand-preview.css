@@ -557,6 +557,8 @@
 .brand-spec-value { font-family: var(--mono); font-size: .9em; }
 .brand-drawing { display: grid; place-items: center; min-width: 0; padding: 1.75rem; background: var(--whitemetal); }
 .brand-drawing img { width: auto; height: clamp(12rem, 30vw, 23rem); object-fit: contain; }
+.brand-bearing-example { margin: 1.5rem 0 0; }
+.brand-bearing-example figcaption { margin-top: .55rem; font-size: .9375rem; }
 .brand .brand-note { font-size: .9375rem; }
 
 .brand-contact-form { margin-top: 1.25rem; }
@@ -873,6 +875,11 @@
 }
 
 @media (width > 52em) {
+  #fan-thrust-bearing-hero .brand-photo-hero-media img {
+    object-position: 40% 56%;
+    transform: scale(1.14);
+    transform-origin: left 56%;
+  }
   .brand-case-stage:has(.brand-case-drawing) { grid-template-columns: minmax(0, 1fr) 30%; }
   .brand-production-workflow li {
     grid-template-columns: var(--step-size) minmax(0, 1fr) minmax(0, 1fr);
@@ -882,6 +889,10 @@
 
 @media (width > 62em) {
   .brand-bearing-examples-profiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (min-width: 100em) {
+  #fan-thrust-bearing-hero .brand-photo-hero-media img { transform: scale(1.06); }
 }
 
 @media (max-width: 52em) {

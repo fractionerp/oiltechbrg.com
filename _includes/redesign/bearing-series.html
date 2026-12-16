@@ -20,6 +20,13 @@
         <h2>{{ series.detail_heading }}</h2>
         <p>{{ series.detail }}</p>
         <a class="brand-text-link" href="{{ series.guide_url | relative_url }}">{{ series.guide_label }}</a>
+        {% if series.example %}
+        {% assign example = series.example %}
+        <figure class="brand-bearing-example">
+          <img class="brand-photo brand-case-photo" src="{{ example.image | relative_url }}" alt="{{ example.alt | escape }}" width="{{ example.width }}" height="{{ example.height }}" loading="lazy" decoding="async"{% include redesign/image-sources.html image=example.image width=example.width sizes="(max-width: 43em) 94vw, (max-width: 85em) 45vw, 610px" %}>
+          <figcaption>{{ example.caption | escape }}</figcaption>
+        </figure>
+        {% endif %}
       </div>
       <div>
         <h2 class="brand-spec-heading">Specifications</h2>

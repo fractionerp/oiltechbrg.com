@@ -20,6 +20,12 @@ t-series:
       value: Pads machined for your sensors or supplied with instrumentation installed.
   guide_url: /technical-library/fixed-profile-vs-tilting-pad-journal-bearings/
   guide_label: Compare fixed-profile and tilting-pad journal bearings
+  example:
+    image: /assets/img/t-series-journal-bearing-example.webp
+    alt: Close-up of three curved journal pads fitted in a split bearing housing with two pivots exposed
+    width: 1200
+    height: 900
+    caption: Tilting-pad journal bearing with three pads fitted and two pivots visible.
   drawing: /assets/img/t-series.webp
   drawing_width: 768
   drawing_height: 848

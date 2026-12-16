@@ -124,6 +124,7 @@ high-speed-fan-thrust-bearing-upgrade:
   intro: An FEA-led redesign ended repeated thrust bearing failures and fitted the existing bearing envelope.
   summary: Offset spherical pivots and improved pad heat transfer ended recurring failures.
   hero:
+    id: fan-thrust-bearing-hero
     image: /assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/new-thrust-bearing-assembly.webp
     alt: Completed high-speed fan thrust bearing with tilting pads in its carrier
     width: 1600
@@ -176,16 +177,16 @@ high-speed-fan-thrust-bearing-upgrade:
       heading: Building to the existing envelope
       copy: |
         Oiltech manufactured the upgraded assembly in house. It fitted the original envelope and combined lower oil-film temperature with a thicker film, giving the bearing more margin before failure.
-      photos:
-        - image: /assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/new-and-old-thrust-bearing-comparison.webp
-          alt: Failed and upgraded thrust bearing assemblies side by side
-          width: 900
-          height: 600
-          caption: The original and upgraded assemblies shown together.
   outcomes:
     - The recurring three-to-six-month failure pattern ended.
     - Lower oil-film temperature and greater film thickness increased the operating margin.
     - The replacement fitted the existing bearing envelope.
+  outcome_photo:
+    image: /assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/new-and-old-thrust-bearing-comparison.webp
+    alt: Scored pads on the original thrust bearing at left and new pads on Oiltech’s upgraded assembly at right
+    width: 900
+    height: 600
+    caption: The original failed bearing (left) and Oiltech’s upgraded assembly (right).
   enquiry: Share the bearing drawing, operating data and failure history for an engineering review.
   service:
     label: Bearing design and analysis
