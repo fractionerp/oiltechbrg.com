@@ -1,0 +1,64 @@
+<div class="brand-service">
+  {% include redesign/photo-hero.html
+    heading="Oiltech Bearings"
+    intro="We design, manufacture and repair hydrodynamic bearings in Newcastle upon Tyne, UK, and supply customers worldwide."
+    image="/assets/img/slide/j-series.webp"
+    image_alt="Sector-shaped thrust pads arranged in the bearing carrier"
+    image_width=640
+    image_height=407
+  %}
+
+  <section id="team" class="brand-section" aria-labelledby="team-heading">
+    <div class="brand-shell">
+      <div class="brand-split brand-split-narrow brand-about-team-intro">
+        <h2 id="team-heading">Founding team</h2>
+        <p>Three directors founded Oiltech in 2018 with more than 70 years of combined experience. Their previous work included technology transfer contracts, setting up joint ventures and developing international bearing supply.</p>
+      </div>
+      <ul class="brand-columns brand-about-team" role="list">
+        {% for member in site.data.team %}
+        <li>
+          <div class="brand-about-person">
+            <img class="brand-case-photo" src="{{ member.image | relative_url }}" alt="" width="600" height="750" loading="lazy" decoding="async">
+            <div>
+              <h3>{{ member.name | escape }}</h3>
+              <p class="brand-about-role">{{ member.title | escape }}</p>
+            </div>
+          </div>
+          <p>{{ member.bio | escape }}</p>
+          <a class="brand-text-link" href="{{ member.linkedin | escape }}" aria-label="{{ member.name | escape }} on LinkedIn">LinkedIn</a>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+
+  <section class="brand-section brand-mist" aria-labelledby="workshop-heading">
+    <div class="brand-shell brand-split brand-split-middle">
+      <img class="brand-photo brand-case-photo brand-about-workshop-photo" src="{{ '/assets/img/bearing-shell-lathe.webp' | relative_url }}" alt="Split bearing shell held in a lathe chuck, with the cutting tool in the foreground" width="1050" height="1400" loading="lazy" decoding="async"{% include redesign/image-sources.html image="/assets/img/bearing-shell-lathe.webp" width=1050 sizes="(max-width: 43em) 90vw, 45vw" %}>
+      <div>
+        <h2 id="workshop-heading">From the Newcastle workshop</h2>
+        <p>We work with OEMs, service centres and plant operators on bearings for turbines, compressors, pumps and generators. Our engineering work includes bearing design and finite element analysis for steam turbine manufacturers.</p>
+        <ul class="brand-product-list brand-range-list" role="list">
+          <li><a href="{{ '/manufacturing-capability/' | relative_url }}"><strong>Manufacturing</strong><span>From drawing control to inspection records.</span></a></li>
+          <li><a href="{{ '/whitemetal-bearing-repair/' | relative_url }}"><strong>Repair and overhaul</strong><span>Assessment, re-lining and verification.</span></a></li>
+          <li><a href="{{ '/industries/' | relative_url }}"><strong>Industries</strong><span>Equipment and applications we support.</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="brand-section brand-dark" aria-labelledby="about-contact-heading">
+    <div class="brand-shell brand-split brand-split-narrow">
+      <div>
+        <h2 id="about-contact-heading">Contact Oiltech</h2>
+        <div class="brand-actions">
+          <a class="brand-button brand-button-primary" href="{{ '/contact/#enquiry-form' | relative_url }}">Discuss a bearing project</a>
+        </div>
+      </div>
+      <div>
+        <h2>Careers</h2>
+        <p>For opportunities in bearing engineering or manufacturing, email <a href="mailto:{{ site.company.recruitment_email }}">{{ site.company.recruitment_email }}</a>.</p>
+      </div>
+    </div>
+  </section>
+</div>

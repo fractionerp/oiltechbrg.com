@@ -6,12 +6,16 @@
       {% endif %}
       <h1>{{ include.heading | escape }}</h1>
       <p class="brand-intro">{{ include.intro | escape }}</p>
+      {% if include.primary or include.secondary %}
       <div class="brand-actions">
         {% if include.primary %}
         <a class="brand-button brand-button-primary" href="{{ include.primary_url }}">{{ include.primary | escape }}</a>
         {% endif %}
+        {% if include.secondary %}
         <a class="brand-button" href="{{ include.secondary_url }}">{{ include.secondary | escape }}</a>
+        {% endif %}
       </div>
+      {% endif %}
     </div>
   </div>
   <div class="brand-photo-hero-media">

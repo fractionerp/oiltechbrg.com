@@ -1,5 +1,6 @@
 ---
 layout: page
+brand_preview: true
 title: "About Us"
 description: "Engineering, manufacturing and repair of critical bearing systems for turbines, compressors and rotating equipment."
 keywords: "about oiltech bearings, bearing manufacturer, bearing engineering, whitemetal bearings, hydrodynamic bearings"
@@ -7,18 +8,16 @@ redirect_from:
   - /about-us/
 ---
 
+{% if site.brand_preview %}
+  {% include redesign/about.html %}
+{% else %}
 <!-- ======= Page Hero ======= -->
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/slide/j-series.webp' | relative_url }}" class="hero-bg" alt="About Oiltech Bearings" width="640" height="407" fetchpriority="high">
   <div class="hero-overlay"></div>
   <div class="hero-content">
-    {% if site.brand_preview %}
-    <h1>Oiltech Bearings</h1>
-    <p>Founded in 2018. We design, manufacture and repair hydrodynamic bearings in Newcastle upon Tyne and supply customers worldwide.</p>
-    {% else %}
     <h1>A Trusted Partner for Critical Rotating Equipment — From OEM Supply to Failure Recovery</h1>
     <p>Oiltech supports OEMs, service providers and operators with precision manufacturing, rapid repair and engineering solutions for hydrodynamic bearings used in the world's most demanding industrial applications.</p>
-    {% endif %}
   </div>
 </section><!-- End Page Hero -->
 
@@ -135,7 +134,7 @@ redirect_from:
           <div class="pic"><img src="{{ '/assets/img/team/harry.webp' | relative_url }}" class="img-fluid" alt="Paul Harris" loading="lazy" width="600" height="750"></div>
           <div class="member-info">
             <h3>Paul Harris</h3>
-            <span>{% if site.brand_preview %}Former production director{% else %}Production Director{% endif %}</span>
+            <span>Production Director</span>
             <p>Sadly, Paul Harris passed away in 2023. He has been a key to the success of Oiltech Bearings and leaves a legacy for the team at Oiltech Bearings to continue.</p>
             <div class="social">
               <a href="https://www.linkedin.com/in/paul-harris-52508a7b/" target="_blank" rel="noopener" aria-label="Paul Harris on LinkedIn (opens in a new tab)"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
@@ -284,3 +283,4 @@ redirect_from:
     </div>
   </div>
 </section><!-- End Final CTA -->
+{% endif %}

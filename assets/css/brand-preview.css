@@ -322,6 +322,27 @@
 .brand-columns p { margin-top: .4rem; }
 .brand-columns h3 a { text-decoration: none; }
 .brand-columns-ruled { border-top: 1px solid var(--mist); padding-top: 1.25rem; }
+.brand-about-team-intro { row-gap: .85rem; }
+.brand-about-team-intro p { margin-top: 0; }
+.brand-about-team li {
+  border-top: 2px solid var(--amber);
+  padding-top: 1.15rem;
+}
+.brand-about-person {
+  display: grid;
+  grid-template-columns: clamp(4.5rem, 8vw, 7rem) minmax(0, 1fr);
+  align-items: center;
+  gap: .85rem;
+  margin-bottom: .85rem;
+}
+.brand-about-person img { width: 100%; height: auto; }
+.brand .brand-about-role { color: var(--steel); font-size: .9375rem; }
+.brand .brand-about-team .brand-text-link { margin-top: .75rem; }
+.brand-about-workshop-photo {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 32%;
+}
 .brand .brand-text-link { display: inline-block; margin-top: 1.4rem; color: var(--ink); font-weight: 500; text-underline-offset: .25em; }
 .brand .brand-text-link:hover { text-decoration-thickness: 2px; }
 .brand-photo { width: 100%; height: auto; }
