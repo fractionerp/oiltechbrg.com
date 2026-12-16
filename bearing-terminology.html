@@ -42,18 +42,15 @@ last_modified_at: 2026-08-29
 }
 </script>
 
-<section id="hero" class="page-hero">
-  <img src="{{ '/assets/img/completed-bearing-with-seals.webp' | relative_url }}" class="hero-bg" alt="Completed whitemetal journal bearing and seal assembly" width="800" height="600" fetchpriority="high">
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <h1>Bearing Terminology</h1>
-    <p>Clear definitions for the materials, bearing forms and lubrication principles used in hydrodynamic bearing work.</p>
-    <div class="hero-ctas">
-      <a href="#glossary" class="btn-hero-primary">Search the Glossary</a>
-      <a href="{{ '/technical-library/hydrodynamic-lubrication/' | relative_url }}" class="btn-hero-secondary">How Bearings Work</a>
-    </div>
-  </div>
-</section>
+{% assign second_link = '/technical-library/hydrodynamic-lubrication/' | relative_url %}
+{% include library-intro.html
+  heading="Bearing Terminology"
+  intro="Clear definitions for the materials, bearing forms and lubrication principles used in hydrodynamic bearing work."
+  image='/assets/img/completed-bearing-with-seals.webp' alt="Completed whitemetal journal bearing and seal assembly"
+  width="800" height="600"
+  first_url="#glossary" first="Search the Glossary"
+  second_url=second_link second="How Bearings Work"
+%}
 
 <section class="terminology-intro">
   <div class="container">

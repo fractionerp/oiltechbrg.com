@@ -28,6 +28,9 @@ layout: page
   }
   </script>
 
+{% if site.brand_preview %}
+  {% include redesign/failure-guide.html %}
+{% else %}
   <section id="hero" class="page-hero">
     <img src="{{ page.image | relative_url }}" class="hero-bg" alt="{{ page.image_alt | escape }}" width="{{ page.image_width }}" height="{{ page.image_height }}" fetchpriority="high">
     <div class="hero-overlay"></div>
@@ -175,3 +178,4 @@ layout: page
         </div>
       </div>
     </section>
+{% endif %}

@@ -220,8 +220,8 @@
 }
 
 .brand-legacy #main :is(.support-box, .why-box, .icon-box, .industry-card) .icon {
-  background: var(--mist);
-  color: var(--steel);
+  background: var(--card-tint, var(--mist));
+  color: var(--card-accent, var(--steel));
 }
 
 .brand-legacy #main :is(.support-box, .why-box, .icon-box, .industry-card) .icon i {
@@ -235,13 +235,13 @@
   margin-inline: auto;
 }
 
-.brand-legacy #main:has(#design-hero) :is(.support-box, .why-box, .icon-box) .icon {
+.brand-legacy #main:has(#design-hero) :is(.support-box, .why-box) .icon {
   background: color-mix(in srgb, var(--amber) 16%, white);
   color: var(--amber-deep);
 }
 
 .brand-legacy #main:has(#design-hero) :is(.support-box, .icon-box) li::before {
-  color: var(--amber-deep);
+  color: var(--card-accent, var(--amber-deep));
 }
 
 .brand-legacy #main .section-title {
@@ -415,10 +415,40 @@
 
 .brand-legacy #library-page-content .table-responsive:focus-visible { outline-offset: 2px; }
 
-@media (width > 52em) {
-  .brand-legacy .brand-library #hero.page-hero :is(h1, p) {
-    max-width: min(38rem, 57%);
-  }
+/* Keep the reference material in the library reading column. */
+.brand-legacy #library-page-content:has(> .brand-library-intro) {
+  max-width: 56rem;
+  margin-inline: auto;
+}
+.brand-legacy #library-page-content > .brand-library-intro ~ section {
+  padding-block: 1.75rem;
+  scroll-margin-top: 1rem;
+  border-top: 1px solid var(--mist);
+}
+.brand-legacy #main #library-page-content > .brand-library-intro ~ .final-cta {
+  background: transparent;
+  color: var(--ink);
+}
+.brand-legacy #library-page-content > .brand-library-intro ~ .final-cta .text-center {
+  text-align: start !important;
+}
+.brand-legacy #library-page-content > .brand-library-intro ~ .final-cta p { margin-inline: 0; }
+.brand-legacy #library-page-content > .brand-library-intro ~ .final-cta .cta-buttons { justify-content: flex-start; }
+.brand-legacy #main #library-page-content > .brand-library-intro ~ .final-cta a.cta-btn-outline {
+  color: var(--ink) !important;
+  border-color: var(--amber-deep);
+}
+.brand-legacy #library-page-content > .brand-library-intro ~ section:is(.section-bg, .rules-section, .sensor-answer, .sensor-types) {
+  background: transparent;
+}
+.brand-legacy #library-page-content > .brand-library-intro ~ section > .container {
+  padding-inline: 0;
+}
+.brand-legacy #library-page-content > .brand-library-intro ~ section .section-title {
+  text-align: start;
+}
+.brand-legacy #library-page-content > .brand-library-intro ~ section .section-title p {
+  margin-inline: 0;
 }
 
 @media (max-width: 767px) {

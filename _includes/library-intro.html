@@ -1,0 +1,34 @@
+{% if site.brand_preview %}
+<header class="brand-library-intro">
+  {% assign parent_url = '/technical-library/' %}
+  {% assign parent_title = 'Technical library' %}
+  {% for topic in site.data.library_topics %}
+    {% if topic.guides contains page.url %}
+      {% assign parent = site.pages | where: 'topic', topic.id | first %}
+      {% assign parent_url = parent.url %}
+      {% assign parent_title = topic.title %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+  <a class="brand-library-back" href="{{ parent_url | relative_url }}">← {{ parent_title | escape }}</a>
+  <h1>{{ include.heading | escape }}</h1>
+  <p class="brand-intro">{{ include.intro | escape }}</p>
+  <div class="brand-actions">
+    <a class="brand-button brand-button-outline" href="{{ include.first_url }}">{{ include.first }}</a>
+    <a class="brand-button brand-button-outline" href="{{ include.second_url }}">{{ include.second }}</a>
+  </div>
+</header>
+{% else %}
+<section id="hero" class="page-hero">
+  <img src="{{ include.image | relative_url }}" class="hero-bg" alt="{{ include.alt | escape }}" width="{{ include.width }}" height="{{ include.height }}" fetchpriority="high">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>{{ include.heading | escape }}</h1>
+    <p>{{ include.intro | escape }}</p>
+    <div class="hero-ctas">
+      <a href="{{ include.first_url }}" class="btn-hero-primary">{{ include.first }}</a>
+      <a href="{{ include.second_url }}" class="btn-hero-secondary">{{ include.second }}</a>
+    </div>
+  </div>
+</section>
+{% endif %}

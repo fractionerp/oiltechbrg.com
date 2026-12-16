@@ -4,7 +4,7 @@
 {% assign legacy_content = false %}
 {% if site.brand_preview %}
   {% assign brand_asset_version = site.time | date: '%s' %}
-  {% unless page.brand_preview %}{% assign legacy_content = true %}{% endunless %}
+  {% unless page.brand_preview or page.layout == 'failure-guide' %}{% assign legacy_content = true %}{% endunless %}
 {% endif %}
 
 <head>

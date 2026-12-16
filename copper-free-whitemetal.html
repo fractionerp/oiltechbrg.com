@@ -43,18 +43,14 @@ last_modified_at: 2026-08-29
 }
 </script>
 
-<section id="hero" class="page-hero">
-  <img src="{{ '/assets/img/slide/j-series.webp' | relative_url }}" class="hero-bg" alt="Finished whitemetal journal bearing requiring controlled alloy composition and material traceability" width="640" height="407" fetchpriority="high">
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <h1>Copper-Free Whitemetal Bearings</h1>
-    <p>Define the chemistry, component boundary and verification method before using this material description.</p>
-    <div class="hero-ctas">
-      <a href="#meaning" class="btn-hero-primary">What It Means</a>
-      <a href="#specification" class="btn-hero-secondary">Specification Checklist</a>
-    </div>
-  </div>
-</section>
+{% include library-intro.html
+  heading="Copper-Free Whitemetal Bearings"
+  intro="Define the chemistry, component boundary and verification method before using this material description."
+  image='/assets/img/slide/j-series.webp' alt="Finished whitemetal journal bearing requiring controlled alloy composition and material traceability"
+  width="640" height="407"
+  first_url="#meaning" first="What It Means"
+  second_url="#specification" second="Specification Checklist"
+%}
 
 <section id="meaning" class="copper-answer">
   <div class="container">

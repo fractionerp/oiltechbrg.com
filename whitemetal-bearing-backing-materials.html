@@ -42,18 +42,14 @@ last_modified_at: 2026-08-29
 }
 </script>
 
-<section id="hero" class="page-hero">
-  <img src="{{ '/assets/img/gallery/ccz-tilt-pads.webp' | relative_url }}" class="hero-bg" alt="Tilting-pad journal bearings containing copper-chromium-zirconium backed whitemetal pads" width="640" height="427" fetchpriority="high">
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <h1>Whitemetal Bearing Backing Materials</h1>
-    <p>How steel, bronze and copper-alloy backing changes structural support, heat transfer, distortion and repair.</p>
-    <div class="hero-ctas">
-      <a href="#materials" class="btn-hero-primary">Compare Backing Materials</a>
-      <a href="#selection" class="btn-hero-secondary">Review Selection Inputs</a>
-    </div>
-  </div>
-</section>
+{% include library-intro.html
+  heading="Whitemetal Bearing Backing Materials"
+  intro="How steel, bronze and copper-alloy backing changes structural support, heat transfer, distortion and repair."
+  image='/assets/img/gallery/ccz-tilt-pads.webp' alt="Tilting-pad journal bearings containing copper-chromium-zirconium backed whitemetal pads"
+  width="640" height="427"
+  first_url="#materials" first="Compare Backing Materials"
+  second_url="#selection" second="Review Selection Inputs"
+%}
 
 <section class="backing-answer">
   <div class="container">

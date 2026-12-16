@@ -43,18 +43,14 @@ last_modified_at: 2026-07-31
 }
 </script>
 
-<section id="hero" class="page-hero">
-  <img src="{{ '/assets/img/tilt-pad-steam-turbine.webp' | relative_url }}" class="hero-bg" alt="Tilting-pad steam turbine journal bearing used for rotordynamic stiffness and damping analysis" width="640" height="480" fetchpriority="high">
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <h1>Bearing Stiffness and Damping Coefficients</h1>
-    <p>How oil-film reaction forces are linearised for critical-speed, unbalance-response and rotor-stability analysis.</p>
-    <div class="hero-ctas">
-      <a href="#force-model" class="btn-hero-primary">Read the Force Model</a>
-      <a href="#coefficient-map" class="btn-hero-secondary">Interpret the Terms</a>
-    </div>
-  </div>
-</section>
+{% include library-intro.html
+  heading="Bearing Stiffness and Damping Coefficients"
+  intro="How oil-film reaction forces are linearised for critical-speed, unbalance-response and rotor-stability analysis."
+  image='/assets/img/tilt-pad-steam-turbine.webp' alt="Tilting-pad steam turbine journal bearing used for rotordynamic stiffness and damping analysis"
+  width="640" height="480"
+  first_url="#force-model" first="Read the Force Model"
+  second_url="#coefficient-map" second="Interpret the Terms"
+%}
 
 <section class="coeff-answer">
   <div class="container">

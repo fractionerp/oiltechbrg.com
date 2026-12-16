@@ -42,18 +42,14 @@ last_modified_at: 2026-07-31
 }
 </script>
 
-<section id="hero" class="page-hero">
-  <img src="{{ '/assets/img/finished-leg-journal-bearings.webp' | relative_url }}" class="hero-bg" alt="Finished tilting-pad journal bearing assemblies used to explain bearing preload" width="640" height="480" fetchpriority="high">
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <h1>Journal Bearing Preload Explained</h1>
-    <p>What preload means, how it is calculated and why pad curvature and assembled clearance must be considered together.</p>
-    <div class="hero-ctas">
-      <a href="#definition" class="btn-hero-primary">Understand the Geometry</a>
-      <a href="#calculator" class="btn-hero-secondary">Calculate Preload</a>
-    </div>
-  </div>
-</section>
+{% include library-intro.html
+  heading="Journal Bearing Preload Explained"
+  intro="What preload means, how it is calculated and why pad curvature and assembled clearance must be considered together."
+  image='/assets/img/finished-leg-journal-bearings.webp' alt="Finished tilting-pad journal bearing assemblies used to explain bearing preload"
+  width="640" height="480"
+  first_url="#definition" first="Understand the Geometry"
+  second_url="#calculator" second="Calculate Preload"
+%}
 
 <section class="preload-answer">
   <div class="container">

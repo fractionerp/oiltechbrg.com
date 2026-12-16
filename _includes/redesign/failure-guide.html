@@ -1,0 +1,44 @@
+<article class="brand-failure-guide">
+  <header class="brand-library-intro">
+    <a class="brand-library-back" href="{{ '/bearing-failure-modes/' | relative_url }}">← Failure analysis</a>
+    <h1>{{ page.heading | escape }}</h1>
+    <p class="brand-intro">{{ page.hero_text | escape }}</p>
+  </header>
+  <div class="brand-split brand-split-middle">
+    <img class="brand-photo" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}" width="{{ page.image_width }}" height="{{ page.image_height }}">
+    <p>{{ page.intro }}</p>
+  </div>
+  <div class="brand-comparison">
+    <section class="brand-comparison-card">
+      {% include redesign/card-icon.html name="inspect" %}
+      <h2>What the damage looks like</h2>
+      <ul>{% for item in page.signs %}<li>{{ item }}</li>{% endfor %}</ul>
+    </section>
+    <section class="brand-comparison-card brand-comparison-bronze">
+      {% include redesign/card-icon.html name="warning" %}
+      <h2>Likely contributing factors</h2>
+      <ul>{% for item in page.causes %}<li>{{ item }}</li>{% endfor %}</ul>
+    </section>
+  </div>
+  <section class="brand-library-section">
+    <h2>What to inspect</h2>
+    <ul>{% for item in page.inspection %}<li>{{ item }}</li>{% endfor %}</ul>
+    <h3>Diagnosis note</h3>
+    <p>{{ page.diagnosis_note }}</p>
+  </section>
+  <section class="brand-library-section">
+    <h2>Corrective actions to consider</h2>
+    <ul>{% for item in page.actions %}<li>{{ item }}</li>{% endfor %}</ul>
+    <h3>Repair or replace?</h3>
+    <p>{{ page.repair }}</p>
+    <div class="brand-actions">
+      <a class="brand-button brand-button-outline" href="{{ '/whitemetal-bearing-repair/' | relative_url }}">Bearing repair</a>
+      <a class="brand-button brand-button-outline" href="{{ '/bearing-failure-modes/' | relative_url }}">Compare failure modes</a>
+    </div>
+  </section>
+  <section class="brand-library-section">
+    <h2>Need an engineering assessment?</h2>
+    <p>Send photographs, operating data and failure history for an initial review by Oiltech Bearings.</p>
+    <a class="brand-text-link" href="{{ '/contact/?enquiry=engineering#enquiry-form' | relative_url }}">Request failure analysis</a>
+  </section>
+</article>

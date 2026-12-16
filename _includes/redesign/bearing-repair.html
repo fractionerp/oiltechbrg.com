@@ -14,13 +14,15 @@
     secondary_url=repair_call_url
   %}
 
-  <div class="brand-shell brand-split brand-section brand-repair-routes">
-    <section id="planned-overhaul">
+  <div class="brand-shell brand-comparison brand-section">
+    <section id="planned-overhaul" class="brand-comparison-card">
+      {% include redesign/card-icon.html name="calendar" %}
       <h2>Planned overhaul</h2>
       <p>Share the bearing details and outage dates so we can review the repair scope and agree a schedule with your service centre or maintenance team.</p>
       <a class="brand-text-link" href="{{ repair_enquiry_url }}">Enquire about a planned repair</a>
     </section>
-    <section id="urgent-repair">
+    <section id="urgent-repair" class="brand-comparison-card brand-comparison-bronze">
+      {% include redesign/card-icon.html name="urgent" %}
       <h2>Urgent breakdown</h2>
       <p>Call to discuss availability. Have the machine type, bearing reference or dimensions, and required return date ready. Photographs of the damage can help with the initial assessment.</p>
       <div class="brand-actions">

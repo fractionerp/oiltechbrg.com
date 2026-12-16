@@ -41,18 +41,14 @@ last_modified_at: 2026-07-31
 }
 </script>
 
-<section id="hero" class="page-hero">
-  <img src="{{ '/assets/img/mill-bearing-pads.webp' | relative_url }}" class="hero-bg" alt="Large whitemetal lined bearing pads showing the finished running surface" width="1024" height="759" fetchpriority="high">
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <h1>Whitemetal Bearing Lining Thickness</h1>
-    <p>How finished Babbitt thickness affects fatigue strength, heat transfer, embedability, repair and inspection.</p>
-    <div class="hero-ctas">
-      <a href="#reference" class="btn-hero-primary">View Thickness Reference</a>
-      <a href="#calculator" class="btn-hero-secondary">Thickness Calculator</a>
-    </div>
-  </div>
-</section>
+{% include library-intro.html
+  heading="Whitemetal Bearing Lining Thickness"
+  intro="How finished Babbitt thickness affects fatigue strength, heat transfer, embedability, repair and inspection."
+  image='/assets/img/mill-bearing-pads.webp' alt="Large whitemetal lined bearing pads showing the finished running surface"
+  width="1024" height="759"
+  first_url="#reference" first="View Thickness Reference"
+  second_url="#calculator" second="Thickness Calculator"
+%}
 
 <section class="thickness-answer">
   <div class="container">

@@ -42,18 +42,14 @@ last_modified_at: 2026-07-31
 }
 </script>
 
-<section id="hero" class="page-hero">
-  <img src="{{ '/assets/img/gallery/ccz-tilt-pads.webp' | relative_url }}" class="hero-bg" alt="Copper-chrome-backed whitemetal tilting pads designed for improved bearing heat transfer" width="640" height="427" fetchpriority="high">
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <h1>Whitemetal Bearing Temperature Limits</h1>
-    <p>How to distinguish oil, metal and film temperatures before applying design, alarm or trip limits.</p>
-    <div class="hero-ctas">
-      <a href="#references" class="btn-hero-primary">View Published References</a>
-      <a href="#monitoring" class="btn-hero-secondary">Set Monitoring Limits</a>
-    </div>
-  </div>
-</section>
+{% include library-intro.html
+  heading="Whitemetal Bearing Temperature Limits"
+  intro="How to distinguish oil, metal and film temperatures before applying design, alarm or trip limits."
+  image='/assets/img/gallery/ccz-tilt-pads.webp' alt="Copper-chrome-backed whitemetal tilting pads designed for improved bearing heat transfer"
+  width="640" height="427"
+  first_url="#references" first="View Published References"
+  second_url="#monitoring" second="Set Monitoring Limits"
+%}
 
 <section class="temp-answer">
   <div class="container">

@@ -44,18 +44,14 @@ last_modified_at: 2026-08-29
 }
 </script>
 
-<section id="hero" class="page-hero">
-  <img src="{{ '/assets/img/tilt-pad-steam-turbine.webp' | relative_url }}" class="hero-bg" alt="Instrumented tilting-pad journal bearing installed in a steam turbine" width="640" height="480" fetchpriority="high">
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <h1>Bearing Temperature Sensors</h1>
-    <p>How to select, position, install and test RTDs and thermocouples in fluid-film journal and thrust bearings.</p>
-    <div class="hero-ctas">
-      <a href="#sensor-types" class="btn-hero-primary">Compare Sensor Types</a>
-      <a href="#testing" class="btn-hero-secondary">Testing Procedure</a>
-    </div>
-  </div>
-</section>
+{% include library-intro.html
+  heading="Bearing Temperature Sensors"
+  intro="How to select, position, install and test RTDs and thermocouples in fluid-film journal and thrust bearings."
+  image='/assets/img/tilt-pad-steam-turbine.webp' alt="Instrumented tilting-pad journal bearing installed in a steam turbine"
+  width="640" height="480"
+  first_url="#sensor-types" first="Compare Sensor Types"
+  second_url="#testing" second="Testing Procedure"
+%}
 
 <section class="sensor-answer">
   <div class="container">

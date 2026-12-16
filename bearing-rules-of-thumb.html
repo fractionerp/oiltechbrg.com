@@ -28,18 +28,14 @@ last_modified_at: 2026-07-31
 }
 </script>
 
-<section id="hero" class="page-hero">
-  <img src="{{ '/assets/img/bearing-assembly.webp' | relative_url }}" class="hero-bg" alt="Whitemetal journal bearing assembly ready for dimensional inspection" width="800" height="600" fetchpriority="high">
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <h1>Whitemetal Bearing Rules of Thumb</h1>
-    <p>Basic values, formulas and field checks for technicians working with hydrodynamic journal and thrust bearings.</p>
-    <div class="hero-ctas">
-      <a href="#quick-values" class="btn-hero-primary">View Quick Values</a>
-      <a href="#calculators" class="btn-hero-secondary">Open Calculators</a>
-    </div>
-  </div>
-</section>
+{% include library-intro.html
+  heading="Whitemetal Bearing Rules of Thumb"
+  intro="Basic values, formulas and field checks for technicians working with hydrodynamic journal and thrust bearings."
+  image='/assets/img/bearing-assembly.webp' alt="Whitemetal journal bearing assembly ready for dimensional inspection"
+  width="800" height="600"
+  first_url="#quick-values" first="View Quick Values"
+  second_url="#calculators" second="Open Calculators"
+%}
 
 <section class="rules-advisory">
   <div class="container">
