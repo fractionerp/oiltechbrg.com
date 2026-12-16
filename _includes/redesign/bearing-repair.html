@@ -1,4 +1,4 @@
-{% assign repair_enquiry_url = '/contact/#enquiry-form' | relative_url %}
+{% assign repair_enquiry_url = '/contact/?enquiry=repair#enquiry-form' | relative_url %}
 {% assign repair_call_url = site.company.phone | remove: ' ' | remove: '(0)' | prepend: 'tel:' %}
 <div class="brand-service">
   {% include redesign/photo-hero.html
@@ -42,14 +42,14 @@
           <span class="brand-workflow-step" aria-hidden="true">01</span>
           <div>
             <h3>Assess</h3>
-            <p>Inspect the bearing, record its condition and define the repair scope.</p>
+            <p>Record the damage and inspect the backing. If the bearing has failed repeatedly, review the operating history and <a href="{{ '/consultancy/#failure-investigation' | relative_url }}">investigate the cause</a> before agreeing the repair.</p>
           </div>
         </li>
         <li>
           <span class="brand-workflow-step" aria-hidden="true">02</span>
           <div>
             <h3>Restore</h3>
-            <p>Where suitable, strip the damaged lining, prepare the backing and re-line. Machine to the agreed dimensions.</p>
+            <p>Where suitable, strip the damaged lining, prepare the backing and re-line. Machine to the agreed dimensions and lining thickness.</p>
           </div>
         </li>
         <li>

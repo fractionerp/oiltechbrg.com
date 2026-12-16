@@ -1,9 +1,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 {% assign canonical_url = page.url | replace: '/index.html', '/' | absolute_url %}
-{% assign meta_title = page.title | default: site.title %}
-{% if page.title %}
-  {% assign meta_title = page.title | append: ' | ' | append: site.title %}
+{% assign meta_title = page.seo_title | default: page.title %}
+{% if meta_title %}
+  {% assign meta_title = meta_title | append: ' | ' | append: site.title %}
+{% else %}
+  {% assign meta_title = site.title | append: ' | Whitemetal & White Metal Bearings' %}
 {% endif %}
 {% assign meta_description = page.description | default: site.description %}
 {% if site.brand_preview and page.preview_description %}
@@ -21,11 +23,11 @@
 {% assign logo_image = '/assets/img/logo.png' | absolute_url %}
 
 <!-- Primary Meta Tags -->
-<title>{% if page.title %}{{ page.title | escape }} | {{ site.title | escape }}{% else %}{{ site.title | escape }} | Whitemetal &amp; White Metal Bearings{% endif %}</title>
+<title>{{ meta_title | escape }}</title>
 <meta name="title" content="{{ meta_title | escape }}">
 <meta name="description" content="{{ meta_description | escape }}">
 {% if page.keywords %}<meta name="keywords" content="{{ page.keywords }}">{% endif %}
-{% if site.brand_preview %}<meta name="robots" content="noindex, nofollow">{% elsif page.robots %}<meta name="robots" content="{{ page.robots | escape }}">{% elsif page.noindex %}<meta name="robots" content="noindex, nofollow">{% else %}<meta name="robots" content="index, follow">{% endif %}
+{% if site.staging %}<meta name="robots" content="noindex, nofollow">{% elsif page.robots %}<meta name="robots" content="{{ page.robots | escape }}">{% elsif page.noindex %}<meta name="robots" content="noindex, nofollow">{% else %}<meta name="robots" content="index, follow">{% endif %}
 <meta name="author" content="{{ site.company.name }}">
 
 <!-- Canonical URL -->
@@ -92,7 +94,7 @@
 {% endif %}
 {% else %}
 <link rel="preconnect" href="https://kit.fontawesome.com" crossorigin>
-{% unless site.brand_preview %}
+{% unless site.staging %}
 <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
 {% endunless %}
 
@@ -296,7 +298,7 @@
 </script>
 {% endif %}
 
-{% unless site.brand_preview %}
+{% unless site.staging %}
 <!-- Google Tag Manager - moved after critical content -->
 <script>
 (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':

@@ -45,3 +45,11 @@ exclude:
   - AGENTS.md
   - node_modules
   - vendor
+
+# Legacy site routing
+defaults:
+  - scope:
+      path: "bearing-manufacturing.html"
+      type: pages
+    values:
+      redirect_to: /oem-bearing-supply/

@@ -13,10 +13,40 @@ function normaliseLibraryText(text) {
     .replace(/\bwhite metal\b/g, "whitemetal");
 }
 
-const libraryEntries = Array.from(libraryResults.querySelectorAll("[data-library-keywords]"), (element) => ({
-  element,
-  text: normaliseLibraryText(element.textContent + " " + element.dataset.libraryKeywords),
-}));
+const resultList = libraryResults.querySelector("[data-index]");
+let libraryEntries;
+let loadingIndex = false;
+
+async function loadLibraryIndex() {
+  if (loadingIndex || libraryEntries) return;
+  loadingIndex = true;
+  try {
+    const response = await fetch(resultList.dataset.index);
+    if (!response.ok) throw new Error("Library index unavailable");
+    const entries = await response.json();
+    libraryEntries = entries.map(({ title, url, description, keywords }) => {
+      const element = document.createElement("li");
+      const link = document.createElement("a");
+      link.href = url;
+      const heading = document.createElement("strong");
+      heading.textContent = title;
+      const summary = document.createElement("span");
+      summary.textContent = description;
+      link.append(heading, summary);
+      element.append(link);
+      return { element, text: normaliseLibraryText([title, description, keywords].join(" ")) };
+    });
+    resultList.replaceChildren(...libraryEntries.map(entry => entry.element));
+    renderLibrarySearch();
+  } catch {
+    libraryContent.hidden = false;
+    libraryResults.hidden = true;
+    librarySearchStatus.textContent = normaliseLibraryText(libraryQuery.value)
+      ? "Search unavailable. Try again or browse the topics." : "";
+  } finally {
+    loadingIndex = false;
+  }
+}
 
 function renderLibrarySearch() {
   const query = normaliseLibraryText(libraryQuery.value);
@@ -25,6 +55,12 @@ function renderLibrarySearch() {
 
   if (!query) {
     librarySearchStatus.textContent = "";
+    return;
+  }
+
+  if (!libraryEntries) {
+    librarySearchStatus.textContent = "Searching…";
+    loadLibraryIndex();
     return;
   }
 
@@ -44,6 +80,7 @@ function setLibraryTopicsDisclosure() {
   libraryTopics.open = !compactLibrary.matches;
 }
 
+libraryQuery.addEventListener("focus", loadLibraryIndex);
 libraryQuery.addEventListener("input", renderLibrarySearch);
 librarySearchForm.addEventListener("submit", (event) => {
   event.preventDefault();

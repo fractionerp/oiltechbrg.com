@@ -1,4 +1,6 @@
 oil-gas:
+  guide_url: /technical-library/bearing-temperature-sensors/
+  guide_label: Choosing and positioning temperature sensors
   label: Oil and gas
   heading: Compressor and turbine bearings
   intro: Whitemetal journal and thrust bearings for gas compression trains, mechanical-drive turbines and process pumps. We manufacture to drawing, re-engineer legacy assemblies and repair bearings during turnarounds.
@@ -33,6 +35,8 @@ oil-gas:
   enquiry: Send the machine model, bearing reference, drawing revision and turnaround date. If the original drawings are missing, include photographs and details of the parts you have.
 
 marine-offshore:
+  guide_url: /technical-library/bearing-failure/misalignment/
+  guide_label: Recognising damage from shaft misalignment
   label: Marine and offshore
   heading: Marine propulsion and gearbox bearings
   intro: Whitemetal bearings for propulsion shafting, reduction gearboxes and auxiliary equipment. We work with service centres and operators on replacements and re-lining for scheduled dockings and offshore maintenance.
@@ -70,6 +74,8 @@ marine-offshore:
   enquiry: Send the equipment reference, shaft and bearing dimensions, any inspection requirements and the date the bearing is needed back.
 
 petrochemical:
+  guide_url: /technical-library/bearing-temperature-limits/
+  guide_label: Interpreting bearing temperatures
   label: Petrochemical and process
   heading: Bearings for process pumps, fans and compressors
   intro: Whitemetal bearings for process machinery in refineries, chemical plants and continuous production. We support maintenance teams planning shutdown work and reviewing recurring bearing problems.
@@ -104,6 +110,8 @@ petrochemical:
   enquiry: Include the process duty, machine model, operating temperature, lubrication arrangement and planned outage dates.
 
 mining-heavy-industry:
+  guide_url: /technical-library/bearing-failure/contamination-scoring/
+  guide_label: Identifying contamination and scoring
   label: Mining and heavy industry
   heading: Whitemetal bearings for mills and heavy drives
   intro: Large journal bearings, whitemetal-lined pads and replacement shells for mills, kiln drives and heavy gearboxes where those machines use hydrodynamic bearings.
@@ -138,6 +146,8 @@ mining-heavy-industry:
   enquiry: Send the equipment type, shell or pad dimensions, photos of the wear and the next planned maintenance window.
 
 general-industry:
+  guide_url: /technical-library/bearing-failure/fatigue/
+  guide_label: Recognising fatigue in the bearing lining
   label: General industry
   heading: Bearings for industrial fans, pumps and gearboxes
   intro: Replacement whitemetal bearings, re-lining and engineering support for fans, pumps, motors and gearboxes in industrial plants.

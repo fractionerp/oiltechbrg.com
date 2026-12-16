@@ -154,9 +154,9 @@ high-speed-fan-thrust-bearing-upgrade:
     - id: thrust-bearing-redesign
       heading: Changing the pivots and backing
       copy: |
-        Spherical pivots let each pad align in two planes. Moving the pivot off centre for the fan’s direction of rotation reduced oil-film temperature at the same load.
+        Oiltech replaced the central bar pivots with spherical pivots so each pad could align in two planes. Moving the pivot off centre for the fan’s direction of rotation reduced oil-film temperature at the same load.
 
-        Copper-chrome-zirconium backing improved heat transfer from the oil film. Oiltech also selected the base-ring material for the higher local loads at the spherical pivots.
+        Replacing the steel pad backing with copper-chrome-zirconium improved heat transfer from the oil film. Oiltech also selected the base-ring material for the higher local loads at the spherical pivots.
       photos:
         - image: /assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/new-thrust-pad-set.webp
           alt: New tilting thrust pads arranged in a ring
@@ -227,7 +227,9 @@ howden-fan-bearing-upgrade:
     - id: test-and-refine
       heading: Refining the design on the test stand
       copy: |
-        The first test run showed overheating at a journal bearing location face. Oiltech added taper lands to deal with the higher-than-expected thrust load.
+        The team used a standby fan for the trial. When the temperature climbed, they stopped the first run and inspected the bearing. The overheating was localised to the journal bearing’s location face.
+
+        Oiltech machined taper lands into the face overnight to carry the higher-than-expected thrust load.
 
         The second run showed improved temperatures and stability. With oil rings supplying the lubricant, further heat dissipation remained an area for development.
       photos:

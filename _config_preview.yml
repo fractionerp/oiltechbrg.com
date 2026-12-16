@@ -1,18 +1,6 @@
 # From /srv/oiltechbrg.com in the development container:
-# jekyll build --config _config.yml,_config_dev.yml,_config_preview.yml
+# jekyll build --config _config.yml,_config_dev.yml,_config_redesign.yml,_config_preview.yml
 baseurl: "/oiltechbrg.com/newsite"
 destination: "_site/newsite"
 keep_files: []
-brand_preview: true
-include: [_preview]
-defaults:
-  - scope:
-      path: "oem-bearing-supply-*.html"
-      type: pages
-    values:
-      redirect_to: /oem-bearing-supply/
-  - scope:
-      path: "regions"
-      type: pages
-    values:
-      redirect_to: /oem-bearing-supply/
+staging: true

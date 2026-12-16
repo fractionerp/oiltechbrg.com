@@ -726,6 +726,13 @@
   margin-bottom: 1rem;
   font-size: clamp(1.65rem, 2.75vw, 2.5rem);
 }
+.brand-library-section[aria-labelledby="library-start"] ul {
+  padding-left: 1.25rem;
+  margin: 0;
+}
+.brand-library-section[aria-labelledby="library-start"] li + li {
+  margin-top: .625rem;
+}
 .brand-library-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

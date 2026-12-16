@@ -21,6 +21,7 @@
       <div>
         <h2 id="industry-applications-heading">{{ industry.application_heading | escape }}</h2>
         <p>{{ industry.application_intro | escape }}</p>
+        <a class="brand-text-link" href="{{ industry.guide_url | relative_url }}">{{ industry.guide_label | escape }}</a>
       </div>
       <ul class="brand-product-list" role="list">
         {% for application in industry.applications %}

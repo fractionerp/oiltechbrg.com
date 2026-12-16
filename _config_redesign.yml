@@ -1,0 +1,19 @@
+# Production rehearsal: jekyll build --config _config.yml,_config_redesign.yml --destination /tmp/oiltech-release
+brand_preview: true
+include: [_preview]
+defaults:
+  - scope:
+      path: "oem-bearing-supply-*.html"
+      type: pages
+    values:
+      redirect_to: /oem-bearing-supply/
+  - scope:
+      path: "regions"
+      type: pages
+    values:
+      redirect_to: /oem-bearing-supply/
+  - scope:
+      path: "bearing-manufacturing.html"
+      type: pages
+    values:
+      redirect_to: /manufacturing-capability/
