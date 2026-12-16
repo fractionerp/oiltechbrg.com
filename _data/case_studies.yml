@@ -168,11 +168,6 @@ high-speed-fan-thrust-bearing-upgrade:
           width: 900
           height: 600
           caption: New copper-chrome-zirconium-backed thrust pads.
-        - image: /assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/remanufactured-thrust-bearing-detail.webp
-          alt: Detail of upgraded thrust pads fitted into the carrier
-          width: 1000
-          height: 667
-          caption: The new pads installed in the carrier.
     - id: manufacture-and-delivery
       heading: Building to the existing envelope
       copy: |
