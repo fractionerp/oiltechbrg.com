@@ -123,12 +123,13 @@ high-speed-fan-thrust-bearing-upgrade:
   heading: High-speed fan thrust bearing upgrade
   intro: An FEA-led redesign ended repeated thrust bearing failures and fitted the existing bearing envelope.
   summary: Offset spherical pivots and improved pad heat transfer ended recurring failures.
+  thumbnail: /assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/new-thrust-bearing-assembly.webp
   hero:
     id: fan-thrust-bearing-hero
-    image: /assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/new-thrust-bearing-assembly.webp
-    alt: Completed high-speed fan thrust bearing with tilting pads in its carrier
-    width: 1600
-    height: 1066
+    image: /assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/failed-bearing-close-up.webp
+    alt: Deep scoring and surface damage on the original high-speed fan thrust bearing pads
+    width: 900
+    height: 1200
   facts:
     - label: Application
       value: High-speed industrial fan

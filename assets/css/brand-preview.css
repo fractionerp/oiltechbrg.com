@@ -229,6 +229,7 @@
   background: var(--photo-hero-fade);
   pointer-events: none;
 }
+#fan-thrust-bearing-hero .brand-photo-hero-media img { object-position: center 76%; }
 #design-hero {
   /* Drawing excerpt in source pixels: 650, 36 to 1575, 714. */
   --drawing-crop-width: 925;
@@ -875,11 +876,6 @@
 }
 
 @media (width > 52em) {
-  #fan-thrust-bearing-hero .brand-photo-hero-media img {
-    object-position: 40% 56%;
-    transform: scale(1.14);
-    transform-origin: left 56%;
-  }
   .brand-case-stage:has(.brand-case-drawing) { grid-template-columns: minmax(0, 1fr) 30%; }
   .brand-production-workflow li {
     grid-template-columns: var(--step-size) minmax(0, 1fr) minmax(0, 1fr);
@@ -889,10 +885,6 @@
 
 @media (width > 62em) {
   .brand-bearing-examples-profiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
-
-@media (min-width: 100em) {
-  #fan-thrust-bearing-hero .brand-photo-hero-media img { transform: scale(1.06); }
 }
 
 @media (max-width: 52em) {
