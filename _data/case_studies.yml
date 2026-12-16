@@ -150,12 +150,6 @@ high-speed-fan-thrust-bearing-upgrade:
           height: 1334
           rotate_left: true
           caption: The original non-equalising thrust bearing.
-        - image: /assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/failed-bearing-close-up.webp
-          alt: Close-up of scored and damaged thrust pad surfaces
-          width: 900
-          height: 1200
-          crop_ratio: 1334 / 1000
-          caption: Surface damage and scoring on the failed pads.
     - id: thrust-bearing-redesign
       heading: Changing the pivots and backing
       copy: |
