@@ -231,6 +231,19 @@
 .brand-legacy #main :is(.services .icon-box, .support-box) li::before,
 .brand-legacy #main .info-item ul li i { color: var(--steel); }
 
+.brand-legacy #main:has(#design-hero) .section-title > p {
+  margin-inline: auto;
+}
+
+.brand-legacy #main:has(#design-hero) :is(.support-box, .why-box, .icon-box) .icon {
+  background: color-mix(in srgb, var(--amber) 16%, white);
+  color: var(--amber-deep);
+}
+
+.brand-legacy #main:has(#design-hero) :is(.support-box, .icon-box) li::before {
+  color: var(--amber-deep);
+}
+
 .brand-legacy #main .section-title {
   max-width: 60rem;
   margin: 0 auto 1.75rem;
