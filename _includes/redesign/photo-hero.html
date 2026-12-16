@@ -7,7 +7,9 @@
       <h1>{{ include.heading | escape }}</h1>
       <p class="brand-intro">{{ include.intro | escape }}</p>
       <div class="brand-actions">
+        {% if include.primary %}
         <a class="brand-button brand-button-primary" href="{{ include.primary_url }}">{{ include.primary | escape }}</a>
+        {% endif %}
         <a class="brand-button" href="{{ include.secondary_url }}">{{ include.secondary | escape }}</a>
       </div>
     </div>
