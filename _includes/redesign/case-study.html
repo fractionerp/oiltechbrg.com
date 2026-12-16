@@ -72,7 +72,7 @@
       </div>
       <div class="brand-case-figures">
         <figure>
-          <img class="brand-photo brand-case-photo" src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async"{% include redesign/image-sources.html image=photo.image width=photo.width sizes="(max-width: 52em) 95vw, (max-width: 85em) 55vw, 730px" %}>
+          <img class="brand-photo brand-case-photo{% if photo.crop_ratio %} brand-case-photo-crop{% endif %}" src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async"{% if photo.crop_ratio %} style="--photo-crop-ratio: {{ photo.crop_ratio }}"{% endif %}{% include redesign/image-sources.html image=photo.image width=photo.width sizes="(max-width: 52em) 95vw, (max-width: 85em) 55vw, 730px" %}>
           <figcaption>{{ photo.caption | escape }}</figcaption>
         </figure>
       </div>

@@ -176,6 +176,7 @@ high-speed-fan-thrust-bearing-upgrade:
     alt: Scored pads on the original thrust bearing at left and new pads on Oiltech’s upgraded assembly at right
     width: 900
     height: 600
+    crop_ratio: 19 / 10
     caption: The original failed bearing (left) and Oiltech’s upgraded assembly (right).
   enquiry: Share the bearing drawing, operating data and failure history for an engineering review.
   service:

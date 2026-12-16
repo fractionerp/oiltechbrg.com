@@ -393,6 +393,7 @@
 }
 .brand-case-photo-crop { aspect-ratio: var(--photo-crop-ratio); object-fit: cover; }
 .brand-case-figures figcaption { margin-top: .55rem; font-size: .9375rem; }
+.brand-case-outcome .brand-case-photo-crop { object-position: center bottom; }
 .brand-case-outcome .brand-result-list { margin-top: 0; }
 .brand-case-outcome .brand-split > div > .brand-result-list { margin-top: .75rem; }
 .brand-case-index {
