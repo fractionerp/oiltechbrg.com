@@ -56,13 +56,30 @@
   </div>
 
   <section class="brand-section brand-mist brand-case-outcome" aria-labelledby="outcome-heading">
-    <div class="brand-shell brand-split brand-split-narrow">
-      <h2 id="outcome-heading">Outcome</h2>
+    {% capture outcome_list %}
       <ul class="brand-result-list" role="list">
         {% for outcome in study.outcomes %}
         <li>{{ outcome | escape }}</li>
         {% endfor %}
       </ul>
+    {% endcapture %}
+    <div class="brand-shell brand-split brand-split-narrow">
+      {% if study.outcome_photo %}
+      {% assign photo = study.outcome_photo %}
+      <div>
+        <h2 id="outcome-heading">Outcome</h2>
+        {{ outcome_list }}
+      </div>
+      <div class="brand-case-figures">
+        <figure>
+          <img class="brand-photo brand-case-photo" src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async"{% include redesign/image-sources.html image=photo.image width=photo.width sizes="(max-width: 52em) 95vw, (max-width: 85em) 55vw, 730px" %}>
+          <figcaption>{{ photo.caption | escape }}</figcaption>
+        </figure>
+      </div>
+      {% else %}
+      <h2 id="outcome-heading">Outcome</h2>
+      {{ outcome_list }}
+      {% endif %}
     </div>
   </section>
 

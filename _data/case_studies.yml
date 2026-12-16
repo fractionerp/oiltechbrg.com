@@ -40,6 +40,12 @@ complex-bearing-manufacture:
   outcomes:
     - A tilting-pad journal bearing with oil feed bars.
     - A combined journal and thrust bearing with direction-specific thrust assemblies at both ends.
+  outcome_photo:
+    image: /assets/img/case-studies/complex-bearing-manufacture/finished-combined-turbine-bearing.webp
+    alt: Finished turbine bearing on a workshop bench, with thrust pads around the front face and journal pads visible inside
+    width: 1600
+    height: 1200
+    caption: The finished 173-component combined journal and thrust bearing.
   enquiry: Share your general arrangement drawings and application requirements to discuss bearing design and manufacture.
   service:
     label: OEM bearing supply
