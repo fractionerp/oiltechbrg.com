@@ -1,10 +1,14 @@
 ---
 layout: page
+brand_preview: true
 title: "Bearings for Mining & Heavy Industry"
 description: "Heavy-duty bearings for mining, cement and heavy industry — mill, crusher and large journal bearings. Manufacturing, repair and re-engineering."
 keywords: "mining bearings, mill bearings, crusher bearings, heavy industry bearings, cement mill bearings, trunnion bearings, large journal bearings, bearing repair mining"
 ---
 
+{% if site.brand_preview %}
+  {% include redesign/industry.html industry="mining-heavy-industry" %}
+{% else %}
 <!-- ======= Hero Section ======= -->
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/slide/steam-turbine.webp' | relative_url }}" class="hero-bg" alt="Bearing Solutions for Mining and Heavy Industry" width="800" height="600" fetchpriority="high">
@@ -242,3 +246,4 @@ keywords: "mining bearings, mill bearings, crusher bearings, heavy industry bear
     </div>
   </div>
 </section><!-- End Final CTA -->
+{% endif %}

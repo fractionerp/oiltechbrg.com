@@ -1,10 +1,14 @@
 ---
 layout: page
+brand_preview: true
 title: "Compressor and Turbine Bearings for Oil and Gas"
 description: "Bearings for oil & gas — compressor, turbine and pump bearings. Manufacturing, repair and engineering for upstream, midstream and downstream."
 keywords: "oil gas bearings, compressor bearings, turbine bearings oil gas, pump bearings, gas turbine bearings, bearing repair oil gas"
 ---
 
+{% if site.brand_preview %}
+  {% include redesign/industry.html industry="oil-gas" %}
+{% else %}
 <!-- ======= Page Hero ======= -->
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/slide/steam-turbine.webp' | relative_url }}" class="hero-bg" alt="Bearing Solutions for Oil and Gas" width="800" height="600" fetchpriority="high">
@@ -248,3 +252,4 @@ keywords: "oil gas bearings, compressor bearings, turbine bearings oil gas, pump
     </div>
   </div>
 </section><!-- End Final CTA -->
+{% endif %}

@@ -1,0 +1,172 @@
+oil-gas:
+  label: Oil and gas
+  heading: Compressor and turbine bearings
+  intro: Whitemetal journal and thrust bearings for gas compression trains, mechanical-drive turbines and process pumps. We manufacture to drawing, re-engineer legacy assemblies and repair bearings during turnarounds.
+  hero:
+    image: /assets/img/tiltpadjournal.webp
+    alt: Finished tilting-pad journal bearing assemblies on a workshop bench
+    width: 800
+    height: 533
+  application_heading: Bearings across the compression train
+  application_intro: Share which machine the bearing comes from and its position in the train. If the bearing is being changed, include the shaft speed, oil supply and any available vibration or temperature history.
+  applications:
+    - title: Centrifugal gas compressors
+      detail: Tilting-pad journal bearings, including arrangements with dedicated oil feeds to the pads.
+      url: /t-series-tilt-pad-journal-bearings/
+    - title: Mechanical-drive turbines
+      detail: Journal and thrust assemblies, with matching replacements where the original bearing envelope must be retained.
+      url: /bearing-design-analysis/
+    - title: Process pumps and auxiliary drives
+      detail: Fixed-profile journal bearings for equipment originally fitted with whitemetal bearings.
+      url: /journal-bearings/
+  example:
+    label: Project example
+    heading: Replacement bearings for a compressor train
+    copy: Oiltech used general arrangement drawings and damaged samples to produce manufacturing drawings for a turbine and compressor train. We supplied a complete set of journal and thrust bearings. In a separate compressor job, we reproduced floating oil seals lined with whitemetal on both faces and the bore.
+    image: /assets/img/reengheader.webp
+    image_alt: Compressor and turbine bearing components laid out for comparison
+    width: 640
+    height: 426
+    link_label: See the re-engineering examples
+    link_url: /re-engineering/#example-projects
+  enquiry_heading: Discuss your compressor or turbine bearings
+  enquiry: Send the machine model, bearing reference, drawing revision and turnaround date. If the original drawings are missing, include photographs and details of the parts you have.
+
+marine-offshore:
+  label: Marine and offshore
+  heading: Marine propulsion and gearbox bearings
+  intro: Whitemetal bearings for propulsion shafting, reduction gearboxes and auxiliary equipment. We work with service centres and operators on replacements and re-lining for scheduled dockings and offshore maintenance.
+  hero:
+    image: /assets/img/tilt-pad-thrust-bearing.webp
+    alt: Two thrust bearing assemblies with segmented pads and split carriers
+    width: 640
+    height: 480
+  application_heading: Shaft lines, gearboxes and auxiliaries
+  application_intro: Identify where the bearing sits in the propulsion or auxiliary system and whether it takes radial load, thrust or both. Include the vessel’s docking schedule and any inspection requirements that apply to the job.
+  applications:
+    - title: Propulsion and stern tubes
+      detail: Whitemetal-lined journal bearings for shaft support where the vessel uses this bearing arrangement.
+      url: /journal-bearings/
+    - title: Propulsion thrust bearings
+      detail: Thrust pads and assemblies for axial loading in the shaft line.
+      url: /j-series-equalising-thrust-bearings/
+    - title: Reduction gears and auxiliaries
+      detail: Journal and thrust bearings in reduction gearboxes, shipboard pumps and other rotating equipment.
+      url: /babbitt-bearing-product-ranges/
+  example:
+    label: Application example
+    heading: Planning a stern tube bearing overhaul
+    copy: A drydock enquiry might involve a worn whitemetal lining and incomplete drawings. The shell, shaft measurements and required clearances help us establish whether to assess the existing bearing for re-lining or discuss a replacement.
+    facts:
+      - label: Shaft and housing
+        value: Send the shaft diameter and any measured clearances, with drawings or photographs of the shell and housing.
+      - label: Inspection
+        value: Include any classification society documentation or witness requirements that apply.
+      - label: Schedule
+        value: Give the drydock dates, the expected date the bearing can be released and when it is needed back.
+    link_label: See the bearing repair process
+    link_url: /whitemetal-bearing-repair/
+  enquiry_heading: Discuss your vessel or offshore equipment
+  enquiry: Send the equipment reference, shaft and bearing dimensions, any inspection requirements and the date the bearing is needed back.
+
+petrochemical:
+  label: Petrochemical and process
+  heading: Bearings for process pumps, fans and compressors
+  intro: Whitemetal bearings for process machinery in refineries, chemical plants and continuous production. We support maintenance teams planning shutdown work and reviewing recurring bearing problems.
+  hero:
+    image: /assets/img/howen-fan-current.webp
+    alt: Belt-driven Howden process fan shaft with two bearing housings
+    width: 780
+    height: 585
+  application_heading: Three process duties
+  application_intro: Process equipment can impose different bearing loads even when the machines use similar-looking assemblies. Include the machine service and any operating or site restrictions that affect the bearing.
+  applications:
+    - title: Process pumps
+      detail: Replacement journal or thrust bearings for whitemetal-equipped pumps. Confirm the pump model, bearing position and any material requirements.
+      url: /oem-bearing-supply/
+    - title: Process fans and blowers
+      detail: Bearing design reviews where belt loading, thrust or repeated high temperatures affect the arrangement.
+      url: /bearing-design-analysis/
+    - title: Refrigeration and process compressors
+      detail: Journal and thrust assemblies for turnaround work, with materials reviewed against the equipment specification.
+      url: /technical-library/fluid-film-bearing-material-selection/
+  example:
+    label: Case study
+    heading: A process fan above 200°C
+    copy: Oiltech designed an oil-ring-lubricated bearing conversion for a belt-driven Howden process fan operating in a hydrogen environment. Test-stand results led to taper lands being added to handle higher-than-expected thrust.
+    image: /assets/img/howden-fan-test.webp
+    image_alt: Howden fan and hydrodynamic bearing assembly installed on a test stand
+    width: 640
+    height: 427
+    link_label: Read the Howden fan case study
+    link_url: /case-studies/howden-fan-bearing-upgrade/
+  enquiry_heading: Discuss bearings for your next shutdown
+  enquiry: Include the process duty, machine model, operating temperature, lubrication arrangement and planned outage dates.
+
+mining-heavy-industry:
+  label: Mining and heavy industry
+  heading: Whitemetal bearings for mills and heavy drives
+  intro: Large journal bearings, whitemetal-lined pads and replacement shells for mills, kiln drives and heavy gearboxes where those machines use hydrodynamic bearings.
+  hero:
+    image: /assets/img/slide/repair.webp
+    alt: Large machined whitemetal-lined bearing shells set out on a workshop bench
+    width: 1024
+    height: 616
+  application_heading: Mill, kiln and gearbox applications
+  application_intro: Identify the bearing position and the parts available for assessment. For large assemblies, include the overall dimensions and whether you can dispatch the shell, pads or complete housing.
+  applications:
+    - title: Mill trunnion bearings
+      detail: Assessment of whitemetal-lined shells and pads for ball and SAG mills during planned maintenance.
+      url: /whitemetal-bearing-repair/
+    - title: Kiln drives and heavy gearboxes
+      detail: Replacement journal bearings and custom profiles where drawings are incomplete or the original part is obsolete.
+      url: /re-engineering/
+    - title: Large whitemetal-lined components
+      detail: Bearing backing, lining and geometry assessed against the duty, drawing and condition of the existing parts.
+      url: /technical-library/whitemetal-bearing-thickness-guide/
+  example:
+    label: Component example
+    heading: Large whitemetal bearing pads
+    copy: Where a large pad needs re-lining, the backing condition and specified lining matter as much as the worn surface. An enquiry for a mill bearing should include photographs of the running face and backing, the available dimensions and the planned outage date.
+    image: /assets/img/mill-bearing-pads.webp
+    image_alt: Four large whitemetal-lined bearing pads packed in timber cases
+    width: 1024
+    height: 759
+    link_label: See how we inspect and re-line bearings
+    link_url: /whitemetal-bearing-repair/
+  enquiry_heading: Discuss a mill or heavy-drive bearing
+  enquiry: Send the equipment type, shell or pad dimensions, photos of the wear and the next planned maintenance window.
+
+general-industry:
+  label: General industry
+  heading: Bearings for industrial fans, pumps and gearboxes
+  intro: Replacement whitemetal bearings, re-lining and engineering support for fans, pumps, motors and gearboxes in industrial plants.
+  hero:
+    image: /assets/img/journal-pads.webp
+    alt: Five machined journal bearing pads on a workshop bench
+    width: 1200
+    height: 800
+  application_heading: Spares, overhauls and recurring faults
+  application_intro: Start with the bearing reference and what the machine needs to do. For a recurring problem, photographs and operating history are useful alongside the drawing or original part.
+  applications:
+    - title: Fans and blowers
+      detail: Thrust bearing reviews for repeated wear or high pad temperatures, with attention to the normal direction of rotation.
+      url: /consultancy/
+    - title: Pumps and motors
+      detail: Journal bearing replacements and re-lining for cooling, water and plant service equipment.
+      url: /journal-bearings/
+    - title: Gearboxes and drives
+      detail: Replacement bearing shells for older drives, using available drawings or existing components as the starting point.
+      url: /legacy-oem-bearing-replacements/
+  example:
+    label: Case study
+    heading: A high-speed fan with recurring thrust bearing failures
+    copy: The existing thrust bearing was failing every three to six months. Oiltech changed the pad pivots and backing, then manufactured the upgraded assembly to fit the original bearing envelope.
+    image: /assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/new-and-old-thrust-bearing-comparison.webp
+    image_alt: Original scored thrust bearing beside the upgraded assembly
+    width: 900
+    height: 600
+    link_label: Compare the original and upgraded fan bearings
+    link_url: /case-studies/high-speed-fan-thrust-bearing-upgrade/
+  enquiry_heading: Discuss your fan, pump or gearbox bearings
+  enquiry: Share the machine reference, bearing drawing or photos, and whether you need a spare, a repair or an engineering review.

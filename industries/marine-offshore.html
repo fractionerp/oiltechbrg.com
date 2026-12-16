@@ -1,10 +1,14 @@
 ---
 layout: page
+brand_preview: true
 title: "Bearings for Marine & Offshore"
 description: "Hydrodynamic bearings for marine and offshore — propulsion, stern tube, turbine and gearbox bearings. Manufacturing, repair and re-engineering."
 keywords: "marine bearings, offshore bearings, propulsion bearings, stern tube bearings, marine turbine bearings, gearbox bearings marine, ship bearing repair, LNG carrier bearings"
 ---
 
+{% if site.brand_preview %}
+  {% include redesign/industry.html industry="marine-offshore" %}
+{% else %}
 <!-- ======= Page Hero ======= -->
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/slide/steam-turbine.webp' | relative_url }}" class="hero-bg" alt="Bearing Solutions for Marine and Offshore" width="800" height="600" fetchpriority="high">
@@ -248,3 +252,4 @@ keywords: "marine bearings, offshore bearings, propulsion bearings, stern tube b
     </div>
   </div>
 </section><!-- End Final CTA -->
+{% endif %}

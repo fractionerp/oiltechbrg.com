@@ -17,8 +17,8 @@
   <section class="brand-section">
     <div class="brand-shell brand-split brand-split-narrow">
       <div>
-        <h2>Bearing types</h2>
-        <p>Start with shaft loads, speed and oil supply. For manufacture to drawing, include the part reference and drawing revision.</p>
+        <h2>Turbine, generator and auxiliary bearings</h2>
+        <p>A turbine overhaul, a generator bearing replacement and a boiler feed pump repair can call for different bearing arrangements. Share the machine reference, shaft loads, speed and oil supply alongside the drawing revision.</p>
       </div>
       <ul class="brand-product-list">
         <li><a href="{{ '/t-series-tilt-pad-journal-bearings/' | relative_url }}"><strong>Tilting-pad journal bearings</strong><span>Radial support for high-speed turbine and generator shafts.</span></a></li>
@@ -29,27 +29,25 @@
     </div>
   </section>
 
-  <section class="brand-section brand-mist">
-    <div class="brand-shell brand-split brand-split-middle">
-      <img class="brand-photo" src="{{ '/assets/img/completed-bearing-with-seals.webp' | relative_url }}" alt="Completed steam turbine bearing assembly with seals" width="800" height="600" loading="lazy" decoding="async">
-      <div>
-        <p class="brand-label">Case study</p>
-        <h2>Steam turbine bearing rebuild</h2>
-        <p>Working with the service company, Oiltech used damaged parts and partial drawings to produce manufacturing drawings for the journal and equalising thrust bearing assemblies, housings and seals. The team repaired reusable components and remanufactured damaged parts.</p>
-        <div class="brand-actions">
-          <a class="brand-button brand-button-outline" href="{{ '/case-studies/turbine-wreckage-to-certified-rebuild/' | relative_url }}">Read the turbine rebuild case study <span aria-hidden="true">→</span></a>
-        </div>
+  <section class="brand-section brand-mist" aria-labelledby="turbine-projects-heading">
+    <div class="brand-shell">
+      <div class="brand-related-projects-header">
+        <h2 id="turbine-projects-heading">Turbine bearing projects</h2>
       </div>
+      <ul class="brand-case-index" role="list">
+        {% include redesign/case-study-card.html slug="turbine-wreckage-to-certified-rebuild" heading_tag="h3" %}
+        {% include redesign/case-study-card.html slug="complex-bearing-manufacture" heading_tag="h3" %}
+      </ul>
     </div>
   </section>
 
   <section class="brand-section">
     <div class="brand-shell">
-      <h2>Support across the bearing lifecycle</h2>
+      <h2>New production and outage work</h2>
       <ul class="brand-columns brand-columns-ruled">
-        <li><h3><a href="{{ '/oem-bearing-supply/' | relative_url }}">OEM production</a></h3><p>Make-to-print manufacture, repeat orders and spares.</p></li>
-        <li><h3><a href="{{ '/bearing-design-analysis/' | relative_url }}">Bearing design and analysis</a></h3><p>Oil-film performance, thermal behaviour and bearing stiffness and damping.</p></li>
-        <li><h3><a href="{{ '/whitemetal-bearing-repair/' | relative_url }}">Planned and urgent repair</a></h3><p>Inspection, re-lining and restoration with the service centre or plant team.</p></li>
+        <li><h3><a href="{{ '/oem-bearing-supply/' | relative_url }}">OEM production</a></h3><p>Manufacture to the approved turbine or generator drawing, with repeat orders and spares against the part reference.</p></li>
+        <li><h3><a href="{{ '/bearing-design-analysis/' | relative_url }}">Bearing design and analysis</a></h3><p>Review oil-film performance, thermal behaviour and bearing stiffness and damping for new or uprated equipment.</p></li>
+        <li><h3><a href="{{ '/whitemetal-bearing-repair/' | relative_url }}">Outage repair</a></h3><p>Agree the inspection, re-lining and dimensional checks with the service centre or plant team before the return date.</p></li>
       </ul>
     </div>
   </section>

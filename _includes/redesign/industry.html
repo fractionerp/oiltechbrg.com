@@ -1,0 +1,57 @@
+{% assign industry = site.data.industry_pages[include.industry] %}
+{% assign enquiry_url = '/contact/#enquiry-form' | relative_url %}
+{% assign hero = industry.hero %}
+{% assign example = industry.example %}
+
+<div class="brand-service">
+  {% include redesign/photo-hero.html
+    label=industry.label
+    heading=industry.heading
+    intro=industry.intro
+    image=hero.image
+    image_alt=hero.alt
+    image_width=hero.width
+    image_height=hero.height
+    primary="Discuss your equipment"
+    primary_url=enquiry_url
+  %}
+
+  <section class="brand-section" aria-labelledby="industry-applications-heading">
+    <div class="brand-shell brand-split brand-split-narrow">
+      <div>
+        <h2 id="industry-applications-heading">{{ industry.application_heading | escape }}</h2>
+        <p>{{ industry.application_intro | escape }}</p>
+      </div>
+      <ul class="brand-product-list" role="list">
+        {% for application in industry.applications %}
+        <li><a href="{{ application.url | relative_url }}"><strong>{{ application.title | escape }}</strong><span>{{ application.detail | escape }}</span></a></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+
+  <section class="brand-section brand-mist" aria-labelledby="industry-example-heading">
+    <div class="brand-shell brand-split brand-split-middle">
+      {% if example.image %}
+      <img class="brand-photo brand-case-photo" src="{{ example.image | relative_url }}" alt="{{ example.image_alt | escape }}" width="{{ example.width }}" height="{{ example.height }}" loading="lazy" decoding="async"{% include redesign/image-sources.html image=example.image width=example.width sizes="(max-width: 43em) 94vw, 45vw" %}>
+      {% endif %}
+      <div>
+        <p class="brand-label">{{ example.label | escape }}</p>
+        <h2 id="industry-example-heading">{{ example.heading | escape }}</h2>
+        <p>{{ example.copy | escape }}</p>
+        <div class="brand-actions">
+          <a class="brand-button brand-button-outline" href="{{ example.link_url | relative_url }}">{{ example.link_label | escape }} <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      {% if example.facts %}
+      <dl class="brand-specifications">
+        {% for fact in example.facts %}
+        <div><dt>{{ fact.label | escape }}</dt><dd>{{ fact.value | escape }}</dd></div>
+        {% endfor %}
+      </dl>
+      {% endif %}
+    </div>
+  </section>
+
+  {% include redesign/contact.html heading=industry.enquiry_heading description=industry.enquiry secondary="View all industries" secondary_url="/industries/" %}
+</div>

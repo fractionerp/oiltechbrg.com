@@ -1,10 +1,14 @@
 ---
 layout: page
+brand_preview: true
 title: "Bearings for Petrochemical & Process Industries"
 description: "Bearings for petrochemical and process industries — compressor, pump and turbine bearings. Manufacturing, repair and engineering."
 keywords: "petrochemical bearings, process industry bearings, compressor bearings, pump bearings, refinery bearings, chemical plant bearings, bearing repair petrochemical"
 ---
 
+{% if site.brand_preview %}
+  {% include redesign/industry.html industry="petrochemical" %}
+{% else %}
 <!-- ======= Hero Section ======= -->
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/slide/steam-turbine.webp' | relative_url }}" class="hero-bg" alt="Bearing Solutions for Petrochemical and Process Industries" width="800" height="600" fetchpriority="high">
@@ -242,3 +246,4 @@ keywords: "petrochemical bearings, process industry bearings, compressor bearing
     </div>
   </div>
 </section><!-- End Final CTA -->
+{% endif %}

@@ -1,10 +1,14 @@
 ---
 layout: page
+brand_preview: true
 title: "Bearings for General Industry"
 description: "Hydrodynamic bearings for pumps, fans, motors, gearboxes and industrial machinery. Manufacturing, repair and engineering support."
 keywords: "industrial bearings, pump bearings, fan bearings, motor bearings, gearbox bearings, industrial bearing repair, bearing manufacturer industrial"
 ---
 
+{% if site.brand_preview %}
+  {% include redesign/industry.html industry="general-industry" %}
+{% else %}
 <!-- ======= Page Hero ======= -->
 <section id="hero" class="page-hero">
   <img src="{{ '/assets/img/slide/steam-turbine.webp' | relative_url }}" class="hero-bg" alt="Bearing Solutions for General Industry" width="800" height="600" fetchpriority="high">
@@ -248,3 +252,4 @@ keywords: "industrial bearings, pump bearings, fan bearings, motor bearings, gea
     </div>
   </div>
 </section><!-- End Final CTA -->
+{% endif %}
