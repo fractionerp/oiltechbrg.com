@@ -396,6 +396,15 @@
 .brand-case-outcome .brand-case-photo-crop { object-position: center bottom; }
 .brand-case-outcome .brand-result-list { margin-top: 0; }
 .brand-case-outcome .brand-split > div > .brand-result-list { margin-top: .75rem; }
+.brand-related-projects-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .75rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.brand-related-projects-header .brand-text-link { margin-top: 0; }
 .brand-case-index {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -422,7 +431,7 @@
   object-fit: cover;
   border-radius: .55rem;
 }
-.brand .brand-case-index h2 {
+.brand .brand-case-index :is(h2, h3) {
   font-size: clamp(1.05rem, 2vw, 1.35rem);
   font-weight: 500;
   line-height: 1.3;
@@ -430,7 +439,7 @@
 }
 .brand .brand-case-index p { margin-top: .35rem; font-size: .9375rem; }
 .brand-case-index a::after { content: "→" / ""; color: var(--amber-deep); }
-.brand-case-index a:hover h2 { text-decoration: underline; text-underline-offset: .2em; }
+.brand-case-index a:hover :is(h2, h3) { text-decoration: underline; text-underline-offset: .2em; }
 .brand-result-list { margin-top: 1.25rem; }
 .brand-result-list li { padding-block: .55rem; border-bottom: 1px solid #bfc7ce; }
 .brand-service-proof .brand-result-list { margin-top: .5rem; }

@@ -84,17 +84,17 @@
   </section>
 
   <section class="brand-section" aria-labelledby="related-projects-heading">
-    <div class="brand-shell brand-split brand-split-narrow">
-      <div>
+    <div class="brand-shell">
+      <div class="brand-related-projects-header">
         <h2 id="related-projects-heading">Related projects</h2>
         <a class="brand-text-link" href="{{ '/case-studies/' | relative_url }}">All case studies</a>
       </div>
-      <ul class="brand-product-list" role="list">
+      <ul class="brand-case-index" role="list">
         {% for entry in site.data.case_studies %}
-        {% if entry[0] != page.case_study %}
-        {% assign related_url = entry[0] | prepend: '/case-studies/' | append: '/' %}
-        <li><a href="{{ related_url | relative_url }}"><strong>{{ entry[1].heading | escape }}</strong><span>{{ entry[1].summary | escape }}</span></a></li>
-        {% endif %}
+          {% assign related_slug = entry[0] %}
+          {% if related_slug != page.case_study %}
+            {% include redesign/case-study-card.html slug=related_slug heading_tag="h3" %}
+          {% endif %}
         {% endfor %}
       </ul>
     </div>

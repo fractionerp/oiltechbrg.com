@@ -18,21 +18,7 @@ brand_preview: true
       {% assign project_order = 'complex-bearing-manufacture|turbine-wreckage-to-certified-rebuild|leg-journal-bearing|high-speed-fan-thrust-bearing-upgrade|howden-fan-bearing-upgrade' | split: '|' %}
       <ul class="brand-case-index" role="list">
         {% for slug in project_order %}
-          {% assign study = site.data.case_studies[slug] %}
-          {% assign thumbnail = study.thumbnail | default: study.hero.image %}
-          {% assign thumbnail_path = thumbnail | replace: '.webp', '-320.webp' %}
-          {% assign resized_thumbnail = site.static_files | where: 'path', thumbnail_path | first %}
-          {% if resized_thumbnail %}{% assign thumbnail = thumbnail_path %}{% endif %}
-          {% assign project_url = slug | prepend: '/case-studies/' | append: '/' %}
-          <li>
-            <a href="{{ project_url | relative_url }}">
-              <img src="{{ thumbnail | relative_url }}" alt="" width="160" height="120" loading="lazy" decoding="async">
-              <div>
-                <h2>{{ study.heading | escape }}</h2>
-                <p>{{ study.summary | escape }}</p>
-              </div>
-            </a>
-          </li>
+          {% include redesign/case-study-card.html slug=slug %}
         {% endfor %}
       </ul>
     </div>

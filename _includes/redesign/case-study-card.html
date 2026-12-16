@@ -1,0 +1,16 @@
+{% assign card_study = site.data.case_studies[include.slug] %}
+{% assign card_heading = include.heading_tag | default: 'h2' %}
+{% assign thumbnail = card_study.thumbnail | default: card_study.hero.image %}
+{% assign thumbnail_path = thumbnail | replace: '.webp', '-320.webp' %}
+{% assign resized_thumbnail = site.static_files | where: 'path', thumbnail_path | first %}
+{% if resized_thumbnail %}{% assign thumbnail = thumbnail_path %}{% endif %}
+{% assign project_url = include.slug | prepend: '/case-studies/' | append: '/' %}
+<li>
+  <a href="{{ project_url | relative_url }}">
+    <img src="{{ thumbnail | relative_url }}" alt="" width="160" height="120" loading="lazy" decoding="async">
+    <div>
+      <{{ card_heading }}>{{ card_study.heading | escape }}</{{ card_heading }}>
+      <p>{{ card_study.summary | escape }}</p>
+    </div>
+  </a>
+</li>
