@@ -229,7 +229,12 @@
   background: var(--photo-hero-fade);
   pointer-events: none;
 }
-#fan-thrust-bearing-hero .brand-photo-hero-media img { object-position: center 76%; }
+#fan-thrust-bearing-hero .brand-photo-hero-media img {
+  width: auto;
+  margin-inline-start: auto;
+  object-fit: contain;
+  mask-image: linear-gradient(90deg, transparent, #000 32%);
+}
 #design-hero {
   /* Drawing excerpt in source pixels: 650, 36 to 1575, 714. */
   --drawing-crop-width: 925;
@@ -904,6 +909,10 @@
     position: relative;
     inset: auto;
     height: var(--photo-hero-image-height-mobile);
+  }
+  #fan-thrust-bearing-hero .brand-photo-hero-media img {
+    margin-inline: auto;
+    mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
   }
   #design-hero { --drawing-frame-height: var(--photo-hero-image-height-mobile); }
   #design-hero .brand-photo-hero-media { justify-items: center; }
