@@ -2,7 +2,7 @@
 layout: vacancy
 brand_preview: true
 title: "Skilled Miller (Manual and CNC)"
-description: "Full-time, permanent manual and CNC milling role at Oiltech Bearings in Brunswick Village, Newcastle upon Tyne. £17 per hour with an early Friday finish."
+description: "Full-time, permanent manual and CNC milling role at Oiltech Bearings in Brunswick Village, Newcastle upon Tyne. £17 per hour."
 permalink: /careers/skilled-miller/
 date_posted: "2026-12-17"
 job_area: "Brunswick Village"
@@ -55,7 +55,6 @@ We're looking for an experienced miller to join our production team. The work is
 ## What we offer
 
 - £{{ page.hourly_rate_gbp }} per hour.
-- Early finish on Fridays.
 - 23 days’ holiday plus statutory holidays.
 - Pension and overtime.
 - Varied, skilled work in a small, close-knit team.
