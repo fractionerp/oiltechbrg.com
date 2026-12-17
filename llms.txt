@@ -7,7 +7,7 @@ permalink: /llms.txt
 
 > Oiltech Bearings Ltd is a UK designer, manufacturer and repair specialist for hydrodynamic fluid-film bearings. Products include fixed-profile and tilting-pad journal bearings, modular and equalising thrust bearings, combined bearings and replacement bearings for legacy equipment. Whitemetal, white metal and Babbitt are common names for the same family of soft bearing lining alloys. Capabilities include new manufacture, repair and re-lining, re-engineering, failure analysis, bearing design, oil-film performance analysis and OEM supply for turbines, compressors, pumps, fans, gearboxes and other critical rotating equipment. Oiltech is based in Newcastle upon Tyne and serves customers worldwide.
 
-Last reviewed: 2026-09-01
+Last reviewed: 2026-12-17
 
 ## Company
 
@@ -18,14 +18,32 @@ Last reviewed: 2026-09-01
 - [Sustainability](https://oiltechbrg.com/sustainability/): Environmental policy and sustainable manufacturing commitments
 - [FAQ](https://oiltechbrg.com/faq/): Answers to common questions about bearing manufacture, repair, and re-engineering
 - [Documentation](https://oiltechbrg.com/documentation/): Policy documents, certifications, and technical PDFs
+- [Careers and Vacancies](https://oiltechbrg.com/careers/): Current openings and how to email a CV for future opportunities
+{%- assign vacancies = site.pages | where: 'layout', 'vacancy' | sort_natural: 'date_posted' | reverse %}
+{%- for vacancy in vacancies %}
+{%- capture vacancy_status %}{% include redesign/vacancy-status.html vacancy=vacancy %}{% endcapture %}
+{%- if vacancy_status == 'open' %}
+- [{{ vacancy.title }}](https://oiltechbrg.com{{ vacancy.url }}): {{ vacancy.description }}
+{%- endif %}
+{%- endfor %}
 
 ## Services
 
+- [OEM Bearing Supply](https://oiltechbrg.com/oem-bearing-supply/): Make-to-print manufacture and worldwide supply of hydrodynamic bearings. Normal working range up to 350 mm diameter, typical manufacturing lead time of 4–6 weeks and typical RFQ response within 24 hours for steel bearings or 48 hours for bronze bearings.
 - [Whitemetal Bearing Repair](https://oiltechbrg.com/whitemetal-bearing-repair/): Stripping, re-lining and refurbishment with ultrasonic bond testing to ISO 4386-1 and dye penetrant testing to ISO 4386-3
+- [Urgent Bearing Repair](https://oiltechbrg.com/urgent-bearing-repair/): What to send and how to arrange assessment and dispatch for urgent repair
 - [Re-Engineering](https://oiltechbrg.com/re-engineering/): Redesign of obsolete, underperforming, or failure-prone bearings using modern materials and analysis
+- [Manufacturing Capability](https://oiltechbrg.com/manufacturing-capability/): Material traceability, centrifugal casting, machining, non-destructive testing and final inspection
 - [Bearing Design and Analysis](https://oiltechbrg.com/bearing-design-analysis/): Thermo-hydrodynamic (THD) analysis, rotor-dynamic studies, and bespoke bearing design
 - [Bearing and Rotating Equipment Consultancy](https://oiltechbrg.com/consultancy/): Machine condition, vibration and temperature review, bearing failure investigation and material selection
-- [Bearing Technical Library](https://oiltechbrg.com/technical-library/): Developing technical hub for whitemetal bearing failure analysis, design, lubrication, inspection, repair, materials and installation
+- [Bearing Failure Analysis](https://oiltechbrg.com/bearing-failure-modes/): Damage index and structured root-cause investigation process for common whitemetal bearing failures
+
+## Technical Library
+
+- [Bearing Technical Library](https://oiltechbrg.com/technical-library/): Whitemetal bearing failure analysis, design, lubrication, inspection, repair, materials and installation
+- [Bearing Design and Lubrication](https://oiltechbrg.com/technical-library/design-and-lubrication/): Guides to oil-film formation, journal bearing geometry and rotordynamic coefficients
+- [Bearing Materials and Specifications](https://oiltechbrg.com/technical-library/materials-and-specifications/): Guides to lining and backing materials, lining thickness and bond quality
+- [Bearing Temperature and Instrumentation](https://oiltechbrg.com/technical-library/temperature-and-instrumentation/): Guides to temperature limits and bearing sensors
 - [Bearing Rules of Thumb](https://oiltechbrg.com/technical-library/bearing-rules-of-thumb/): Technician quick-reference values for Babbitt temperature, journal clearance, surface finish, lubrication, inspection standards, conversions and preliminary calculators
 - [Bearing Terminology](https://oiltechbrg.com/technical-library/bearing-terminology/): Searchable glossary distinguishing whitemetal, Babbitt, sleeve, journal, thrust, fluid-film, hydrodynamic and related bearing terms
 - [Hydrodynamic Lubrication](https://oiltechbrg.com/technical-library/hydrodynamic-lubrication/): How speed, lubricant viscosity and converging geometry generate a load-carrying film in journal and thrust bearings
@@ -39,7 +57,7 @@ Last reviewed: 2026-09-01
 - [Whitemetal Bearing Backing Materials](https://oiltechbrg.com/technical-library/whitemetal-bearing-backing-materials/): Steel, bronze, copper-chrome, CuCrZr and cast-iron backing compared for heat transfer, stiffness, distortion, pivot contact, bonding, specification and repair
 - [Whitemetal Alloys](https://oiltechbrg.com/technical-library/whitemetal-alloys/): Tin-based and lead-based Babbitt alloy compositions, standards, properties and selection guidance
 - [Copper-Free Whitemetal Bearings](https://oiltechbrg.com/technical-library/copper-free-whitemetal-bearings/): Meaning, H2S and ammonia service context, complete assembly boundary, material alternatives, chemistry limits, verification and specification requirements
-- [Bearing Failure Analysis](https://oiltechbrg.com/bearing-failure-modes/): Damage index and structured root-cause investigation process for common whitemetal bearing failures
+- [Dehydrogenation of Steel-Backed Whitemetal Bearings](https://oiltechbrg.com/technical-library/dehydrogenation-of-steel-bearing-backings/): How heat treatment before tinning removes hydrogen from steel and protects the whitemetal bond
 
 ## Bearing Failure Guides
 
@@ -68,15 +86,6 @@ Last reviewed: 2026-09-01
 - [T-Series Tilt Pad Journal Bearings](https://oiltechbrg.com/t-series-tilt-pad-journal-bearings/): High-speed tilting-pad journal bearings
 - [Legacy OEM Bearing Replacements](https://oiltechbrg.com/legacy-oem-bearing-replacements/): Replacement, repair and re-engineering support for older bearing references, including Glacier-style thrust bearing and GLYCO-style journal bearing enquiries such as E131, E133, E134, E136 and E137
 
-## OEM Supply
-
-- [OEM Bearing Supply](https://oiltechbrg.com/oem-bearing-supply/): {% if site.brand_preview %}Make-to-print manufacture and worldwide supply of hydrodynamic bearings{% else %}Direct-replacement bearing supply for OEM equipment{% endif %}
-{% unless site.brand_preview %}
-- [OEM Supply - Germany and Europe](https://oiltechbrg.com/oem-bearing-supply-germany-europe/): Replacement bearings for German and European OEMs
-- [OEM Supply - Japan](https://oiltechbrg.com/oem-bearing-supply-japan/): Replacement bearings for Japanese OEMs
-- [OEM Supply - USA](https://oiltechbrg.com/oem-bearing-supply-usa/): Replacement bearings for US OEMs
-{% endunless %}
-
 ## Industries
 
 - [Industries Overview](https://oiltechbrg.com/industries/): All served industries
@@ -87,15 +96,10 @@ Last reviewed: 2026-09-01
 - [Mining and Heavy Industry](https://oiltechbrg.com/industries/mining-heavy-industry/): Bearings for mills, crushers, and heavy rotating plant
 - [General Industry](https://oiltechbrg.com/industries/general-industry/): Bearings for pumps, compressors, gearboxes, and general rotating equipment
 
-{% unless site.brand_preview %}
-## Regions
-
-- [Asia](https://oiltechbrg.com/regions/asia/): Service coverage across Asia
-- [Middle East and Africa](https://oiltechbrg.com/regions/middle-east-africa/): Service coverage across MEA
-{% endunless %}
-
 ## Case Studies
 
+- [Bearing Case Studies](https://oiltechbrg.com/case-studies/): Projects in bearing design, manufacture, repair and re-engineering
+- [Turbine Journal and Thrust Bearing Manufacture](https://oiltechbrg.com/case-studies/complex-bearing-manufacture/): Component design and manufacture of two turbine bearings from general arrangement drawings, including a 173-component combined assembly
 - [Turbine Wreckage to Certified Rebuild](https://oiltechbrg.com/case-studies/turbine-wreckage-to-certified-rebuild/): Full recovery and certified rebuild of severely damaged turbine bearings
 - [LEG Journal Bearing](https://oiltechbrg.com/case-studies/leg-journal-bearing/): Leading-edge groove (LEG) journal bearing application and performance improvement
 - [Howden Fan Bearing Upgrade](https://oiltechbrg.com/case-studies/howden-fan-bearing-upgrade/): Upgrade of industrial fan bearings for improved reliability

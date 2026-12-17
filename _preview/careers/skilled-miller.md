@@ -26,6 +26,7 @@ We're looking for an experienced miller to join our production team. The work is
 - Set up and machine components from engineering drawings on manual and CNC mills.
 - Work to tight tolerances and check your own work with standard inspection equipment.
 - Machine features such as oilways, slots, flats and holes on bearings and housings.
+- Mill joints for assembly with dowel pins.
 - Plan your own setups and choose suitable tooling and workholding for one-off jobs.
 - Keep your machines and work area in good order.
 - Work closely with the rest of the team to keep jobs moving on schedule.

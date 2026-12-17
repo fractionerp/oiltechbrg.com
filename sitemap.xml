@@ -10,6 +10,10 @@ sitemap: false
 {%- if page.redirect or page.redirect_to -%}{%- continue -%}{%- endif -%}
 {%- if page.noindex -%}{%- continue -%}{%- endif -%}
 {%- if page.robots contains "noindex" -%}{%- continue -%}{%- endif -%}
+{%- if page.layout == "vacancy" -%}
+  {%- capture vacancy_status -%}{%- include redesign/vacancy-status.html vacancy=page -%}{%- endcapture -%}
+  {%- unless vacancy_status == "open" -%}{%- continue -%}{%- endunless -%}
+{%- endif -%}
 {%- assign ext = page.path | split: "." | last | downcase -%}
 {%- unless ext == "html" or ext == "htm" or ext == "md" -%}{%- continue -%}{%- endunless -%}
 {%- if page.url contains "/assets/" and ext != "pdf" -%}{%- continue -%}{%- endif -%}
@@ -53,10 +57,12 @@ sitemap: false
 {%- endif -%}
   <url>
     <loc>{{ page.url | replace: "index.html", "" | absolute_url | xml_escape }}</loc>
-    {%- if page.date %}
-    <lastmod>{{ page.date | date_to_xmlschema }}</lastmod>
-    {%- elsif page.last_modified_at %}
+    {%- if page.last_modified_at %}
     <lastmod>{{ page.last_modified_at | date_to_xmlschema }}</lastmod>
+    {%- elsif page.date %}
+    <lastmod>{{ page.date | date_to_xmlschema }}</lastmod>
+    {%- elsif page.layout == "vacancy" and page.date_posted %}
+    <lastmod>{{ page.date_posted | date: "%Y-%m-%d" }}</lastmod>
     {%- endif %}
     <changefreq>{{ changefreq }}</changefreq>
     <priority>{{ priority }}</priority>

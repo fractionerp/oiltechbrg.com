@@ -29,6 +29,8 @@ formspree:
 # Build settings
 markdown: kramdown
 permalink: pretty
+brand_preview: true
+include: [_preview]
 
 # Plugins
 plugins:
@@ -49,7 +51,17 @@ exclude:
 # Legacy site routing
 defaults:
   - scope:
-      path: "bearing-manufacturing.html"
+      path: "oem-bearing-supply-*.html"
       type: pages
     values:
       redirect_to: /oem-bearing-supply/
+  - scope:
+      path: "regions"
+      type: pages
+    values:
+      redirect_to: /oem-bearing-supply/
+  - scope:
+      path: "bearing-manufacturing.html"
+      type: pages
+    values:
+      redirect_to: /manufacturing-capability/
