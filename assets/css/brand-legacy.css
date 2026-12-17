@@ -191,6 +191,16 @@
 }
 .brand-legacy #main .positioning p { font-style: normal; font-weight: 400; }
 
+.brand-legacy #main > #working-responsibly { padding-block-end: 0; }
+.brand-legacy #main > #sustainability-contact { padding-block-start: clamp(1.75rem, 4vw, 3rem); }
+.brand-legacy #sustainability-contact h2 {
+  max-inline-size: 34ch;
+  margin-inline: auto;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+.brand-legacy #sustainability-contact .cta-buttons { margin-top: 1.25rem; }
+
 .brand-legacy #main :is(.final-cta, .cta) p,
 .brand-legacy #main .text-center p {
   margin-inline: auto;
