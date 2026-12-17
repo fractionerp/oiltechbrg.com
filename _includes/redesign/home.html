@@ -31,7 +31,10 @@
       </div>
       <div class="brand-home-applications">
         <div class="brand-home-capabilities brand-dark">
-          <img class="brand-photo" src="{{ '/assets/img/slide/repair.webp' | relative_url }}" alt="Machined whitemetal-lined bearing shells on a workshop bench" width="1024" height="616" loading="lazy" decoding="async">
+          <img class="brand-photo" src="{{ '/assets/img/slide/repair.webp' | relative_url }}"
+            srcset="{{ '/assets/img/slide/repair-480.webp' | relative_url }} 480w, {{ '/assets/img/slide/repair-800.webp' | relative_url }} 800w, {{ '/assets/img/slide/repair.webp' | relative_url }} 1024w"
+            sizes="(max-width: 52em) calc(100vw - 2.5rem), (max-width: 85em) 63vw, 53rem"
+            alt="Machined whitemetal-lined bearing shells on a workshop bench" width="1024" height="616" loading="lazy" decoding="async">
           <nav aria-label="Bearing services">
             <ul class="brand-home-service-links" role="list">
               <li><a href="{{ oem_url }}">OEM bearing supply</a></li>
@@ -69,7 +72,11 @@
   <section id="case-study-feature" class="brand-section brand-mist">
     <div class="brand-shell brand-split brand-split-middle">
       <div class="brand-case-photo brand-home-case-photo">
-        <img class="brand-photo" src="{{ '/assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/new-thrust-bearing-assembly.webp' | relative_url }}" alt="Upgraded high-speed fan thrust bearing assembly" width="1600" height="1066" loading="lazy" decoding="async">
+        {% assign photo_base = '/assets/img/case-studies/high-speed-fan-thrust-bearing-upgrade/new-thrust-bearing-assembly' %}
+        <img class="brand-photo" src="{{ photo_base | append: '.webp' | relative_url }}"
+          srcset="{{ photo_base | append: '-320.webp' | relative_url }} 320w, {{ photo_base | append: '-800.webp' | relative_url }} 800w, {{ photo_base | append: '-1200.webp' | relative_url }} 1200w, {{ photo_base | append: '.webp' | relative_url }} 1600w"
+          sizes="(max-width: 43em) calc(100vw - 2.5rem), (max-width: 85em) 47vw, 38rem"
+          alt="Upgraded high-speed fan thrust bearing assembly" width="1600" height="1066" loading="lazy" decoding="async">
       </div>
       <div>
         <p class="brand-label">Case study</p>

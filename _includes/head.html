@@ -66,10 +66,10 @@
 <link rel="icon" type="image/x-icon" href="{{ '/assets/img/oiltech.ico' | relative_url }}">
 <link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/img/oiltech.ico' | relative_url }}">
 
-<!-- Preconnect to external resources for faster loading -->
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 {% if include.redesign %}
+<!-- Set the mobile navigation's initial state before the header is painted. -->
+<script>document.documentElement.classList.add('brand-js');</script>
+<link rel="preload" href="{{ '/assets/fonts/ibm-plex/sans-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 {% if include.legacy_content %}
 {% if page.preload_image %}
 <link rel="preload" href="{{ page.preload_image | relative_url }}" as="image" fetchpriority="high">
@@ -87,12 +87,13 @@
 {% endif %}
 <link href="{{ '/assets/css/style.css' | relative_url }}" rel="stylesheet">
 {% endif %}
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
 <link href="{{ '/assets/css/brand-preview.css' | relative_url }}?v={{ include.brand_asset_version }}" rel="stylesheet">
 {% if include.legacy_content %}
 <link href="{{ '/assets/css/brand-legacy.css' | relative_url }}?v={{ include.brand_asset_version }}" rel="stylesheet">
 {% endif %}
 {% else %}
+<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://kit.fontawesome.com" crossorigin>
 {% unless site.staging %}
 <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>

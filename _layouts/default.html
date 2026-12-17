@@ -20,7 +20,7 @@
 {% if legacy_content and content contains 'data-bs-' %}
 <script src="{{ '/assets/vendor/bootstrap/js/bootstrap.bundle.min.js' | relative_url }}" defer></script>
 {% endif %}
-<script src="{{ '/assets/js/brand-preview.js' | relative_url }}?v={{ brand_asset_version }}" defer></script>
+<script src="{{ '/assets/js/brand-preview.js' | relative_url }}?v={{ brand_asset_version }}" defer onerror="document.documentElement.classList.remove('brand-js')"></script>
 {% else %}
 <body>
 

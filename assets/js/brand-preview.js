@@ -2,9 +2,6 @@ const header = document.querySelector(".brand-header");
 const menu = header.querySelector(".brand-menu-toggle");
 const groups = header.querySelectorAll(".brand-nav details");
 
-header.dataset.menuReady = "";
-menu.hidden = false;
-
 menu.addEventListener("click", () => {
   const isOpen = menu.getAttribute("aria-expanded") === "true";
   menu.setAttribute("aria-expanded", String(!isOpen));

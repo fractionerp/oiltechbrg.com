@@ -1,3 +1,36 @@
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 300 600;
+  font-display: swap;
+  src: url("../fonts/ibm-plex/sans-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 300 600;
+  font-display: swap;
+  src: url("../fonts/ibm-plex/sans-greek.woff2") format("woff2");
+  unicode-range: U+0370-03FF;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/ibm-plex/mono-400-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/ibm-plex/mono-500-latin.woff2") format("woff2");
+}
+
 .brand {
   --ink: #0e1a2b;
   --whitemetal: #f4f5f3;
@@ -987,9 +1020,9 @@
 
 @media (max-width: 62em) {
   .brand-header-inner { min-height: 4.75rem; flex-wrap: wrap; }
-  .brand-header[data-menu-ready] .brand-menu-toggle { display: inline-flex; align-items: center; }
+  .brand-js .brand-menu-toggle { display: inline-flex; align-items: center; }
   .brand-nav { flex-basis: 100%; padding-bottom: 1rem; }
-  .brand-header[data-menu-ready] .brand-menu-toggle[aria-expanded="false"] + .brand-nav { display: none; }
+  .brand-js .brand-menu-toggle[aria-expanded="false"] + .brand-nav { display: none; }
   .brand-nav > ul { display: block; }
   .brand-nav > ul > li { border-top: 1px solid var(--dark-rule); }
   .brand-nav a, .brand-nav summary { min-height: 44px; padding-block: .65rem; }
