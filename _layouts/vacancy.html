@@ -14,23 +14,38 @@ in the page body. Set job_locality and job_country if the role is based outside 
 {% if job_country == 'GB' %}{% assign job_country_label = 'United Kingdom' %}{% endif %}
 {% assign date_posted = page.date_posted | date: '%Y-%m-%d' %}
 {% assign valid_through = page.valid_through | default: '' | date: '%Y-%m-%d' %}
+{% capture job_terms %}
+  {% if page.employment_type or page.contract_type or page.hourly_rate_gbp %}
+  <p>
+    {% if page.employment_type %}
+      {{ page.employment_type | replace: '_', '-' | capitalize }}{% if page.contract_type %}, {{ page.contract_type | downcase | escape }}{% endif %}.
+    {% elsif page.contract_type %}
+      {{ page.contract_type | escape }}.
+    {% endif %}
+    {% if page.hourly_rate_gbp %}£{{ page.hourly_rate_gbp }} per hour.{% endif %}
+  </p>
+  {% endif %}
+  {% if page.work_schedule %}<p>{{ page.work_schedule | escape }}</p>{% endif %}
+{% endcapture %}
 
 <div class="brand-service">
   <section class="brand-section brand-dark brand-hero">
     <div class="brand-shell">
       <a class="brand-label brand-back" href="{{ '/careers/' | relative_url }}">Vacancies</a>
       <h1>{{ page.title | escape }}</h1>
-      <p class="brand-intro">{{ job_locality | escape }}, {{ job_country_label | escape }}</p>
+      <p class="brand-intro">{{ site.company.name | escape }} · {% if page.job_area %}{{ page.job_area | escape }}, {% endif %}{{ job_locality | escape }}{% if page.job_postcode %}, {{ page.job_postcode | escape }}{% endif %}, {{ job_country_label | escape }}</p>
+      {{ job_terms }}
     </div>
   </section>
 
   <section class="brand-section">
     <div class="brand-shell">
       {% if vacancy_status == 'open' %}
-      {{ content }}
-      <p>Posted <time datetime="{{ date_posted }}">{{ date_posted | date: '%-d %B %Y' }}</time>.{% if valid_through != '' %} Apply by <time datetime="{{ valid_through }}">{{ valid_through | date: '%-d %B %Y' }}</time>.{% endif %}</p>
-      <div class="brand-actions">
-        <a class="brand-button brand-button-outline" href="mailto:{{ site.company.recruitment_email }}">Apply by email</a>
+      <div class="brand-vacancy-copy">
+        {{ content }}
+        <h2>How to apply</h2>
+        <p>Send your CV to <a href="mailto:{{ site.company.recruitment_email }}">{{ site.company.recruitment_email }}</a>.</p>
+        <p class="brand-note">Posted <time datetime="{{ date_posted }}">{{ date_posted | date: '%-d %B %Y' }}</time>.{% if valid_through != '' %} Apply by <time datetime="{{ valid_through }}">{{ valid_through | date: '%-d %B %Y' }}</time>.{% endif %}</p>
       </div>
       {% else %}
       <p>This vacancy is currently closed to applications.</p>
@@ -41,14 +56,27 @@ in the page body. Set job_locality and job_country if the role is based outside 
 </div>
 
 {% if vacancy_status == 'open' %}
+{% capture job_description %}{{ job_terms }}{{ content }}{% endcapture %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "title": {{ page.title | jsonify }},
-  "description": {{ content | strip | jsonify | replace: '</', '<\/' }},
+  "description": {{ job_description | strip | jsonify | replace: '</', '<\/' }},
   "datePosted": {{ date_posted | jsonify }},
   {% if valid_through != '' %}"validThrough": {{ valid_through | jsonify }},{% endif %}
+  {% if page.employment_type %}"employmentType": {{ page.employment_type | jsonify }},{% endif %}
+  {% if page.hourly_rate_gbp %}
+  "baseSalary": {
+    "@type": "MonetaryAmount",
+    "currency": "GBP",
+    "value": {
+      "@type": "QuantitativeValue",
+      "value": {{ page.hourly_rate_gbp | jsonify }},
+      "unitText": "HOUR"
+    }
+  },
+  {% endif %}
   "hiringOrganization": {
     "@type": "Organization",
     "name": {{ site.company.name | jsonify }},
@@ -59,6 +87,7 @@ in the page body. Set job_locality and job_country if the role is based outside 
     "address": {
       "@type": "PostalAddress",
       "addressLocality": {{ job_locality | jsonify }},
+      {% if page.job_postcode %}"postalCode": {{ page.job_postcode | jsonify }},{% endif %}
       "addressCountry": {{ job_country | jsonify }}
     }
   }

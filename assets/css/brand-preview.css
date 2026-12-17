@@ -639,6 +639,17 @@
 .brand-bearing-example figcaption { margin-top: .55rem; font-size: .9375rem; }
 .brand .brand-note { font-size: .9375rem; }
 
+.brand-vacancy-copy { max-width: 65ch; }
+.brand .brand-vacancy-copy h2 {
+  margin-top: 2rem;
+  font-size: clamp(1.4rem, 3vw, 1.75rem);
+  letter-spacing: -.02em;
+}
+.brand .brand-vacancy-copy h2:first-child { margin-top: 0; }
+.brand .brand-vacancy-copy h3 { margin-top: 1.2rem; }
+.brand-vacancy-copy ul { margin-block: .7rem 0; padding-inline-start: 1.35rem; }
+.brand-vacancy-copy li + li { margin-top: .25rem; }
+
 .brand-contact-form { margin-top: 1.25rem; }
 .brand-contact-form .form-group { margin-bottom: 1rem; }
 .brand-contact-form label {
