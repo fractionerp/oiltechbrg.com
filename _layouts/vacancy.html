@@ -1,0 +1,67 @@
+---
+layout: page
+---
+{% comment %}
+List a confirmed opening from _preview/careers/ with layout: vacancy, brand_preview: true,
+a unique permalink under /careers/, title, summary in description, and date_posted (YYYY-MM-DD).
+Use valid_through (YYYY-MM-DD) where a closing date applies. Put the full job description
+in the page body. Set job_locality and job_country if the role is based outside Newcastle.
+{% endcomment %}
+{% capture vacancy_status %}{% include redesign/vacancy-status.html vacancy=page %}{% endcapture %}
+{% assign job_locality = page.job_locality | default: 'Newcastle upon Tyne' %}
+{% assign job_country = page.job_country | default: 'GB' %}
+{% assign job_country_label = job_country %}
+{% if job_country == 'GB' %}{% assign job_country_label = 'United Kingdom' %}{% endif %}
+{% assign date_posted = page.date_posted | date: '%Y-%m-%d' %}
+{% assign valid_through = page.valid_through | default: '' | date: '%Y-%m-%d' %}
+
+<div class="brand-service">
+  <section class="brand-section brand-dark brand-hero">
+    <div class="brand-shell">
+      <a class="brand-label brand-back" href="{{ '/careers/' | relative_url }}">Vacancies</a>
+      <h1>{{ page.title | escape }}</h1>
+      <p class="brand-intro">{{ job_locality | escape }}, {{ job_country_label | escape }}</p>
+    </div>
+  </section>
+
+  <section class="brand-section">
+    <div class="brand-shell">
+      {% if vacancy_status == 'open' %}
+      {{ content }}
+      <p>Posted <time datetime="{{ date_posted }}">{{ date_posted | date: '%-d %B %Y' }}</time>.{% if valid_through != '' %} Apply by <time datetime="{{ valid_through }}">{{ valid_through | date: '%-d %B %Y' }}</time>.{% endif %}</p>
+      <div class="brand-actions">
+        <a class="brand-button brand-button-outline" href="mailto:{{ site.company.recruitment_email }}">Apply by email</a>
+      </div>
+      {% else %}
+      <p>This vacancy is currently closed to applications.</p>
+      <a class="brand-text-link" href="{{ '/careers/' | relative_url }}">View current vacancies</a>
+      {% endif %}
+    </div>
+  </section>
+</div>
+
+{% if vacancy_status == 'open' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "title": {{ page.title | jsonify }},
+  "description": {{ content | strip | jsonify | replace: '</', '<\/' }},
+  "datePosted": {{ date_posted | jsonify }},
+  {% if valid_through != '' %}"validThrough": {{ valid_through | jsonify }},{% endif %}
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": {{ site.company.name | jsonify }},
+    "sameAs": {{ site.url | jsonify }}
+  },
+  "jobLocation": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": {{ job_locality | jsonify }},
+      "addressCountry": {{ job_country | jsonify }}
+    }
+  }
+}
+</script>
+{% endif %}

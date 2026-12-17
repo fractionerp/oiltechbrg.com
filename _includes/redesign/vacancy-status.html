@@ -1,0 +1,10 @@
+{%- assign today = site.time | date: '%Y-%m-%d' -%}
+{%- assign posting_date = include.vacancy.date_posted | default: '' | date: '%Y-%m-%d' -%}
+{%- assign closing_date = include.vacancy.valid_through | default: '' | date: '%Y-%m-%d' -%}
+{%- if posting_date == '' or posting_date > today -%}
+  closed
+{%- elsif closing_date != '' and closing_date < today -%}
+  closed
+{%- else -%}
+  open
+{%- endif -%}

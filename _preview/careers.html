@@ -1,0 +1,45 @@
+---
+layout: page
+brand_preview: true
+title: "Careers and vacancies"
+description: "Check current vacancies at Oiltech Bearings in Newcastle upon Tyne or email your CV for future engineering and manufacturing opportunities."
+permalink: /careers/
+---
+
+<div class="brand-service">
+  <section class="brand-section brand-dark brand-hero">
+    <div class="brand-shell">
+      <h1>Careers at Oiltech</h1>
+      <p class="brand-intro">Bearing engineering and manufacturing in Newcastle upon Tyne, UK.</p>
+    </div>
+  </section>
+
+  <section class="brand-section" aria-labelledby="vacancies-heading">
+    <div class="brand-shell brand-split brand-split-narrow">
+      <h2 id="vacancies-heading">Current vacancies</h2>
+      <div>
+        {% assign vacancies = site.pages | where: 'layout', 'vacancy' | sort_natural: 'date_posted' | reverse %}
+        {% capture open_vacancies %}
+          {% for vacancy in vacancies %}
+            {% capture vacancy_status %}{% include redesign/vacancy-status.html vacancy=vacancy %}{% endcapture %}
+            {% if vacancy_status == 'open' %}
+            <li><a href="{{ vacancy.url | relative_url }}"><strong>{{ vacancy.title | escape }}</strong><span>{{ vacancy.description | escape }}</span></a></li>
+            {% endif %}
+          {% endfor %}
+        {% endcapture %}
+        {% assign open_vacancies = open_vacancies | strip %}
+        {% if open_vacancies == '' %}
+        <p>We have no current vacancies.</p>
+        {% else %}
+        <ul class="brand-product-list" role="list">
+          {{ open_vacancies }}
+        </ul>
+        {% endif %}
+        <p>If you’re interested in working with us in the future, send us your CV and tell us what kind of work you’re looking for.</p>
+        <div class="brand-actions">
+          <a class="brand-button brand-button-outline" href="mailto:{{ site.company.recruitment_email }}">Email your CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
