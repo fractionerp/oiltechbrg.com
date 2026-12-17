@@ -951,6 +951,16 @@
 .brand-footer-contact { display: grid; justify-items: start; margin-top: .75rem; }
 .brand-footer a { display: inline-block; min-height: 28px; text-decoration: none; }
 .brand-footer a:is(:hover, :focus-visible) { color: var(--whitemetal); }
+.brand-footer .brand-footer-linkedin {
+  display: grid;
+  place-items: center;
+  inline-size: 44px;
+  min-block-size: 44px;
+  margin-top: .4rem;
+  border: 1px solid var(--dark-rule);
+  border-radius: .35rem;
+}
+.brand-footer-linkedin:is(:hover, :focus-visible) { border-color: currentColor; }
 .brand-footer-legal { border-top: 1px solid var(--dark-rule); padding-block: 1rem; }
 
 @media (prefers-reduced-motion: reduce) {
