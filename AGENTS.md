@@ -41,6 +41,10 @@ git add -A && git commit -m "prefix: description" && git push
 ## Overview
 Website for Oiltech Bearings Ltd - whitemetal bearing manufacturing, repair, and re-engineering services. Built with Jekyll, deployed to GitHub Pages.
 
+## Design preferences
+
+Use the [Careers page](_preview/careers.html) as a reference for groups of related topics. The Working at Oiltech section pairs a prominent heading with three equal-width, borderless text columns on a shared pale grey background. Each column has a short heading and a few paragraphs. Reuse `brand-mist` and `brand-columns` for this pattern so the columns stack on narrow screens. For a short standalone section, use the Employee referrals layout with `brand-split brand-split-narrow` to place the heading beside the copy on wide screens.
+
 ## Access
 - **Production**: https://oiltechbrg.com
 - **Local Dev**: https://tenx.fraction.app/oiltechbrg.com/
