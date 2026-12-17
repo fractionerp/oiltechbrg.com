@@ -3,7 +3,14 @@ layout: null
 permalink: /technical-library/search.json
 sitemap: false
 ---
-{% assign entries = site.pages | where_exp: "entry", "entry.url contains '/technical-library/' or entry.url == '/bearing-failure-modes/'" | where_exp: "entry", "entry.url != '/technical-library/' and entry.url != '/technical-library/search.json'" | where_exp: "entry", "entry.redirect_to == nil and entry.redirect == nil" | sort_natural: "title" %}
+{% assign articles = site.pages | where_exp: "entry", "entry.url contains '/technical-library/'" %}
+{% assign failure_guide = site.pages | where: "url", "/bearing-failure-modes/" %}
+{% assign entries = articles | concat: failure_guide
+  | where_exp: "entry", "entry.url != '/technical-library/'"
+  | where_exp: "entry", "entry.url != '/technical-library/search.json'"
+  | where_exp: "entry", "entry.redirect_to == nil"
+  | where_exp: "entry", "entry.redirect == nil"
+  | sort_natural: "title" %}
 [
   {% for entry in entries %}
   {
