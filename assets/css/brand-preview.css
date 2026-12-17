@@ -639,7 +639,11 @@
 .brand-bearing-example figcaption { margin-top: .55rem; font-size: .9375rem; }
 .brand .brand-note { font-size: .9375rem; }
 
-.brand-vacancy-copy { max-width: 65ch; }
+.brand .brand-vacancy-hero h1 { max-width: none; text-wrap: balance; }
+.brand :is(.brand-vacancy-hero, .brand-vacancy-copy) p { max-width: none; }
+@media (width > 52em) {
+  .brand-vacancy-copy, .brand .brand-vacancy-hero p { width: 66.667%; }
+}
 .brand .brand-vacancy-copy h2 {
   margin-top: 2rem;
   font-size: clamp(1.4rem, 3vw, 1.75rem);
