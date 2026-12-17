@@ -379,7 +379,6 @@
 }
 .brand-about-person img { width: 100%; height: auto; }
 .brand .brand-about-role { color: var(--steel); font-size: .9375rem; }
-.brand .brand-about-team .brand-text-link { margin-top: .75rem; }
 .brand-about-workshop-photo {
   aspect-ratio: 4 / 3;
   object-fit: cover;
