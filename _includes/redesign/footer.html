@@ -33,7 +33,7 @@
         </ul>
       </div>
     </nav>
-    <div>
+    <div class="brand-footer-office">
       <h2>{{ site.company.name }}</h2>
       <address>
         Unit 3 Browns Park,<br>
@@ -58,6 +58,12 @@
     </div>
   </div>
   <div class="brand-shell brand-footer-legal">
-    <a href="{{ '/privacy/' | relative_url }}">Privacy policy</a>
+    <div class="brand-footer-signature">
+      <a href="{{ '/' | relative_url }}" aria-label="Oiltech Bearings home">
+        <img src="{{ site.baseurl }}/assets/img/logo.png" width="181" height="80" alt="Oiltech Bearings">
+      </a>
+      <span>&copy; {{ site.time | date: '%Y' }} {{ site.company.name }}</span>
+    </div>
+    {% include privacy-links.html %}
   </div>
 </footer>

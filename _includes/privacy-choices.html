@@ -1,0 +1,12 @@
+<section id="privacy-panel" aria-labelledby="privacy-title" hidden
+  {% unless site.staging %}data-container="{{ site.google_tag_manager | escape }}"{% endunless %}>
+  <h2 id="privacy-title" tabindex="-1">Cookie choices</h2>
+  <button type="button" data-close aria-label="Close cookie choices">&times;</button>
+  <p>We remember your choice in this browser for 180 days. With your permission, we’ll also use Google Analytics cookies to see which pages people visit and improve our site. <a href="{{ '/privacy/' | relative_url }}#cookies">Cookie policy</a></p>
+  <p data-current></p>
+  <div>
+    <button type="button" data-choice="reject">Reject analytics</button>
+    <button type="button" data-choice="accept">Accept analytics</button>
+  </div>
+</section>
+<script src="{{ site.baseurl }}/assets/js/privacy.js" defer></script>
